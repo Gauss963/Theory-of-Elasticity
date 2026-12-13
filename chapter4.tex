@@ -102,12 +102,12 @@ Writing (1) in the form
 and substituting (2), we find
 \[\frac{\partial w_{ki}}{\partial x_k} + \frac{1}{1-2\sigma} \frac{\partial w_{ll}}{\partial x_i} = (\bm{\tau} \times \mathbf{b})_i \delta(\bm{\xi}).\]
 Now changing to $\mathbf{u}$ in accordance with (27.2), we find the required equation for the multi-valued function $\mathbf{u}(\mathbf{r})$:
-\[\Delta \mathbf{u} + \frac{1}{1-2\sigma} \grad  \divg  \mathbf{u} = \bm{\tau} \times \mathbf{b} \delta(\bm{\xi}).\tag{3}\]
+\[\nabla^2 \mathbf{u} + \frac{1}{1-2\sigma} \nabla(\nabla\cdot \mathbf{u}) = \bm{\tau} \times \mathbf{b} \delta(\bm{\xi}).\tag{3}\]
 The solution of this equation must satisfy the condition (27.1).
 
 \problem Determine the deformation near a straight screw dislocation in an isotropic medium.
 
-\solution We take cylindrical polar coordinates $z, r, \phi$, with the $z$-axis along the dislocation line; the Burgers vector is $b_x = b_y = 0, b_z = b$. It is evident from symmetry that the displacement $\mathbf{u}$ is parallel to the $z$-axis and is independent of the coordinate $z$. The equation of equilibrium (3), Problem 1, reduces to $\Delta u_z = 0$. The solution which satisfies the condition (27.1) is\fn{In all the problems on straight dislocations we take the vector $\bm{\tau}$ in the negative $z$-direction.} $u_z = b\phi/2\pi$. The only non-zero components of the tensors $u_{ik}$ and $\sigma_{ik}$ are $u_{z\phi} = b/4\pi r, \sigma_{z\phi} = \mu b/2\pi r$, and the deformation is therefore a pure shear.
+\solution We take cylindrical polar coordinates $z, r, \phi$, with the $z$-axis along the dislocation line; the Burgers vector is $b_x = b_y = 0, b_z = b$. It is evident from symmetry that the displacement $\mathbf{u}$ is parallel to the $z$-axis and is independent of the coordinate $z$. The equation of equilibrium (3), Problem 1, reduces to $\nabla^2 u_z = 0$. The solution which satisfies the condition (27.1) is\fn{In all the problems on straight dislocations we take the vector $\bm{\tau}$ in the negative $z$-direction.} $u_z = b\phi/2\pi$. The only non-zero components of the tensors $u_{ik}$ and $\sigma_{ik}$ are $u_{z\phi} = b/4\pi r, \sigma_{z\phi} = \mu b/2\pi r$, and the deformation is therefore a pure shear.
 
 The free energy of the dislocation (per unit length) is given by the integral
 \[F = \frac{1}{2} \int 2u_{z\phi} \sigma_{z\phi} \,\dd V 
@@ -124,9 +124,9 @@ components of the tensor $\lambda_{iklm}$ are zero which contain the suffix $z$ 
 \sigma_{xz}&=\lambda_{xzxz}\pd{u}{x}+\lambda_{xzyz}\pd{u}{y},\\
 \sigma_{yz}&=\lambda_{yzxz}\pd{u}{x}+\lambda_{yzyz}\pd{u}{y}.
 \end{aligned}\]
-We define a two-dimensional vector $\bm\sigma$ and a two-dimensional tensor $\lambda_{\alpha\beta}$: $\sigma_\alpha=\sigma_{\alpha z}$, $\lambda_{\alpha\beta}=\lambda_{\alpha z\beta z}$ ($\alpha=1,2$). Then $\sigma_\alpha=\lambda_{\alpha\beta}\partial u/\partial x_\beta$, and the equation of equilibrium becomes $\divg\bm\sigma=0$. The required solution of this equation must satisfy the condition (27.1): $\oint\grad u\cdot \,\dd\vect l=b$.
+We define a two-dimensional vector $\bm\sigma$ and a two-dimensional tensor $\lambda_{\alpha\beta}$: $\sigma_\alpha=\sigma_{\alpha z}$, $\lambda_{\alpha\beta}=\lambda_{\alpha z\beta z}$ ($\alpha=1,2$). Then $\sigma_\alpha=\lambda_{\alpha\beta}\partial u/\partial x_\beta$, and the equation of equilibrium becomes $\nabla\cdot\bm\sigma=0$. The required solution of this equation must satisfy the condition (27.1): $\oint\nabla u\cdot \,\dd\vect l=b$.
 
-In this form, the problem is the same as that of finding the magnetic induction and magnetic field (represented by $\bm\sigma$ and $\grad  u$) in an anisotropic medium with magnetic permeability $\lambda_{\alpha\beta}$ near a straight current of strength $I = cb/4\pi$. Using the solution derived in electrodynamics, we obtain (see ECM, \S{}30, Problem 5)
+In this form, the problem is the same as that of finding the magnetic induction and magnetic field (represented by $\bm\sigma$ and $\nabla u$) in an anisotropic medium with magnetic permeability $\lambda_{\alpha\beta}$ near a straight current of strength $I = cb/4\pi$. Using the solution derived in electrodynamics, we obtain (see ECM, \S{}30, Problem 5)
 \[\sigma_{\alpha z}=-\frac b{2\pi}\frac{\lambda_{\alpha\beta}e_{\beta\gamma z}x_\gamma}{\sqrt{|\lambda|}\,\lambda^{-1}_{\alpha'\beta'} x_{\alpha'}x_{\beta'}},\]
 where $|\lambda|$ is the determinant of the tensor $\lambda_{\alpha\beta}$.
 
@@ -135,9 +135,9 @@ where $|\lambda|$ is the determinant of the tensor $\lambda_{\alpha\beta}$.
 \solution Let the $z$-axis be along the dislocation line, and the Burgers vector be $b_x = b$, $b_y = b_z = 0$. It is evident from the symmetry of the problem that the displacement vector lies in the $xy$-plane and is independent of $z$, so that the problem is a two-dimensional one. In the rest of this solution all vectors and vector operations are two-dimensional in the $xy$-plane.
 
 We shall seek a solution of the equation
-\[\Delta \vect u + \frac{1}{1-2\sigma} \grad\divg  \vect u = -b\vect j\delta(\vect r)\]
-(see Problem 1; $\vect j$ is a unit vector along the $y$-axis) in the form $\vect u = \vect u^{(0)} + \vect w$, where $\vect u^{(0)}$ is a vector with components $u^{(0)}_x = b\phi/2\pi$, $u^{(0)}_y = (b/2\pi) \log r$; these are the imaginary and real parts of $(b/2\pi) \log(x + \ii y)$, $r$ and $\phi$ being polar coordinates in the $xy$-plane. This vector satisfies the condition (27.1). The problem therefore reduces to finding the single-valued function $\vect w$. Since, as is easily verified, $\divg  \vect u^{(0)} = 0$, $\Delta \vect u^{(0)} = b\vect j\delta(\vect r)$, it follows that $\vect w$ satisfies the equation
-\[\Delta \vect w + \frac{1}{1-2\sigma} \grad\divg  \vect w = -2b\vect j\delta(\vect r).\]
+\[\nabla^2 \vect u + \frac{1}{1-2\sigma} \nabla(\nabla\cdot \vect u) = -b\vect j\delta(\vect r)\]
+(see Problem 1; $\vect j$ is a unit vector along the $y$-axis) in the form $\vect u = \vect u^{(0)} + \vect w$, where $\vect u^{(0)}$ is a vector with components $u^{(0)}_x = b\phi/2\pi$, $u^{(0)}_y = (b/2\pi) \log r$; these are the imaginary and real parts of $(b/2\pi) \log(x + \ii y)$, $r$ and $\phi$ being polar coordinates in the $xy$-plane. This vector satisfies the condition (27.1). The problem therefore reduces to finding the single-valued function $\vect w$. Since, as is easily verified, $\nabla\cdot \vect u^{(0)} = 0$, $\nabla^2 \vect u^{(0)} = b\vect j\delta(\vect r)$, it follows that $\vect w$ satisfies the equation
+\[\nabla^2 \vect w + \frac{1}{1-2\sigma} \nabla(\nabla\cdot \vect w) = -2b\vect j\delta(\vect r).\]
 This is the equation of equilibrium under forces concentrated along the $z$-axis with volume density $Eb\vect j\delta(\vect r)/(2(1+\sigma))$; cf.~\S{}8, Problem, equation (1). By means of the Green's tensor found in that problem for an infinite medium, the calculation of $\vect w$ is reduced to that of the integral
 \[\vect w = \frac{b}{8\pi(1-\sigma)} \cdot 2 \int_0^\infty \left[ \frac{(3-4\sigma)\vect j}{R} + \frac{\vect r y}{R^3} \right] \,\dd z',\]
 \[R = \sqrt{(r^2 + z'^2)}.\]

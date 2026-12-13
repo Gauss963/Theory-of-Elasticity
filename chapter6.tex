@@ -15,18 +15,18 @@ In equilibrium, a nematic at rest under no external forces (which includes force
 
 In this chapter, it will be more convenient to relate all thermodynamic quantities to unit volume of the deformed body, not of the undeformed body as in previous chapters. Then the free energy density $F$ of a nematic substance is made up of the free energy $F_0(\rho, T)$ of the undeformed nematic and the deformation energy $F_d$. The latter is given by an expression quadratic in the derivatives of $\mathbf{n}$, its general form being
 \[\begin{aligned} F_d &= F - F_0 \\
-&= \frac{1}{2} K_1 (\divg  \mathbf{n})^2 + \frac{1}{2} K_2 (\mathbf{n} \cdot \curl  \mathbf{n})^2 + \frac{1}{2} K_3 (\mathbf{n} \times \curl  \mathbf{n})^2; \end{aligned}\tag{37.1}\]
+&= \frac{1}{2} K_1 (\nabla\cdot \mathbf{n})^2 + \frac{1}{2} K_2 (\mathbf{n} \cdot (\nabla\times \mathbf{n}))^2 + \frac{1}{2} K_3 (\mathbf{n} \times (\nabla\times \mathbf{n}))^2; \end{aligned}\tag{37.1}\]
 see \emph{SP 1}, \S{}140. For the unit vector $\mathbf{n}(\mathbf{r})$, since $\nabla \mathbf{n}^2 \equiv 0$,
 % Source PDF 148
 \origpage{145}%
-\[\mathbf{n} \times \curl  \mathbf{n} = -(\mathbf{n} \cdot \nabla) \mathbf{n},\tag{37.2}\]
+\[\mathbf{n} \times (\nabla\times \mathbf{n}) = -(\mathbf{n} \cdot \nabla) \mathbf{n},\tag{37.2}\]
 and so the last term in (37.1) can be written in the equivalent form $\frac{1}{2} K_3 [(\mathbf{n} \cdot \nabla) \mathbf{n}]^2$.
 
 The energy (37.1) in nematic mechanics has a role similar to the elastic energy of a deformed solid, and its presence gives this mechanics some of the features of elasticity theory.\fn{Deformation of a liquid crystal causes in general dielectric polarization of it and accordingly the presence of an electric field (the \emph{piezoelectric} or \emph{flexoelectric effect}; see ECM, \S{}17). This effect is usually weak, and its influence on the mechanical properties of the substance will here be neglected. We shall also ignore the influence of an external magnetic field on the properties of liquid crystals; because of the anisotropy of the magnetic (in practice diamagnetic) susceptibility of the nematic, a magnetic field has an orienting effect on it, which may be considerable.}
 
 The three quadratic combinations of derivatives in (37.1) are independent; each can be different from zero when the other two are not. The condition for the undeformed state to be stable is therefore that all three coefficients $K_1$, $K_2$, $K_3$ (functions of density and temperature) be positive. We call these the \emph{elastic moduli} or \emph{Frank's moduli} of the nematic.
 
-Deformations in which only one of the quantities $\divg \mathbf{n}$, $\mathbf{n} \cdot \curl  \mathbf{n}$ and $\mathbf{n} \times \curl  \mathbf{n}$ is not zero are called respectively \emph{splays}, \emph{twists} and \emph{bends}. In general, of course, the deformation of a nematic includes all three kinds simultaneously. To illustrate their nature, some simple examples will be given. Let a nematic medium occupy the space between two coaxial cylindrical surfaces; $r$, $\phi$, $z$ be cylindrical polar coordinates with the $z$-axis along the axis of the cylinders. If the director $\mathbf{n}$ is radial at every point in the medium ($n_r = 1$, $n_\phi = n_z = 0$), the deformation is a splay ($\divg  \mathbf{n} = 1/r$). If it is everywhere along a circle whose centre is on the $z$-axis ($n_\phi = 1$, $n_r = n_z = 0$), we have a pure bend ($\curl _z \mathbf{n} = 1/r$). If the director changes across a plane parallel slab of nematic at right angles to the $z$-axis according to $n_x = \cos \phi(z)$, $n_y = \sin \phi(z)$, $n_z = 0$, we have a pure twist ($\mathbf{n} \cdot \curl  \mathbf{n} = -\phi'(z)$).
+Deformations in which only one of the quantities $\nabla\cdot \mathbf{n}$, $\mathbf{n} \cdot (\nabla\times \mathbf{n})$ and $\mathbf{n} \times (\nabla\times \mathbf{n})$ is not zero are called respectively \emph{splays}, \emph{twists} and \emph{bends}. In general, of course, the deformation of a nematic includes all three kinds simultaneously. To illustrate their nature, some simple examples will be given. Let a nematic medium occupy the space between two coaxial cylindrical surfaces; $r$, $\phi$, $z$ be cylindrical polar coordinates with the $z$-axis along the axis of the cylinders. If the director $\mathbf{n}$ is radial at every point in the medium ($n_r = 1$, $n_\phi = n_z = 0$), the deformation is a splay ($\nabla\cdot \mathbf{n} = 1/r$). If it is everywhere along a circle whose centre is on the $z$-axis ($n_\phi = 1$, $n_r = n_z = 0$), we have a pure bend ($(\nabla\times\mathbf{n})_z = 1/r$). If the director changes across a plane parallel slab of nematic at right angles to the $z$-axis according to $n_x = \cos \phi(z)$, $n_y = \sin \phi(z)$, $n_z = 0$, we have a pure twist ($\mathbf{n} \cdot (\nabla\times \mathbf{n}) = -\phi'(z)$).
 
 The walls which form the boundary of the volume occupied by a liquid crystal, and the free surface, tend to orient the medium, as will be discussed more fully below. Hence the mere presence of a boundary causes in general a deformation of a liquid crystal at rest. The question arises of finding the equations which describe this deformation, that is, which determine the equilibrium distribution $\mathbf{n}(\mathbf{r})$ for given boundary conditions (J. L. Ericksen 1966).
 
@@ -53,13 +53,13 @@ from which, since the variation $\delta \mathbf{n}$ is arbitrary, we find the eq
 with a vector $\mathbf{h}$ which is such that $\mathbf{n} \cdot \mathbf{h} = 0$.
 
 An explicit expression can be found for the molecular field corresponding to the free energy (37.1). To differentiate with respect to $\partial_k n_i$, we note that
-\[\divg  \mathbf{n} = \partial_i n_i, \quad \curl _l \mathbf{n} = e_{lki} \partial_k n_i\]
+\[\nabla\cdot \mathbf{n} = \partial_i n_i, \quad (\nabla\times\mathbf{n})_l = e_{lki} \partial_k n_i\]
 (where $e_{ikl}$ is the antisymmetric unit tensor), and so
-\[\frac{\partial \divg  \mathbf{n}}{\partial (\partial_k n_i)} = \delta_{ik}, \quad \frac{\partial}{\partial (\partial_k n_i)} \curl _l \mathbf{n} = e_{lki}.\]
+\[\frac{\partial (\nabla\cdot \mathbf{n})}{\partial (\partial_k n_i)} = \delta_{ik}, \quad \frac{\partial}{\partial (\partial_k n_i)} (\nabla\times\mathbf{n})_l = e_{lki}.\]
 The resulting expression for the tensor $\Pi_{ki}$ is
-\[\Pi_{ki} = K_1 \delta_{ik} \divg  \mathbf{n} + K_2 (\mathbf{n} \cdot \curl  \mathbf{n}) n_l e_{lki} + K_3 [(\mathbf{n} \times \curl  \mathbf{n}) \times \mathbf{n}]_l e_{lki}.\tag{37.8}\]
+\[\Pi_{ki} = K_1 \delta_{ik} \nabla\cdot \mathbf{n} + K_2 (\mathbf{n} \cdot (\nabla\times \mathbf{n})) n_l e_{lki} + K_3 [(\mathbf{n} \times (\nabla\times \mathbf{n})) \times \mathbf{n}]_l e_{lki}.\tag{37.8}\]
 The further differentiation in accordance with the definition (37.6) yields the following fairly complicated formula for the molecular field:
-\[\begin{aligned}\mathbf{H} &= \nabla (K_1 \divg  \mathbf{n}) - \{K_2 (\mathbf{n} \cdot \curl  \mathbf{n}) \curl  \mathbf{n} + \curl  [K_2 (\mathbf{n} \cdot \curl  \mathbf{n}) \mathbf{n}]\}\\ &\quad+ K_3 [(\mathbf{n} \times \curl  \mathbf{n}) \times \curl  \mathbf{n}] + \curl  [K_3 \mathbf{n} \times (\mathbf{n} \times \curl  \mathbf{n})].\end{aligned}\tag{37.9}\]
+\[\begin{aligned}\mathbf{H} &= \nabla (K_1 \nabla\cdot \mathbf{n}) - \{K_2 (\mathbf{n} \cdot (\nabla\times \mathbf{n})) \nabla\times \mathbf{n} + \nabla\times [K_2 (\mathbf{n} \cdot (\nabla\times \mathbf{n})) \mathbf{n}]\}\\ &\quad+ K_3 [(\mathbf{n} \times (\nabla\times \mathbf{n})) \times (\nabla\times \mathbf{n})] + \nabla\times [K_3 \mathbf{n} \times (\mathbf{n} \times (\nabla\times \mathbf{n}))].\end{aligned}\tag{37.9}\]
 The boundary conditions on the equations of equilibrium cannot be derived in a general form: they depend not only on the elastic energy (37.1) but also on the specific form of interaction between the liquid and the boundary wall. This surface energy would have to be included in the free energy which is minimized in order to obtain the equilibrium conditions. In practice, the surface forces are usually so great as to determine the direction of $\mathbf{n}$ at the boundary regardless of the type of deformation within the sample. If the solid boundary surface is anisotropic, this direction is entirely definite or is one of the few such directions. If it is isotropic, however, including the case of a free surface, only the angle
 % Source PDF 150
 \origpage{147}%
@@ -71,7 +71,7 @@ from which, since $\delta\phi$ is arbitrary, we get the boundary condition
 \[\Pi_{ki} e_{imn} n_n v_m v_k = 0,\tag{37.10}\]
 or, if the $z$-axis is along $\mathbf{v}$,
 \[\Pi_{zx} n_y - \Pi_{zy} n_x = 0.\tag{37.11}\]
-Lastly, the following comment may be made regarding the elastic moduli occurring in (37.1). Since they are defined as coefficients in the free energy, they determine the isothermal deformations of the body. It is easy to see, however, that the same coefficients in nematics determine the adiabatic deformations also. We have seen in \S{}6 that for a solid the difference between the isothermal and adiabatic moduli results from a term in the free energy that is linear in the strain tensor. A term linear in the derivatives $\partial_k n_i$ might play a similar role for nematics. Such a term would have to be a scalar and also invariant under a change in the sign of $\mathbf{n}$. It is evident that no such term can be constructed: the product $\mathbf{n} \cdot \curl  \mathbf{n}$ is a pseudoscalar, and the only true scalar is $\divg \mathbf{n}$, which changes sign with $\mathbf{n}$. For this reason, the isothermal and adiabatic moduli of a nematic are the same, just as for the shear modulus of an isotropic solid (\S{}6). These arguments can also be expressed in a slightly different manner. In the absence of a linear term, the quadratic elastic energy (37.1) is a first ``small correction'' to the thermodynamic quantities for an undeformed body. The theorem of small increments (SP 1, \S{}15) shows that, when expressed in terms of the corresponding thermodynamic variables (temperature or entropy), this correction is the same for the free energy and the internal energy.
+Lastly, the following comment may be made regarding the elastic moduli occurring in (37.1). Since they are defined as coefficients in the free energy, they determine the isothermal deformations of the body. It is easy to see, however, that the same coefficients in nematics determine the adiabatic deformations also. We have seen in \S{}6 that for a solid the difference between the isothermal and adiabatic moduli results from a term in the free energy that is linear in the strain tensor. A term linear in the derivatives $\partial_k n_i$ might play a similar role for nematics. Such a term would have to be a scalar and also invariant under a change in the sign of $\mathbf{n}$. It is evident that no such term can be constructed: the product $\mathbf{n} \cdot (\nabla\times \mathbf{n})$ is a pseudoscalar, and the only true scalar is $\nabla\cdot \mathbf{n}$, which changes sign with $\mathbf{n}$. For this reason, the isothermal and adiabatic moduli of a nematic are the same, just as for the shear modulus of an isotropic solid (\S{}6). These arguments can also be expressed in a slightly different manner. In the absence of a linear term, the quadratic elastic energy (37.1) is a first ``small correction'' to the thermodynamic quantities for an undeformed body. The theorem of small increments (SP 1, \S{}15) shows that, when expressed in terms of the corresponding thermodynamic variables (temperature or entropy), this correction is the same for the free energy and the internal energy.
 
 \section{Straight disclinations in nematics}
 
@@ -133,9 +133,9 @@ The cross-section plane of the disclination is divided by these radii into $m$ e
 Let us now go on to the specific solution for a nematic whose deformation energy is given by (37.1).\fn{This problem was solved by C. W. Oseen (1933) and F. C. Frank (1958) for the particular case of a nematic with $K_1 = K_3$. The general solution given below is due to I. E. Dzyaloshinskii (1970).}
 
 For a two-dimensional distribution,
-\[\divg  \mathbf{n} = \frac{1}{r} \frac{\dd n_\phi}{\dd\phi} + \frac{n_r}{r} = \frac{1}{r} \cos \psi \cdot (1 + \psi'),\]
-\[\curl _z \mathbf{n} = -\frac{1}{r} \frac{\dd n_\phi}{\dd\phi} + \frac{n_\phi}{r} = \frac{1}{r} \sin \psi \cdot (1 + \psi'),\]
-\[\mathbf{n} \cdot \curl  \mathbf{n} = 0,\]
+\[\nabla\cdot \mathbf{n} = \frac{1}{r} \frac{\dd n_\phi}{\dd\phi} + \frac{n_r}{r} = \frac{1}{r} \cos \psi \cdot (1 + \psi'),\]
+\[(\nabla\times\mathbf{n})_z = -\frac{1}{r} \frac{\dd n_\phi}{\dd\phi} + \frac{n_\phi}{r} = \frac{1}{r} \sin \psi \cdot (1 + \psi'),\]
+\[\mathbf{n} \cdot (\nabla\times \mathbf{n}) = 0,\]
 with $\psi' \equiv \dd\psi/\dd\phi$. In the free energy only the $K_1$ and $K_3$ terms remain:\fn{The integrand does not include the total derivative $(1 - \alpha \cos 2\psi) 2\psi' = (2\psi - \alpha \sin 2\psi)'$; this does not affect the formulation of the variational problem. We shall here derive the equation of equilibrium afresh, without reverting to the general equations (37.7), (37.8), which would in practice call for a more laborious calculation.}
 \[\int F_d r \,\dd r \,\dd\phi = \tfrac14 (K_1 + K_3) \int (1 - \alpha \cos 2\psi) (1 + \psi'^2) \,\dd\phi \dd r/r,\]
 \[\alpha = (K_3 - K_1)/(K_3 + K_1).\]
@@ -207,8 +207,8 @@ where $R$ is the radius of the cylindrical vessel, and on the axis we impose the
 \end{figure}
 
 which, as already shown, corresponds to the absence of any singularity. We have
-\[\curl _{\phi} \mathbf{n} = -\dd n_z/\dd r = -\cos \chi \cdot \dd\chi/\dd r,\]
-\[\divg  \mathbf{n} = \frac{1}{r} \frac{\dd(rn_r)}{\dd r} = -\sin \chi \frac{\dd\chi}{\dd r} + \frac{\cos \chi}{r}.\]
+\[(\nabla\times\mathbf{n})_{\phi} = -\dd n_z/\dd r = -\cos \chi \cdot \dd\chi/\dd r,\]
+\[\nabla\cdot \mathbf{n} = \frac{1}{r} \frac{\dd(rn_r)}{\dd r} = -\sin \chi \frac{\dd\chi}{\dd r} + \frac{\cos \chi}{r}.\]
 The free energy of the deformation per unit length along the z-axis is
 \[\int_0^R F_d \cdot 2\pi r \,\dd r = \pi \int_{-\infty}^{\log R} \{ (K_1 \sin^2 \chi + K_3 \cos^2 \chi) \chi'^2 + K_1 \cos^2 \chi - K_1 \sin 2\chi \cdot \chi' \} \,\dd\xi,\tag{39.4}\]
 where the prime denotes differentiation with respect to the variable $\xi = \log r$.\fn{The last term in the integrand is unimportant in stating the variational problem, but is needed when calculating the total free energy.}
@@ -244,9 +244,9 @@ The field $\mathbf{n}(\mathbf{r})$ of this axially symmetrical non-singular solu
 with the boundary conditions
 \[\chi(R) = 0, \quad \chi(0) = \frac{1}{2}\pi.\]
 Then
-\[\curl _\phi \mathbf{n} = -\cos \chi \,\dd\chi/\dd r,\]
-\[\curl _z \mathbf{n} = (1/r) \cos \chi - \sin \chi \,\dd\chi/\dd r,\]
-\[\divg  \mathbf{n} = 0.\]
+\[(\nabla\times\mathbf{n})_\phi = -\cos \chi \,\dd\chi/\dd r,\]
+\[(\nabla\times\mathbf{n})_z = (1/r) \cos \chi - \sin \chi \,\dd\chi/\dd r,\]
+\[\nabla\cdot \mathbf{n} = 0.\]
 The free energy is
 \[\int_0^R 2\pi r F_d \,\dd r = \pi \int_{-\infty}^{\log R} \{ K_2 (\sin \chi \cos \chi - \chi')^2 + K_3 \cos^4 \chi \} \,\dd\xi.\]
 The first integral of the equilibrium equation is
@@ -361,15 +361,15 @@ Let us begin with the equation for the director. If the nematic is in equilibriu
 In the general case of any motion, the right-hand side contains terms which depend on h and on the space derivatives of the velocity; in the first non-vanishing hydrodynamic approximation, we take just the terms linear in these quantities. The derivatives $\partial v_i / \partial x_k$ form a tensor, which may be divided into symmetrical and antisymmetrical parts:
 \[v_{ik} = \frac{1}{2}(\partial_i v_k + \partial_k v_i), \quad \Omega_{ik} = \frac{1}{2}(\partial_i v_k - \partial_k v_i).\tag{41.2}\]
 To determine the dependence on $\Omega_{ik}$, it is sufficient to note that, in uniform rotation of the nematic as a whole with angular velocity $\Omega$, the entire field $\mathbf{n}(\mathbf{r})$ rotates with that velocity. Such a rotation is represented by
-\[\dd\mathbf{n}/\dd t = \frac{1}{2} \curl  \mathbf{v} \times \mathbf{n} \quad \text{or} \quad \dd n_i/\dd t = \Omega_{ki} n_k;\]
-the velocity of points in a body rotating as a whole is $\mathbf{v} = \bm\Omega \times \mathbf{r}$, and so $\curl  \mathbf{v} = 2\bm\Omega$, and the rate of change of the director is given by a similar expression, $\dd\mathbf{n}/\dd t = \bm\Omega \times \mathbf{n}$. The terms depending on $v_{ik}$ are subject to the condition $\mathbf{n} \cdot \dd\mathbf{n}/\dd t = 0$, since $\mathbf{n}^2 = 1$ is constant. We thus arrive at the following general form of the equation of motion of the director:
+\[\dd\mathbf{n}/\dd t = \frac{1}{2} (\nabla\times\mathbf{v}) \times \mathbf{n} \quad \text{or} \quad \dd n_i/\dd t = \Omega_{ki} n_k;\]
+the velocity of points in a body rotating as a whole is $\mathbf{v} = \bm\Omega \times \mathbf{r}$, and so $\nabla\times \mathbf{v} = 2\bm\Omega$, and the rate of change of the director is given by a similar expression, $\dd\mathbf{n}/\dd t = \bm\Omega \times \mathbf{n}$. The terms depending on $v_{ik}$ are subject to the condition $\mathbf{n} \cdot \dd\mathbf{n}/\dd t = 0$, since $\mathbf{n}^2 = 1$ is constant. We thus arrive at the following general form of the equation of motion of the director:
 \[\dd n_i/\dd t = \Omega_{ki} n_k + \lambda(\delta_{il} - n_i n_l) n_k v_{kl} + N_i,\tag{41.3}\]
 where\fn{The notation $\mathbf{N}$ is used to show more clearly the structure of some of the following formulae, and with a view to further generalizations in \S{}44.}
 \[\mathbf{N} = \mathbf{h}/\gamma.\tag{41.4}\]
 The term $\mathbf{N}$ represents the relaxation of the director towards equilibrium under the action of the molecular field; the second term in (41.3) gives the orienting effect of the velocity gradient on the director. The coefficients $\gamma$, with the dimensions of viscosity, and $\lambda$, dimensionless, in these terms are kinetic, not thermodynamic, coefficients.\fn{The absence of terms containing the gradients of density and entropy (or temperature) on the right of (41.3) is due to the necessary invariance under spatial inversion and under a change in the sign of $\mathbf{n}$. This is further discussed in \S{}44.}
 
 The equation for the time derivative of the liquid density is the continuity equation
-\[\partial \rho / \partial t + \divg (\rho \mathbf{v}) = 0.\tag{41.5}\]
+\[\partial \rho / \partial t + \nabla\cdot (\rho \mathbf{v}) = 0.\tag{41.5}\]
 This essentially determines the hydrodynamic velocity as the material flux density per unit mass.
 
 The equation for the time derivative of the velocity is the dynamical equation
@@ -384,11 +384,11 @@ Lastly, there is an equation for the entropy. In the absence of dissipative proc
 % Source PDF 163
 \origpage{160}%
 would move with a constant entropy. The entropy conservation equation would be simply the entropy continuity equation:
-\[\partial S / \partial t + \divg (S\vect v) = 0,\]
+\[\partial S / \partial t + \nabla\cdot (S\vect v) = 0,\]
 where $S$ is the entropy per unit volume and $S\vect v$ the entropy flux density.\fn{This equation can be put in the equivalent form
 \[\frac{\dd}{\dd t} (S/\rho) = \pd{}{t} (S/\rho) + (\vect v \cdot \nabla) (S/\rho) = 0,\]
 which expresses the constancy of the entropy per unit mass transported by the liquid particles.} When dissipative processes are included, the entropy equation becomes
-\[\pd{S}{t} + \divg (S\vect v + \mathbf{q}/T) = 2R/T.\tag{41.8}\]
+\[\pd{S}{t} + \nabla\cdot (S\vect v + \mathbf{q}/T) = 2R/T.\tag{41.8}\]
 Here $R$ is the dissipative function, and $2R/T$ gives\fn{$2R$ itself is, as in \S{}34, the rate of dissipation of mechanical energy (\emph{FM}, \S{}79).} the rate of increase of entropy; it is a quadratic form in the components of the tensor $v_{ik}$, the vector $\mathbf{h}$, and the temperature gradient vector $\nabla T$. The vector $\mathbf{q}$ is the heat flux density, related to the thermal conductivity. The components of this vector are linear functions of the temperature gradient components:
 \[q_i = -\kappa_{ik} \partial_k T.\tag{41.9}\]
 In a nematic medium, the thermal conductivity coefficient tensor $\kappa_{ik}$ has two independent components and may be put in the form
@@ -396,7 +396,7 @@ In a nematic medium, the thermal conductivity coefficient tensor $\kappa_{ik}$ h
 where $\kappa_{\parallel}$ and $\kappa_{\perp}$ describe the thermal conductivity in the directions longitudinal and transverse relative to $\mathbf{n}$.
 
 The energy conservation law in hydrodynamics is expressed by
-\[\pd{}{t} \left( \frac{1}{2} \rho v^2 + E \right) + \divg  \mathbf{Q} = 0,\tag{41.11}\]
+\[\pd{}{t} \left( \frac{1}{2} \rho v^2 + E \right) + \nabla\cdot \mathbf{Q} = 0,\tag{41.11}\]
 where $E$ is the internal energy density and $\mathbf{Q}$ the energy flux density. The energy density is $E = E_0 + E_d$, where $E_0(\rho, S)$ relates to the undeformed homogeneous medium and $E_d$ is due to the distortion of the field $\mathbf{n}(r)$. According to the remark at the end of \S{}37, $E_d$ is the same as the free energy $F_d$ (37.1), except that the elastic moduli $K_1, K_2, K_3$ are supposed to be expressed in terms of the density and the entropy, not the temperature.
 
 The energy conservation law is, of course, contained in the equations of motion. We shall use it to establish the relation between the function $R$, the tensor $\sigma_{ik}$ and the vector $\mathbf{N}$ defined above.
@@ -412,9 +412,9 @@ Let us consider separately the last term. With $\Pi_{ki}$ from (37.6), we write
 &= \left\{ \frac{\partial E_d}{\partial n_i} - \partial_k \Pi_{ki} \right\} \pd{n_i}{t} + \partial_k \left( \Pi_{ki} \pd{n_i}{t} \right) \\
 &= -\mathbf{h} \cdot \partial \mathbf{n} / \partial t + \partial_k (\Pi_{ki} \partial n_i / \partial t); \end{aligned}\]
 here we replace $\mathbf{H}$ by $\mathbf{h}$, since the longitudinal part of $\mathbf{H}$ disappears at once by virtue of the equation $\mathbf{n} \cdot \partial \mathbf{n} / \partial t = 0$. Substituting $\partial \mathbf{n} / \partial t$ from (41.3), we write
-\[\left( \pd{E_d}{t} \right)_{\rho, S} = (v_k \partial_k n_i + \Omega_{ik} n_k - \lambda v_{ik} n_k) h_i - \mathbf{N} \cdot \mathbf{h} + \divg (\dots)\]
+\[\left( \pd{E_d}{t} \right)_{\rho, S} = (v_k \partial_k n_i + \Omega_{ik} n_k - \lambda v_{ik} n_k) h_i - \mathbf{N} \cdot \mathbf{h} + \nabla\cdot (\dots)\]
 and, separating another total divergence,
-\[\left( \pd{E_d}{t} \right)_{\rho, S} = -\mathbf{G} \cdot \mathbf{v} - h^2 / \gamma + \divg (\dots),\tag{41.13}\]
+\[\left( \pd{E_d}{t} \right)_{\rho, S} = -\mathbf{G} \cdot \mathbf{v} - h^2 / \gamma + \nabla\cdot (\dots),\tag{41.13}\]
 where
 \[G_i = -h_k \partial_i n_k + \frac{1}{2} \partial_k (n_i h_k - n_k h_i) - \frac{1}{2} \lambda \partial_k (n_i h_k + n_k h_i).\tag{41.14}\]
 Here and henceforward, the total divergences are not written in full, so as to make the formulae less complicated; these terms are not important in solving the problem stated, though we shall return to them at the end of the section.
@@ -430,11 +430,11 @@ The definition of the tensor $\sigma_{ik}^{(r)}$ is not unique: the expression (
 % Source PDF 165
 \origpage{162}%
 Substituting (41.15) in (41.13) and separating in one term a total divergence (using the symmetry of $\sigma_{ik}^{(r)}$), we get\fn{Since $E_0 = E_0(\rho, S)$, $(\partial_i E_d)_{\rho, S} = (\partial_i E)_{\rho, S}$.}
-\[\left( \pd{E_d}{t} \right)_{\rho, S} = -\mathbf{N} \cdot \mathbf{h} + \sigma_{ik}^{(r)} v_{ik} - (\partial_i E)_{\rho, S} v_i + \divg (\dots).\tag{41.17}\]
+\[\left( \pd{E_d}{t} \right)_{\rho, S} = -\mathbf{N} \cdot \mathbf{h} + \sigma_{ik}^{(r)} v_{ik} - (\partial_i E)_{\rho, S} v_i + \nabla\cdot (\dots).\tag{41.17}\]
 Lastly, substituting in (41.12) the time derivatives from (41.5), (41.7), (41.8) and (41.17), and expressing the partial derivative (with $\rho$ and $S$ constant) of $E$ in terms of the total derivative by
 \[\partial_i E = (\partial_i E)_{\rho, S} + \mu \partial_i \rho + T \partial_i S,\]
 we find after some algebra (separating total divergences)
-\[\pd{}{t} \left( \frac{1}{2} \rho \mathbf{v}^2 + E \right) = -\sigma_{ik}' v_{ik} - \mathbf{N} \cdot \mathbf{h} + (1/T) \mathbf{q} \cdot \nabla T + 2R + \divg (\dots),\tag{41.18}\]
+\[\pd{}{t} \left( \frac{1}{2} \rho \mathbf{v}^2 + E \right) = -\sigma_{ik}' v_{ik} - \mathbf{N} \cdot \mathbf{h} + (1/T) \mathbf{q} \cdot \nabla T + 2R + \nabla\cdot (\dots),\tag{41.18}\]
 where $\sigma_{ik}'$ is related to $\sigma_{ik}$ by
 \[\sigma_{ik} = -p \delta_{ik} + \sigma_{ik}^{(r)} + \sigma_{ik}',\tag{41.19}\]
 and the pressure is thermodynamically defined:
@@ -476,7 +476,7 @@ This actually involves only the transverse (relative to the subscript $k$) compo
 \[\Pi_{ik} = \Pi_{ik}^{(t)} + \Pi_{il} n_k n_l,\]
 so that $\Pi_{ik}^{(t)} n_k = 0$, only the $\Pi_{ik}^{(t)}$ terms remain in (41.23).
 
-Lastly, let us consider the total divergence terms, which so far have not been written out. Comparison of (41.18) and (41.11) shows that the argument of div in all these terms determines the energy flux density. The final result thus obtained is
+Lastly, let us consider the total divergence terms, which so far have not been written out. Comparison of (41.18) and (41.11) shows that the argument of the divergence operator in all these terms determines the energy flux density. The final result thus obtained is
 \[\begin{aligned} Q_i &= (W + \frac{1}{2}v^2)v_i - \Pi_{ik} \{ -v_l \partial_l n_k + \Omega_{li} n_l + \lambda n_l (v_{kl} - n_k n_m v_{lm}) \} \\
 &\quad + \frac{1}{2}(n_i h_k - n_k h_i)v_k + \frac{1}{2}\lambda(n_i h_k + n_k h_i)v_k - \sigma_{ik}' v_k - \kappa_{ik} \partial_k T, \end{aligned}\tag{41.24}\]
 where $W = p + E$ is the heat function. The first term is the same as the energy flux in ordinary fluid dynamics.
@@ -511,7 +511,7 @@ where the suffixes, $\alpha, \beta, \gamma$ take the values $x$ and $y$. Since w
 \[\eta_2 \eta_5 > \eta_4^2.\tag{42.6}\]
 A nematic medium thus has a total of nine kinetic coefficients: five viscosity coefficients, two thermal conductivities, the coefficient $\gamma$ (which also has the dimensions of viscosity), and the non-dissipative dimensionless coefficient $\lambda$.
 
-The number of viscosity coefficients which appear in the equations of motion is smaller in the important case where the fluid in motion may be regarded as incompressible; for this, its velocity must be much less than that of sound. The equation of continuity for an incompressible fluid is just $\divg  \mathbf{v} \equiv v_{ll} = 0$. The second term in the stress tensor (42.4) disappears, and the third becomes constant $\times \delta_{ik}(n_l n_m v_{lm})$. The latter term makes no contribution to the dissipative function, since it gives zero in the product $\sigma_{ik}' v_{ik}$ because of the resulting factor $v_{ik} \delta_{ik} = v_{kk} = 0$; it has the same tensor structure as $-p \delta_{ik}$ in the complete stress tensor $\sigma_{ik}$. On the other hand, in incompressible fluid dynamics the pressure appears (like the velocity) as just one of the unknown functions of coordinates and time, determined by solving the equations of motion; it is here not a thermodynamic quantity related to other similar ones by the equation of state. The terms $-p \delta_{ik}$ and constant $\times \delta_{ik}(n_l n_m v_{lm})$ in the stress tensor can therefore be combined; this simply amounts to redefining the pressure. The viscous stress tensor for an incompressible nematic fluid therefore reduces to
+The number of viscosity coefficients which appear in the equations of motion is smaller in the important case where the fluid in motion may be regarded as incompressible; for this, its velocity must be much less than that of sound. The equation of continuity for an incompressible fluid is just $\nabla\cdot \mathbf{v} \equiv v_{ll} = 0$. The second term in the stress tensor (42.4) disappears, and the third becomes constant $\times \delta_{ik}(n_l n_m v_{lm})$. The latter term makes no contribution to the dissipative function, since it gives zero in the product $\sigma_{ik}' v_{ik}$ because of the resulting factor $v_{ik} \delta_{ik} = v_{kk} = 0$; it has the same tensor structure as $-p \delta_{ik}$ in the complete stress tensor $\sigma_{ik}$. On the other hand, in incompressible fluid dynamics the pressure appears (like the velocity) as just one of the unknown functions of coordinates and time, determined by solving the equations of motion; it is here not a thermodynamic quantity related to other similar ones by the equation of state. The terms $-p \delta_{ik}$ and constant $\times \delta_{ik}(n_l n_m v_{lm})$ in the stress tensor can therefore be combined; this simply amounts to redefining the pressure. The viscous stress tensor for an incompressible nematic fluid therefore reduces to
 \[\sigma_{ik}' = 2\eta_1 v_{ik} + (\eta_3 - 2\eta_1)(n_i n_l v_{kl} + n_k n_l v_{il}) + (\tilde{\eta}_2 + \eta_1 - 2\eta_3) n_i n_k n_l n_m v_{lm},\tag{42.7}\]
 where $\tilde{\eta}_2 = \eta_2 + \eta_5 - 2\eta_4$; it contains only three independent viscosity coefficients. The corresponding dissipative function is (with the $z$-axis along $\mathbf{n}$)
 \[\begin{aligned}2R &= 2\eta_1 (v_{\alpha\beta} - \frac{1}{2} \delta_{\alpha\beta} v_{\gamma\gamma})^2 + \tilde{\eta}_2 v_{zz}^2 + 2\eta_3 v_{\alpha z}^2 \\ &\quad+ \frac{1}{T} \{ \kappa_{\parallel} (\partial_z T)^2 + \kappa_{\perp} (\partial_\alpha T)^2 \} + h^2 / \gamma,\end{aligned}\tag{42.8}\]
@@ -566,10 +566,10 @@ The remaining types of oscillation in nematics have a dispersion relation simila
 
 % Source PDF 170
 \origpage{167}%
-In turn, it follows that in such oscillations the fluid may be regarded as incompressible.\fn{It may be recalled (see FM, \S{}10) that a fluid in non-steady motion may be regarded as incompressible if $v \ll c$ and $\tau \gg l/c$, where $\tau$ and $l$ are the times and distances over which the velocity changes appreciably. For oscillatory motion, the first condition is always satisfied at sufficiently low oscillation amplitudes, while the second implies that $\omega/k\ll c$.} The continuity equation then reduces to $\divg  \mathbf{v} = 0$ or, for a plane wave, $\mathbf{k} \cdot \mathbf{v} = 0$. The oscillations considered are therefore transverse shear oscillations relative to the velocity oscillations.
+In turn, it follows that in such oscillations the fluid may be regarded as incompressible.\fn{It may be recalled (see FM, \S{}10) that a fluid in non-steady motion may be regarded as incompressible if $v \ll c$ and $\tau \gg l/c$, where $\tau$ and $l$ are the times and distances over which the velocity changes appreciably. For oscillatory motion, the first condition is always satisfied at sufficiently low oscillation amplitudes, while the second implies that $\omega/k\ll c$.} The continuity equation then reduces to $\nabla\cdot \mathbf{v} = 0$ or, for a plane wave, $\mathbf{k} \cdot \mathbf{v} = 0$. The oscillations considered are therefore transverse shear oscillations relative to the velocity oscillations.
 
 To investigate these various oscillations, we linearize the equations of motion, putting $\mathbf{n} = \mathbf{n}_0 + \delta\mathbf{n}$, $p = p_0 + \delta p$. In the first approximation, the molecular field is linear in the derivatives of $\mathbf{n}$, and therefore linear in $\delta\mathbf{n}$:
-\[\mathbf{H} = K_1 \nabla \divg  \delta\mathbf{n} - K_2 \curl  [\mathbf{n}_0 (\mathbf{n}_0 \cdot \curl  \delta\mathbf{n})] + K_3 \curl  [\mathbf{n}_0 \times (\mathbf{n}_0 \times \curl  \delta\mathbf{n})].\tag{43.4}\]
+\[\mathbf{H} = K_1 \nabla(\nabla\cdot \delta\mathbf{n}) - K_2 \nabla\times [\mathbf{n}_0 (\mathbf{n}_0 \cdot (\nabla\times \delta\mathbf{n}))] + K_3 \nabla\times [\mathbf{n}_0 \times (\mathbf{n}_0 \times (\nabla\times \delta\mathbf{n}))].\tag{43.4}\]
 The first term in the ``reactive'' part of the stress tensor (41.16) is quadratic in $\delta\mathbf{n}$ and is therefore to be omitted. We have also to omit the quadratic terms which arise in taking the tensor divergence $\partial_k \sigma_{ik}^{(r)}$ in (41.7) and $(\mathbf{v} \cdot \nabla) \mathbf{v}$ on the left-hand side. This equation thus becomes
 \[\rho \partial v_i / \partial t = -\partial_i \delta p + \frac{1}{2} (n_{0i} \partial_k h_k - n_{0k} \partial_k h_i) - \frac{1}{2} \lambda (n_{0i} \partial_k h_k + n_{0k} \partial_k h_i) + \partial_k \sigma_{ik}.\tag{43.5}\]
 In (41.3), it is sufficient to replace $\mathbf{n}$ by $\mathbf{n}_0$ in the first two terms on the right and omit $(\mathbf{v} \cdot \nabla) \delta\mathbf{n}$ on the left:
@@ -676,12 +676,12 @@ with $\kappa_{ik}$ from (41.10). For oscillations with $\delta T \propto \exp(\i
 
 \emph{Cholesteric liquid crystals or cholesterics} differ from nematics in that there is no centre of inversion among their symmetry elements. The directions $\mathbf{n}$ and $-\mathbf{n}$ of the director remain equivalent; see \emph{SP 1}, \S{}140.
 
-The absence of a centre of symmetry has the result that the free energy of a deformation may contain a term linear in the derivatives---the pseudoscalar $\mathbf{n} \cdot \curl  \mathbf{n}$. The general form of the free energy may be written as
-\[F_d = \frac{1}{2} K_1 (\divg  \mathbf{n})^2 + \frac{1}{2} K_2 (\mathbf{n} \cdot \curl  \mathbf{n} + q)^2 + \frac{1}{2} K_3 (\mathbf{n} \times \curl  \mathbf{n})^2,\tag{44.1}\]
+The absence of a centre of symmetry has the result that the free energy of a deformation may contain a term linear in the derivatives---the pseudoscalar $\mathbf{n} \cdot (\nabla\times \mathbf{n})$. The general form of the free energy may be written as
+\[F_d = \frac{1}{2} K_1 (\nabla\cdot \mathbf{n})^2 + \frac{1}{2} K_2 (\mathbf{n} \cdot (\nabla\times \mathbf{n}) + q)^2 + \frac{1}{2} K_3 (\mathbf{n} \times (\nabla\times \mathbf{n}))^2,\tag{44.1}\]
 where $q$ is a parameter having the dimensions of reciprocal length. This difference causes a fundamental change in the nature of the equilibrium state of the medium (in the absence of external interactions): it is no longer uniform in space ($\mathbf{n} = \text{constant}$) as in nematics.
 
 The equilibrium state of a cholesteric corresponds to a distribution of directions of $\mathbf{n}$ for which
-\[\divg  \mathbf{n} = 0, \quad \mathbf{n} \cdot \curl  \mathbf{n} = -q, \quad \mathbf{n} \times \curl  \mathbf{n} = 0;\tag{44.2}\]
+\[\nabla\cdot \mathbf{n} = 0, \quad \mathbf{n} \cdot (\nabla\times \mathbf{n}) = -q, \quad \mathbf{n} \times (\nabla\times \mathbf{n}) = 0;\tag{44.2}\]
 the free energy (44.1) then has its minimum value of zero. The solution of these equations is
 \[n_x = \cos qz, \quad n_y = \sin qz, \quad n_z = 0.\tag{44.3}\]
 This \emph{helicoidal} structure can be regarded as the result of twisting about the $z$-axis a nematic medium originally oriented with $\mathbf{n} = \text{constant}$ in one direction in the $xy$-plane. The orientational symmetry of a cholesteric is periodic in one direction in space (the $z$-axis). The vector $\mathbf{n}$ returns to its previous value after every interval $2\pi/q$ in the $z$-direction; since $\mathbf{n}$ and $-\mathbf{n}$ have equivalent directions, however, the true period of repetition of the structure is half this, or $\pi/q$. Of course, the macroscopic description of the helicoidal structure of a cholesteric by the equations (44.3) is meaningful only if the pitch of the structure is much greater than molecular dimensions. In actual cholesterics this condition is satisfied ($\pi/q \sim 10^{-5}$ cm).
@@ -747,17 +747,17 @@ As always in elasticity, the spatial variation of all quantities will be assumed
 
 Under these assumptions, and using the symmetry of the medium, we find for the free energy of the deformation of the smectic
 \[\left. \begin{aligned} F_d &= F - F_0(T) \\
-&= \frac{1}{2}(A/\rho_0)(\rho - \rho_0)^2 + C(\rho - \rho_0)\partial u/\partial z + \frac{1}{2}B\rho_0(\partial u/\partial z)^2 + \frac{1}{2}K_1(\Delta_\perp u)^2, \\
-\Delta_\perp &= \partial^2/\partial x^2 + \partial^2/\partial y^2. \end{aligned} \right\}\tag{45.1}\]
-A term\fn{Such as occurred in \emph{SP} 1, \S{}137.} $(\partial u/\partial z)\Delta_\perp u$ is prohibited by the assumed equivalence of the two directions of the $z$-axis, i.e.~by the symmetry under the transformation $u \rightarrow -u$, $z \rightarrow -z$, $x, y \rightarrow x$, $y$ (reflection in the $xy$-plane) or $u \rightarrow -u$, $z \rightarrow -z$, $y \rightarrow -y$, $x \rightarrow x$ (rotation about the horizontal second-order axis, the $x$-axis); for the same reason, there is no term $(\rho - \rho_0)\Delta_\perp u$. Including the first term of the expansion in second derivatives (which does not appear in the elasticity theory for solids) is necessary since $F_d$ does not contain first derivatives with respect to $x$ and $y$. The stability conditions for the undeformed state, i.e.~the conditions for the energy (45.1) to be positive, are
+&= \frac{1}{2}(A/\rho_0)(\rho - \rho_0)^2 + C(\rho - \rho_0)\partial u/\partial z + \frac{1}{2}B\rho_0(\partial u/\partial z)^2 + \frac{1}{2}K_1(\nabla_\perp^2 u)^2, \\
+\nabla_\perp^2 &= \partial^2/\partial x^2 + \partial^2/\partial y^2. \end{aligned} \right\}\tag{45.1}\]
+A term\fn{Such as occurred in \emph{SP} 1, \S{}137.} $(\partial u/\partial z)\nabla_\perp^2 u$ is prohibited by the assumed equivalence of the two directions of the $z$-axis, i.e.~by the symmetry under the transformation $u \rightarrow -u$, $z \rightarrow -z$, $x, y \rightarrow x$, $y$ (reflection in the $xy$-plane) or $u \rightarrow -u$, $z \rightarrow -z$, $y \rightarrow -y$, $x \rightarrow x$ (rotation about the horizontal second-order axis, the $x$-axis); for the same reason, there is no term $(\rho - \rho_0)\nabla_\perp^2 u$. Including the first term of the expansion in second derivatives (which does not appear in the elasticity theory for solids) is necessary since $F_d$ does not contain first derivatives with respect to $x$ and $y$. The stability conditions for the undeformed state, i.e.~the conditions for the energy (45.1) to be positive, are
 \[A > 0, \quad B > 0, \quad AB > C^2.\tag{45.2}\]
 The use of the notation $K_1$ in (45.1), as in (37.1), is deliberate. A deformation of a layer structure of smectics can be described by a distribution $\mathbf{n}(\mathbf{r})$ of the director, regarded as the normal to the deformed layers specified by the equations $u(\mathbf{r}) = \text{constant}$. For a small distortion of the layers,
 \[n_x \cong \partial u/\partial x, \quad n_y \cong \partial u/\partial y, \quad n_z \cong 1,\tag{45.3}\]
-and then $(\Delta_\perp u)^2 = (\divg  \mathbf{n})^2$, which is just the quantity in the corresponding term in (37.1). The coefficients $B$ and $C$ in (45.1), however, characterize the specific crystal nature of smectics which distinguishes them from nematics.\fn{The director $\mathbf{n}$ (regarded as the preferred direction of orientation of the molecules in the layers) is not an independent hydrodynamic variable in smectics A. With a variable $\mathbf{n}$ in nematic hydrodynamics it is characteristic that a uniform rotation of $\mathbf{n}(\mathbf{r})$ throughout the body causes no change in the energy. It is for this reason that a slow change in $\mathbf{n}$ through the body involves only a small change in the energy, which depends only on the derivatives of $\mathbf{n}$ and can be expanded in powers of these. In smectics, however, such a rotation alters the orientation relative to the layer structure and would change the energy considerably. In smectics C, where the director is at some definite angle to the normal, a uniform rotation of $\vect n$ about the normals at a constant inclination would again not affect the energy. This provides another hydrodynamic variable, namely the component of $\vect n$ in the plane of the layers.}
+and then $(\nabla_\perp^2 u)^2 = (\nabla\cdot \mathbf{n})^2$, which is just the quantity in the corresponding term in (37.1). The coefficients $B$ and $C$ in (45.1), however, characterize the specific crystal nature of smectics which distinguishes them from nematics.\fn{The director $\mathbf{n}$ (regarded as the preferred direction of orientation of the molecules in the layers) is not an independent hydrodynamic variable in smectics A. With a variable $\mathbf{n}$ in nematic hydrodynamics it is characteristic that a uniform rotation of $\mathbf{n}(\mathbf{r})$ throughout the body causes no change in the energy. It is for this reason that a slow change in $\mathbf{n}$ through the body involves only a small change in the energy, which depends only on the derivatives of $\mathbf{n}$ and can be expanded in powers of these. In smectics, however, such a rotation alters the orientation relative to the layer structure and would change the energy considerably. In smectics C, where the director is at some definite angle to the normal, a uniform rotation of $\vect n$ about the normals at a constant inclination would again not affect the energy. This provides another hydrodynamic variable, namely the component of $\vect n$ in the plane of the layers.}
 
 % Source PDF 178
 \origpage{175}%
-In the approximation (45.3), $\mathbf{n} \cdot \curl  \mathbf{n} \cong \curl _z \mathbf{n} = 0$. The term $\mathbf{n} \cdot \curl  \mathbf{n}$ thus does not occur in the free energy of smectics, nor therefore does the cholesteric distortion of the structure (\S{}44), whether or not the symmetry elements include a centre of inversion.
+In the approximation (45.3), $\mathbf{n} \cdot (\nabla\times \mathbf{n}) \cong (\nabla\times\mathbf{n})_z = 0$. The term $\mathbf{n} \cdot (\nabla\times \mathbf{n})$ thus does not occur in the free energy of smectics, nor therefore does the cholesteric distortion of the structure (\S{}44), whether or not the symmetry elements include a centre of inversion.
 
 The equations of equilibrium of a smectic are found by minimizing the total free energy with respect to the variables $\rho$ and $u$, with the added condition $\int \rho \,\dd V = \text{constant}$, expressing the constancy of the total mass of the body. Minimizing the difference
 \[\int F_d \,\dd V - \lambda \int \rho \,\dd V\]
@@ -774,17 +774,17 @@ and comparison with (5.4) shows that
 When $m = 0$, $\sigma = \frac{1}{2}$, the value for a liquid.
 
 Eliminating the density change from (45.1) and (45.4) gives the free energy in terms of $u$ only:
-\[F_d = \frac{1}{2}\rho_0 B'(\partial u/\partial z)^2 + \frac{1}{2}K_1(\Delta_\perp u)^2,\tag{45.6}\]
+\[F_d = \frac{1}{2}\rho_0 B'(\partial u/\partial z)^2 + \frac{1}{2}K_1(\nabla_\perp^2 u)^2,\tag{45.6}\]
 where
 \[B' = B - C^2/A.\tag{45.7}\]
 Variation of the total free energy with respect to $u$ now gives, after some integrations by parts,
 \[\delta \int F_d \,\dd V = - \int F_z \delta u \,\dd V,\tag{45.8}\]
 where
-\[F_z = \rho_0 B' \partial^2 u / \partial z^2 - K_1 \Delta_\perp^2 u.\tag{45.9}\]
+\[F_z = \rho_0 B' \partial^2 u / \partial z^2 - K_1 \nabla_\perp^4 u.\tag{45.9}\]
 Evidently $F_z$ is the force per unit volume acting in the $z$-direction in the deformed smectic if the density change is not ``adjusted'' to the deformation.
 
 In equilibrium, $F_z = 0$, and the displacement $u$ satisfies the linear differential equation
-\[\rho_0 B' \partial^2 u / \partial z^2 - K_1 \Delta_\perp^2 u = 0.\tag{45.10}\]
+\[\rho_0 B' \partial^2 u / \partial z^2 - K_1 \nabla_\perp^4 u = 0.\tag{45.10}\]
 If the body is also subjected to externally applied body forces, these must be included on the left-hand side; cf.~(2.8).
 
 % Source PDF 179
@@ -792,7 +792,7 @@ If the body is also subjected to externally applied body forces, these must be i
 The ratio $\sqrt{(K_1/\rho_0 B')}$ has the dimensions of length, and a rough estimate of it is $\sqrt{(K_1/\rho_0 B')} \sim a$, where $a$ is the period of the one-dimensional structure, i.e.~the distance between layers. If the smectic is subjected to a deformation that varies considerably in the $xy$-plane over distances $\sim l_\perp \gg a$, then it follows from (45.10) that in the $z$-direction the deformation varies considerably only over distances $l_\parallel \sim l_\perp^2/a \gg l_\perp$.
 
 As an example, let us find the Green's function for (45.10), i.e.~the displacement $u = G_{zz}(\mathbf{r}) \equiv G(\mathbf{r})$ at a variable point $\mathbf{r}$ due to a single concentrated force applied at $\mathbf{r} = 0$ and acting in the $z$-direction; cf.~\S{}8, Problem. This function satisfies the equation
-\[\rho_0 B \partial^2 G / \partial z^2 - K_1 \Delta_\perp^2 G + \delta(\mathbf{r}) = 0.\tag{45.11}\]
+\[\rho_0 B \partial^2 G / \partial z^2 - K_1 \nabla_\perp^4 G + \delta(\mathbf{r}) = 0.\tag{45.11}\]
 Taking the Fourier transform of this equation (i.e.~multiplying it by $\e^{-\ii\mathbf{k}\cdot\mathbf{r}}$ and integrating over $\dd^3x$), we find for the Fourier components of $G(\mathbf{r})$
 \[G_{\mathbf{k}} = [\rho_0 B' k_z^2 + K_1 k_\perp^4]^{-1},\]
 where $k_\perp^2 = k_x^2 + k_y^2$. The inverse Fourier transformation gives the function sought, as the integral
@@ -813,7 +813,7 @@ Since at the same time the displacement in the rotation considered is $u = \text
 In this form the expression is valid for any dependence of $u$ on $x$; if $u$ depends on $y$ also, $(\partial u/\partial x)^2$ becomes $(\nabla_{\perp} u)^2$.
 
 Taking this effect into account, we must write the free energy (45.6) as
-\[F_d = \frac{1}{2}\rho_0 B' \left[ \pd{u}{z} - \frac{1}{2} \left( \pd{u}{x} \right)^2 - \frac{1}{2} \left( \pd{u}{y} \right)^2 \right]^2 + \frac{1}{2} K_1 (\Delta_{\perp} u)^2.\tag{45.13}\]
+\[F_d = \frac{1}{2}\rho_0 B' \left[ \pd{u}{z} - \frac{1}{2} \left( \pd{u}{x} \right)^2 - \frac{1}{2} \left( \pd{u}{y} \right)^2 \right]^2 + \frac{1}{2} K_1 (\nabla_\perp^2 u)^2.\tag{45.13}\]
 This expression will be used in the Problem.
 
 \par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
@@ -842,7 +842,7 @@ Bearing this in mind, we find that the deformation around a dislocation in a sme
 where $F_z$ is the ``internal stress'' body force (45.9). We also use the strain tensor corresponding to the displacement $u_z = u$; its non-zero components are
 \[u_{zz} = \partial u / \partial z, \quad u_{xz} = \frac{1}{2} \partial u / \partial x, \quad u_{yz} = \frac{1}{2} \partial u / \partial y.\tag{46.2}\]
 The force (45.9) can be put in the form (46.1) if we express the stress tensor in terms of the strain tensor by $\sigma_{ik} = \lambda_{iklm} u_{lm}$, with\fn{The remaining components $\lambda_{iklm}$ can be chosen so that $F_x = F_y = 0$; these components do not occur in (46.4).}
-\[\lambda_{zzzz} = \rho_0 B', \quad \lambda_{zxzx} = \lambda_{zyzy} = -K_1 \Delta_\perp, \quad \lambda_{zxzy} = \lambda_{zxzz} = \lambda_{zyzz} = 0;\tag{46.3}\]
+\[\lambda_{zzzz} = \rho_0 B', \quad \lambda_{zxzx} = \lambda_{zyzy} = -K_1 \nabla_\perp^2, \quad \lambda_{zxzy} = \lambda_{zxzz} = \lambda_{zyzz} = 0;\tag{46.3}\]
 some of these are operators.
 
 Formula (27.10) for the displacement $u_z = u$ becomes
@@ -885,7 +885,7 @@ percolation of matter through a one-dimensional structure at rest, as described 
 
 In adiabatic motion, each element of the liquid transfers its constant entropy $s$ (per unit mass); if at some initial instant $s$ is constant throughout the medium, it remains so. Since the condition of constant $s$ relates to the entropy per unit mass, it will be convenient to use the internal energy of the medium per unit mass also; this will be denoted by $\varepsilon$. For a deformed smectic, $\varepsilon$ is given by a formula analogous to (45.1):
 \[\begin{aligned} \varepsilon_d &= \varepsilon - \varepsilon_0(s) \\
-&= \frac{1}{2}(A/\rho_0^2)(\rho - \rho_0)^2 + (C/\rho_0)(\rho - \rho_0)\partial u/\partial z + \frac{1}{2}B(\partial u/\partial z)^2 + \frac{1}{2}(K_1/\rho_0)(\Delta_{\perp} u)^2, \end{aligned}\tag{47.1}\]
+&= \frac{1}{2}(A/\rho_0^2)(\rho - \rho_0)^2 + (C/\rho_0)(\rho - \rho_0)\partial u/\partial z + \frac{1}{2}B(\partial u/\partial z)^2 + \frac{1}{2}(K_1/\rho_0)(\nabla_\perp^2 u)^2, \end{aligned}\tag{47.1}\]
 where $\rho_0$ is the density of the undeformed medium; the coefficients $A$, $B$, $C$ here are not the same as in (45.1), being now the adiabatic values of the elastic moduli (assumed to be expressed as functions of $s$), not the isothermal ones as in (45.1). The isothermal and adiabatic values of $K$ are equal, for the same reasons as in nematics; see the end of \S{}37.\fn{Strictly speaking, $\partial u/\partial z$ in (47.1) should be written as $\partial u/\partial z - \delta_0(s)$, where $\delta_0(s)$ is the value of $\partial u/\partial z$ for entropy $s$ in the absence of external forces. Considering the motion with a given $s$, we can take as the undeformed state this particular state and put $\delta_0(s) = 0$. It should be emphasized, however, that we then cannot, for example, differentiate the expression (47.1) with respect to $s$ in order to determine the temperature from $T = (\partial \varepsilon / \partial s)_\rho$.}
 
 The volume of unit mass is $1/\rho$. The thermodynamic relation for the energy differential is therefore
@@ -896,7 +896,7 @@ The pressure in the medium can therefore be found by differentiating the express
 The sequence of operations in constructing the equations of motion of smectics is then very similar to the derivation of those of nematics in \S{}41. To emphasize this analogy, we shall, as in \S{}41, use the energy $E = \rho\varepsilon$ and the entropy $S = \rho s$ per unit volume.
 
 The equation of continuity has the usual form\fn{Although we are ultimately concerned only with the linearized equations of motion, the linearization will not be performed at every stage of the derivation, since this would complicate the formulae.}
-\[\partial\rho/\partial t + \divg (\rho \mathbf{v}) = 0.\tag{47.3}\]
+\[\partial\rho/\partial t + \nabla\cdot (\rho \mathbf{v}) = 0.\tag{47.3}\]
 The dynamical equation for the velocity must have the form
 \[\rho \dd v_i/\dd t = \partial_k \sigma_{ik};\tag{47.4}\]
 cf.~(41.7). The form of the stress tensor will be established later.
@@ -909,25 +909,25 @@ The quantity $-N$ gives the rate of percolation, i.e.~the velocity of the liquid
 one-dimensional lattice; it is a transport quantity, and an expression for it will be derived later.
 
 Lastly, the entropy equation, taking account of dissipative processes in the medium, has the form (41.8):
-\[\pd{S}{t} + \divg (S\mathbf{v} + \mathbf{q}/T) = 2R/T.\tag{47.6}\]
+\[\pd{S}{t} + \nabla\cdot (S\mathbf{v} + \mathbf{q}/T) = 2R/T.\tag{47.6}\]
 As in \S{}41, we calculate the time derivative of the total energy per unit volume of the medium, which appears in the energy conservation equation (41.11). The only difference is in the form of the last term in (41.12): we now have\fn{Here and henceforward, we neglect the change in the elastic moduli within the medium.}
-\[\begin{aligned} \left( \pd{E_d}{t} \right)_{\rho, s} &= \left( \frac{\partial E_d}{\partial(\partial_z u)} \right)_{\rho, s} \pd{}{z} \pd{u}{t} + K_1(\Delta_{\perp} u) \left( \Delta_{\perp} \pd{u}{t} \right) \\
-&= -h \pd{u}{t} + \divg  \{ \dots \}; \end{aligned}\tag{47.7}\]
+\[\begin{aligned} \left( \pd{E_d}{t} \right)_{\rho, s} &= \left( \frac{\partial E_d}{\partial(\partial_z u)} \right)_{\rho, s} \pd{}{z} \pd{u}{t} + K_1(\nabla_\perp^2 u) \left( \nabla_\perp^2 \pd{u}{t} \right) \\
+&= -h \pd{u}{t} + \nabla\cdot \{ \dots \}; \end{aligned}\tag{47.7}\]
 as in \S{}41, the total divergence terms are not written out. The notation here is
-\[\begin{aligned} h &= \pd{}{z} \left( \frac{\partial E_d}{\partial(\partial_z u)} \right)_{\rho, s} - K_1 \Delta_{\perp}^2 u \\
-&= \rho_0 B \frac{\partial^2 u}{\partial z^2} + C \pd{(\rho - \rho_0)}{z} - K_1 \Delta_{\perp}^2 u. \end{aligned}\tag{47.8}\]
+\[\begin{aligned} h &= \pd{}{z} \left( \frac{\partial E_d}{\partial(\partial_z u)} \right)_{\rho, s} - K_1 \nabla_\perp^4 u \\
+&= \rho_0 B \frac{\partial^2 u}{\partial z^2} + C \pd{(\rho - \rho_0)}{z} - K_1 \nabla_\perp^4 u. \end{aligned}\tag{47.8}\]
 If $h$ is regarded as the $z$-component of a vector $\mathbf{h} = \mathbf{n}h$ (where $\mathbf{n}$ is a unit vector in the $z$-direction), we can easily see that this vector may be written as a divergence:
 \[h_i = \partial_k \sigma_{ik}^{(r)},\tag{47.9}\]
 where the symmetrical tensor $\sigma_{ik}^{(r)}$ has the components
 \[\left.\begin{gathered}
-\sigma_{xx}^{(r)}=\sigma_{yy}^{(r)}=K_1\Delta_\perp\,\partial u/\partial z,\qquad
+\sigma_{xx}^{(r)}=\sigma_{yy}^{(r)}=K_1\nabla_\perp^2\,\partial u/\partial z,\qquad
 \sigma_{zz}^{(r)}=\rho_0B\,\partial u/\partial z+C(\rho-\rho_0),\\
-\sigma_{xz}^{(r)}=-K_1\Delta_\perp\,\partial u/\partial x,\quad
-\sigma_{yz}^{(r)}=-K_1\Delta_\perp\,\partial u/\partial y,\quad \sigma_{xy}^{(r)}=0.
+\sigma_{xz}^{(r)}=-K_1\nabla_\perp^2\,\partial u/\partial x,\quad
+\sigma_{yz}^{(r)}=-K_1\nabla_\perp^2\,\partial u/\partial y,\quad \sigma_{xy}^{(r)}=0.
 \end{gathered}\right\}\tag{47.10}\]
 Substituting in (47.7) $\partial u / \partial t$ from (47.5) and again separating a total divergence in one term, we can write
-\[\begin{aligned} (\partial E_d / \partial t)_{\rho, s} &= -h N - v_i \partial_k \sigma_{ik}^{(r)} + \divg  \{ \dots \} \\
-&= -h N + v_{ik} \sigma_{ik}^{(r)} + \divg  \{ \dots \}. \end{aligned}\]
+\[\begin{aligned} (\partial E_d / \partial t)_{\rho, s} &= -h N - v_i \partial_k \sigma_{ik}^{(r)} + \nabla\cdot \{ \dots \} \\
+&= -h N + v_{ik} \sigma_{ik}^{(r)} + \nabla\cdot \{ \dots \}. \end{aligned}\]
 This expression differs from (41.17) only in the significance of $h$ and $N$.\fn{And in the absence of the term $v_i(\partial_i E)_{\rho, s}$. Such a term would, however, occur in this case also as a third-order small quantity, negligible in comparison with the second-order ones.} Proceeding as in \S{}41, we obtain the same expression (41.21) for the dissipative function:
 \[2R = \sigma_{ik}' v_{ik} + Nh - (1/T) \mathbf{q} \cdot \nabla T,\tag{47.11}\]
 where $\sigma_{ik}'$ is the viscous part of the stress tensor:
@@ -955,7 +955,7 @@ There is one important remark to be made regarding the above discussion of the k
 In ordinary liquids, and in nematic liquid crystals, there is only one branch of weakly damped acoustic vibrations, namely longitudinal sound waves. In solid crystals and amorphous solids, there are three acoustic branches of the linear dispersion relation (\S{}\S{}22, 23). One-dimensional crystals, i.e.~smectics, occupy once again an intermediate position, having two acoustic branches (P. G. de Gennes 1969).
 
 The attenuation coefficients of these waves are of no interest in the present discussion, and in order to determine just their speed of propagation we shall neglect all dissipative terms in the equations of motion. The complete set of linearized equations comprises: the continuity equation
-\[\partial \rho' / \partial t + \rho \divg  \mathbf{v} = 0\tag{48.1}\]
+\[\partial \rho' / \partial t + \rho \nabla\cdot \mathbf{v} = 0\tag{48.1}\]
 (here and henceforward, we omit the subscript zero in $\rho_0$; $\rho'$ and $p'$ are the variable parts of the density and pressure); equation (47.16), which reduces to
 \[v_z = \partial u / \partial t,\tag{48.2}\]
 % Source PDF 186
@@ -964,7 +964,7 @@ there being no percolation; and the dynamical equation (47.13),
 \[\rho \partial \mathbf{v} / \partial t = - \nabla p' + \mathbf{n} h,\tag{48.3}\]
 where, according to (47.2),
 \[p' = A \rho' + \rho C \partial u / \partial z.\tag{48.4}\]
-In (47.8) for $h$, the term $K_1 \Delta_{\perp}^2 u$, which contains higher-order derivatives, is to be omitted, since it is of too high an order in the wave number $k$, which in acoustic waves is to be regarded as a small quantity:
+In (47.8) for $h$, the term $K_1 \nabla_\perp^4 u$, which contains higher-order derivatives, is to be omitted, since it is of too high an order in the wave number $k$, which in acoustic waves is to be regarded as a small quantity:
 \[h = \rho B \partial^2 u / \partial z^2 + C \partial \rho' / \partial z.\tag{48.5}\]
 In actual smectics, $B$ and $C$ are usually small in comparison with $A$. Under these conditions, which will be assumed to hold, the nature of the two acoustic branches in smectics is more readily perceived.
 
@@ -972,14 +972,14 @@ If we neglect in the equations of motion all terms containing the small coeffici
 \[c_1 = \sqrt{A}\tag{48.6}\]
 and is, in the approximation considered, independent of the direction.
 
-The speed $c_2$ of propagation of waves in the second acoustic branch is, as we shall see, much less than $c_1$: $\omega / k = c_2 \ll c_1$. As regards these vibrations, therefore, the medium may be treated as incompressible; see the first footnote to \S{}43. The continuity equation then reduces to the incompressibility condition $\divg  \mathbf{v} = 0$; in (48.5), we omit the second term, so that (48.3) becomes
+The speed $c_2$ of propagation of waves in the second acoustic branch is, as we shall see, much less than $c_1$: $\omega / k = c_2 \ll c_1$. As regards these vibrations, therefore, the medium may be treated as incompressible; see the first footnote to \S{}43. The continuity equation then reduces to the incompressibility condition $\nabla\cdot \mathbf{v} = 0$; in (48.5), we omit the second term, so that (48.3) becomes
 \[\rho \partial \mathbf{v} / \partial t = - \nabla p' + \mathbf{n} \rho B \partial^2 u / \partial z^2.\tag{48.7}\]
 Differentiating the $z$-component of this equation with respect to $z$ and substituting $v_z = \partial u / \partial t$ gives
 \[\rho \partial^2 \delta / \partial t^2 = - \partial^2 p' / \partial z^2 + \rho B \partial^2 \delta / \partial z^2,\]
 where $\delta = \partial u / \partial z$. Taking the divergence of (48.7) gives, with the incompressibility condition,
-\[\Delta p' = \rho B \partial^2 \delta / \partial z^2.\]
+\[\nabla^2 p' = \rho B \partial^2 \delta / \partial z^2.\]
 Lastly, eliminating $p'$ from these two equations, we obtain one equation for $\delta$:
-\[\partial^2 \Delta \delta / \partial t^2 = B \{ - \partial^4 \delta / \partial z^4 + \partial^2 \Delta \delta / \partial z^2 \}.\tag{48.8}\]
+\[\partial^2 \nabla^2 \delta / \partial t^2 = B \{ - \partial^4 \delta / \partial z^4 + \partial^2 \nabla^2 \delta / \partial z^2 \}.\tag{48.8}\]
 The dependence of the displacement $u$ on the coordinate $z$ means that the distances $a$ between adjacent layers vary: $\delta a = a \partial u / \partial z$, and the relative change in $a$ is given by $\delta = \partial u / \partial z$. Thus (48.8) describes the propagation of a transverse ($\mathbf{k} \cdot \mathbf{v} = 0$) wave in which the distances between the layers oscillate at constant density. For a plane wave, in which $\delta \propto \exp(\ii\mathbf{k} \cdot \mathbf{r} - \ii\omega t)$, (48.8) gives
 \[\omega^2 k^2 = B k_{\perp}^2 k_z^2\]
 and hence the velocity of propagation
@@ -993,7 +993,7 @@ where $\theta$ is the angle between $\mathbf{k}$ and the $z$-axis. The velocity 
 Find the speed of propagation of acoustic waves in smectics for any relation between the moduli $A$, $B$ and $C$.
 
 \solution Differentiating (48.3) with respect to $t$ and eliminating $\partial \rho' / \partial t$ and $\partial u / \partial t$ by means of (48.1) and (48.2), we find the equation
-\[\partial^2 \mathbf{v} / \partial t^2 = A \nabla \divg  \mathbf{v} - C \nabla \partial v_z / \partial z + \mathbf{n} [-C \partial \divg  \mathbf{v} / \partial z + B \partial^2 v_z / \partial z^2].\]
+\[\partial^2 \mathbf{v} / \partial t^2 = A \nabla(\nabla\cdot \mathbf{v}) - C \nabla \partial v_z / \partial z + \mathbf{n} [-C \partial (\nabla\cdot \mathbf{v}) / \partial z + B \partial^2 v_z / \partial z^2].\]
 For a plane wave, in which $\mathbf{v} \propto \exp(\ii\mathbf{k} \cdot \mathbf{r} - \ii\omega t)$, this becomes
 \[-\omega^2 \mathbf{v} = -A \mathbf{k} (\mathbf{k} \cdot \mathbf{v}) + C \mathbf{k} k_z v_z + \mathbf{n} [C k_z (\mathbf{k} \cdot \mathbf{v}) - B k_z^2 v_z].\tag{1}\]
 Let the wave vector $\mathbf{k}$ be in the $xz$-plane. Then it follows from (1) that $\mathbf{v}$ is in the same plane, its $x$ and $z$ components being given by the two equations

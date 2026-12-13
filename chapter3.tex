@@ -13,7 +13,7 @@ In order to obtain the equations of motion for an elastic medium, we must equate
 This is the general equation of motion.\fn{It is assumed that the velocity $\mathbf{v}$ of a point in the medium is equal to the derivative $\dot{\mathbf{u}}$ of its displacement. We must emphasize, however, that the identity of these two quantities is by no means self-evident. In crystals, $\mathbf{u}$ is the displacement of a lattice site, but $\mathbf{v}$ is defined in continuum mechanics as the momentum of unit mass of the substance. The equation $\mathbf{v} = \dot{\mathbf{u}}$ is, strictly speaking, valid only for perfect crystals, with one atom at every lattice site and none elsewhere. If the crystal contains defects (vacancies or interstitial atoms), mass transport relative to the lattice (i.e.~a non-zero momentum) can occur even without deformation of the lattice if there is diffusion of defects through it. The identity of $\mathbf{v}$ and $\dot{\mathbf{u}}$ implies that such effects are neglected, on the grounds that diffusion is slow or that the defect concentration is low.}
 
 In particular, the equations of motion for an isotropic elastic medium can be written down at once by analogy with the equation of equilibrium (7.2). We have
-\[\rho \ddot{\mathbf{u}} = \frac{E}{2(1+\sigma)} \Delta \mathbf{u} + \frac{E}{2(1+\sigma)(1-2\sigma)} \grad\divg \mathbf{u}.\tag{22.2}\]
+\[\rho \ddot{\mathbf{u}} = \frac{E}{2(1+\sigma)} \nabla^2 \mathbf{u} + \frac{E}{2(1+\sigma)(1-2\sigma)} \nabla(\nabla\cdot \mathbf{u}).\tag{22.2}\]
 Since all deformations are supposed small, the motions considered in the theory of elasticity are small \emph{elastic oscillations} or \emph{elastic waves}. We shall begin by discussing a plane elastic wave in an infinite isotropic medium, i.e.~a wave in which the deformation $\mathbf{u}$ is a function only of one coordinate ($x$, say) and of the time. All derivatives with respect to $y$ and $z$ in equations (22.2) are then zero, and we obtain for the components of the vector $\mathbf{u}$ the equations
 \[\pdd{u_x}x-\frac1{c_l^2}\pdd{u_x}t=0,\qquad \pdd{u_y}x-\frac1{c_t^2}\pdd{u_y}t=0\tag{22.3}\]
 % Source PDF 91
@@ -26,37 +26,37 @@ Thus an elastic wave is essentially two waves propagated independently. In one (
 \[c_l>\sqrt{4/3}\,c_t.\tag{22.5}\]
 The velocities $c_l$ and $c_t$ are often called the \emph{longitudinal and transverse velocities of sound}.
 
-We know that the volume change in a deformation is given by the sum of the diagonal terms in the strain tensor, i.e.~by $u_{ii} \equiv \divg  \mathbf{u}$. In the transverse wave there is no component $u_x$, and, since the other components do not depend on $y$ or $z$, $\divg  \mathbf{u} = 0$ for such a wave. Thus transverse waves do not involve any change in volume of the parts of the body. For longitudinal waves, however, $\divg  \mathbf{u} \neq 0$, and these waves involve compressions and expansions in the body.
+We know that the volume change in a deformation is given by the sum of the diagonal terms in the strain tensor, i.e.~by $u_{ii} \equiv \nabla\cdot \mathbf{u}$. In the transverse wave there is no component $u_x$, and, since the other components do not depend on $y$ or $z$, $\nabla\cdot \mathbf{u} = 0$ for such a wave. Thus transverse waves do not involve any change in volume of the parts of the body. For longitudinal waves, however, $\nabla\cdot \mathbf{u} \neq 0$, and these waves involve compressions and expansions in the body.
 
 The separation of the wave into two parts propagated independently with different velocities can also be effected in the general case of an arbitrary (not plane) elastic wave in an infinite medium. We rewrite equation (22.2) in terms of the velocities $c_l$ and $c_t$:
-\[\ddot{\vect u}=c_t^2\lap\vect u+(c_l^2-c_t^2)\grad\divg\vect u.\tag{22.6}\]
+\[\ddot{\vect u}=c_t^2\nabla^2\vect u+(c_l^2-c_t^2)\nabla(\nabla\cdot \vect u).\tag{22.6}\]
 We then represent the vector $\mathbf{u}$ as the sum of two parts:
 \[\mathbf{u} = \mathbf{u}_l + \mathbf{u}_t,\tag{22.7}\]
 of which one satisfies
-\[\divg\vect u_t=0\tag{22.8}\]
+\[\nabla\cdot\vect u_t=0\tag{22.8}\]
 and the other satisfies
-\[\curl\vect u_l=0.\tag{22.9}\]
+\[\nabla\times\vect u_l=0.\tag{22.9}\]
 We know from vector analysis that this representation (i.e.~the expression of a vector as the sum of the curl of a vector and the gradient of a scalar) is always possible.
 
 Substituting $\mathbf{u} = \mathbf{u}_l + \mathbf{u}_t$ in (22.6), we obtain
-\[\ddot{\vect u}_l+\ddot{\vect u}_t=c_t^2\lap(\vect u_l+\vect u_t)+(c_l^2-c_t^2)\grad\divg\vect u_l.\tag{22.10}\]
-We take the divergence of both sides. Since $\divg\vect u_t=0$, the result is
-\[\divg\ddot{\vect u}_l=c_t^2\lap\divg\vect u_l+(c_l^2-c_t^2)\lap\divg\vect u_l,\]
-or $\divg(\ddot{\vect u}_l-c_l^2\lap\vect u_l)=0$. The curl of the expression in parentheses is also zero, by (22.9). If
+\[\ddot{\vect u}_l+\ddot{\vect u}_t=c_t^2\nabla^2(\vect u_l+\vect u_t)+(c_l^2-c_t^2)\nabla(\nabla\cdot \vect u_l).\tag{22.10}\]
+We take the divergence of both sides. Since $\nabla\cdot\vect u_t=0$, the result is
+\[\nabla\cdot\ddot{\vect u}_l=c_t^2\nabla^2(\nabla\cdot \vect u_l)+(c_l^2-c_t^2)\nabla^2(\nabla\cdot \vect u_l),\]
+or $\nabla\cdot(\ddot{\vect u}_l-c_l^2\nabla^2\vect u_l)=0$. The curl of the expression in parentheses is also zero, by (22.9). If
 % Source PDF 92
 \origpage{89}%
 the curl and divergence of a vector both vanish in all space, that vector must be zero identically. Thus
-\[\pdd{\vect u_l}t-c_l^2\lap\vect u_l=0.\tag{22.11}\]
-Similarly, taking the curl of equation (22.10) we have, since the curls of $\vect u_l$ and of any gradient are zero, $\curl(\ddot{\vect u}_t-c_t^2\lap\vect u_t)=0$. Since the divergence of the expression in parentheses is also zero, we obtain an equation of the same form as (22.11):
-\[\pdd{\vect u_t}t-c_t^2\lap\vect u_t=0.\tag{22.12}\]
-Equations (22.11) and (22.12) are ordinary wave equations in three dimensions. Each of them represents the propagation of an elastic wave, with velocity $c_l$ and $c_t$ respectively. One wave ($\vect u_t$) does not involve a change in volume (since $\divg\vect u_t=0$), while the other ($\vect u_l$) is accompanied by volume compressions and expansions.
+\[\pdd{\vect u_l}t-c_l^2\nabla^2\vect u_l=0.\tag{22.11}\]
+Similarly, taking the curl of equation (22.10) we have, since the curls of $\vect u_l$ and of any gradient are zero, $\nabla\times(\ddot{\vect u}_t-c_t^2\nabla^2\vect u_t)=0$. Since the divergence of the expression in parentheses is also zero, we obtain an equation of the same form as (22.11):
+\[\pdd{\vect u_t}t-c_t^2\nabla^2\vect u_t=0.\tag{22.12}\]
+Equations (22.11) and (22.12) are ordinary wave equations in three dimensions. Each of them represents the propagation of an elastic wave, with velocity $c_l$ and $c_t$ respectively. One wave ($\vect u_t$) does not involve a change in volume (since $\nabla\cdot\vect u_t=0$), while the other ($\vect u_l$) is accompanied by volume compressions and expansions.
 
 In a monochromatic elastic wave, the displacement vector is
 \[\mathbf{u} = \Real \{\mathbf{u}_0(\mathbf{r})\e^{-\ii\omega t}\},\tag{22.13}\]
 where $\mathbf{u}_0$ is a function of the coordinates which satisfies the equation
-\[c_t^2\lap\vect u_0+(c_l^2-c_t^2)\grad\divg\vect u_0+\omega^2\vect u_0=0,\tag{22.14}\]
+\[c_t^2\nabla^2\vect u_0+(c_l^2-c_t^2)\nabla(\nabla\cdot \vect u_0)+\omega^2\vect u_0=0,\tag{22.14}\]
 obtained by substituting (22.13) in (22.6). The longitudinal and transverse parts of a monochromatic wave satisfy the equations
-\[\lap\vect u_l+k_l^2\vect u_l=0,\qquad\lap\vect u_t+k_t^2\vect u_t=0,\tag{22.15}\]
+\[\nabla^2\vect u_l+k_l^2\vect u_l=0,\qquad\nabla^2\vect u_t+k_t^2\vect u_t=0,\tag{22.15}\]
 where $k_l=\omega/c_l$, $k_t=\omega/c_t$ are the wave numbers of the longitudinal and transverse waves.
 
 Finally, let us consider the reflection and refraction of a plane monochromatic elastic wave at the boundary between two different elastic media. It must be borne in mind that the nature of the wave is in general changed when it is reflected or refracted. If a purely transverse or purely longitudinal wave is incident on a surface of separation, the result is a mixed wave containing both transverse and longitudinal parts. The nature of the wave remains unchanged (as we see from symmetry) only when it is incident normally on the surface of separation, or when a transverse wave whose oscillations are parallel to the plane of separation is incident (at any angle).
@@ -117,11 +117,11 @@ The expressions for the amplitudes of the reflected waves are
 \end{aligned}\]
 \problem Determine the characteristic frequencies of radial vibrations of an elastic sphere with radius $R$.
 
-\solution We take spherical polar coordinates, with the origin at the centre of the sphere. For radial vibrations, $\mathbf{u}$ is along the radius, and is a function of $r$ and $t$ only. Hence $\curl  \mathbf{u} = 0$. We define the displacement ``potential'' $\phi$ by $u_r = u = \partial\phi/\partial r$. The equation of motion, expressed in terms of $\phi$, is just the wave equation $c_l^2 \Delta \phi = \ddot{\phi}$, or, for oscillations periodic in time ($\propto \e^{-\ii\omega t}$),
-\[\Delta \phi \equiv \frac{1}{r^2} \pd{}{r} \left( r^2 \pd{\phi}{r} \right) = -k^2 \phi, \quad k = \omega/c_l.\tag{1}\]
+\solution We take spherical polar coordinates, with the origin at the centre of the sphere. For radial vibrations, $\mathbf{u}$ is along the radius, and is a function of $r$ and $t$ only. Hence $\nabla\times \mathbf{u} = 0$. We define the displacement ``potential'' $\phi$ by $u_r = u = \partial\phi/\partial r$. The equation of motion, expressed in terms of $\phi$, is just the wave equation $c_l^2 \nabla^2 \phi = \ddot{\phi}$, or, for oscillations periodic in time ($\propto \e^{-\ii\omega t}$),
+\[\nabla^2 \phi \equiv \frac{1}{r^2} \pd{}{r} \left( r^2 \pd{\phi}{r} \right) = -k^2 \phi, \quad k = \omega/c_l.\tag{1}\]
 The solution which is finite at the origin is $\phi = (A/r) \sin kr$ (the time factor is omitted). The radial stress is
 \[\begin{aligned}\sigma_{rr}&=\rho\{(c_l^2-2c_t^2)u_{ii}+2c_t^2 u_{rr}\}\\
-&=\rho\{(c_l^2-2c_t^2)\lap\phi+2c_t^2\phi''\}\end{aligned}\]
+&=\rho\{(c_l^2-2c_t^2)\nabla^2\phi+2c_t^2\phi''\}\end{aligned}\]
 or, using (1),
 \[\sigma_{rr}/\rho = -\omega^2 \phi - 4c_t^2 \phi'/r.\tag{2}\]
 The boundary condition $\sigma_{rr}(R) = 0$ leads to the equation
@@ -210,7 +210,7 @@ wave 3 is longitudinal, waves 1 and 2 transverse.
 \section{Surface waves}
 
 A particular kind of elastic waves are those propagated near the surface of a body without penetrating into it (\emph{Rayleigh waves}). We write the equation of motion in the form (22.11) and (22.12):
-\[\pdd{u}{t} - c^2 \Delta u = 0,\tag{24.1}\]
+\[\pdd{u}{t} - c^2 \nabla^2 u = 0,\tag{24.1}\]
 where $u$ is any component of the vectors $\mathbf{u}_l$, $\mathbf{u}_t$, and $c$ is the corresponding velocity $c_l$ or $c_t$, and seek solutions corresponding to these surface waves. The surface of the elastic medium is supposed plane and of infinite extent. We take this plane as the $xy$-plane; let the medium be in $z < 0$.
 
 Let us consider a plane monochromatic surface wave propagated along the $x$-axis. Accordingly $u = \e^{\ii(kx - \omega t)} f(z)$. Substituting this expression in (24.1), we obtain for the function $f(z)$ the equation
@@ -238,7 +238,7 @@ Using (24.2), we therefore have
 \[u_y = 0.\tag{24.5}\]
 Thus the displacement vector $\mathbf{u}$ in a surface wave is in a plane through the direction of propagation perpendicular to the surface.
 
-The transverse part $\mathbf{u}_t$ of the wave must satisfy the condition (22.8) $\divg  \mathbf{u}_t = 0$, or
+The transverse part $\mathbf{u}_t$ of the wave must satisfy the condition (22.8) $\nabla\cdot \mathbf{u}_t = 0$, or
 \[\frac{\partial u_{tx}}{\partial x} + \frac{\partial u_{tz}}{\partial z} = 0.\]
 The dependence of $u_{tx}$ and $u_{tz}$ on $x$ and $z$ is determined by the factor $\e^{\ii kx + \kappa_t z}$, where $\kappa_t$ is given by the expression (24.3) with $c = c_t$, i.e.
 \[\kappa = \sqrt{(k^2 - \omega^2/c_t^2)}.\]
@@ -251,7 +251,7 @@ Thus we can write
 \[u_{tx} = \kappa_t a \e^{\ii kx + \kappa_t z - \ii\omega t}, \quad u_{tz} = -\ii k a \e^{\ii kx + \kappa_t z - \ii\omega t},\tag{24.6}\]
 where $a$ is some constant.
 
-The longitudinal part $\mathbf{u}_l$ satisfies the condition (22.9) $\curl  \mathbf{u}_l = 0$, or
+The longitudinal part $\mathbf{u}_l$ satisfies the condition (22.9) $\nabla\times \mathbf{u}_l = 0$, or
 \[\frac{\partial u_{lx}}{\partial z} - \frac{\partial u_{lz}}{\partial x} = 0,\]
 whence
 \[\ii ku_{lz} - \kappa_l u_{lx} = 0 \quad (\kappa_l = \sqrt{[k^2 - \omega^2/c_l^2]}).\]
@@ -388,8 +388,8 @@ The velocity for a wave ($u_y$) with oscillations perpendicular to the direction
 Thus we see that longitudinal waves in rods and plates are of the same nature as in an infinite medium, only the velocity being different; as before, it is independent of the frequency. Entirely different results are obtained for \emph{bending waves} in rods and plates, for which the oscillations are in a direction perpendicular to the axis of the rod or the plane of the plate, i.e.~involve bending.
 
 The equations for free oscillations of a plate can be written down at once from the equilibrium equation (12.5). To do so, we must replace $-P$ by the acceleration $\ddot\zeta$ multiplied by the mass $\rho h$ per unit area of the plate. This gives
-\[\rho \pdd{\zeta}{t} + (D/h) \Delta^2 \zeta = 0,\tag{25.6}\]
-where $\Delta$ is the two-dimensional Laplacian.
+\[\rho \pdd{\zeta}{t} + (D/h) \nabla^4 \zeta = 0,\tag{25.6}\]
+where $\nabla^2$ is the two-dimensional Laplacian.
 
 Let us consider a monochromatic elastic wave, and accordingly seek a solution of equation (25.6) in the form
 \[\zeta = \text{constant} \times \e^{\ii(\mathbf{k} \cdot \mathbf{r} - \omega t)},\tag{25.7}\]
@@ -469,7 +469,7 @@ and the equation $\cos \kappa l \cosh \kappa l = 1$, the roots of which give the
 \problem Determine the characteristic vibrations of a rectangular plate with sides $a$ and $b$, with its edges supported.
 
 \solution Equation (25.6), on substituting $\zeta = \zeta_0(x, y) \cos(\omega t + \alpha)$, becomes
-\[\Delta^2 \zeta_0 - \kappa^4 \zeta_0 = 0,\]
+\[\nabla^4 \zeta_0 - \kappa^4 \zeta_0 = 0,\]
 where $\kappa^4 = 12\rho(1 - \sigma^2)\omega^2/Eh^2$. We take the coordinate axes along the sides of the plate. The boundary conditions (12.11) become $\zeta = \partial^2 \zeta / \partial x^2 = 0$ for $x \neq 0$ and $a$,
 \[\zeta = \partial^2 \zeta / \partial y^2 = 0\]
 for $y = 0$ and $b$. The solution which satisfies these conditions is
@@ -478,7 +478,7 @@ where $m$ and $n$ are integers. The frequencies are given by
 \[\omega = h \sqrt{\frac{E}{12\rho(1 - \sigma^2)}} \pi^2 \left[ \frac{m^2}{a^2} + \frac{n^2}{b^2} \right].\]
 \problem Determine the characteristic frequencies for the vibration of a rectangular membrane with sides $a$ and $b$.
 
-\solution The equation for the vibration of a membrane is $T \Delta \zeta = \rho h\ddot\zeta$; cf.~the equilibrium equation (14.9). The edges of the membrane must be fixed, so that $\zeta = 0$. The corresponding solution for a rectangular membrane is
+\solution The equation for the vibration of a membrane is $T \nabla^2 \zeta = \rho h\ddot\zeta$; cf.~the equilibrium equation (14.9). The edges of the membrane must be fixed, so that $\zeta = 0$. The corresponding solution for a rectangular membrane is
 \[\zeta = A \sin(m\pi x/a) \sin(n\pi y/b) \cos \omega t,\]
 where the characteristic frequencies are given by
 \[\omega^2 = \frac{T\pi^2}{\rho h} \left( \frac{m^2}{a^2} + \frac{n^2}{b^2} \right),\]
