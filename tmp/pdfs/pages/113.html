@@ -1,0 +1,48 @@
+<div data-bbox="118 68 155 85" data-label="Page-Header">110</div>
+<div data-bbox="442 66 553 83" data-label="Page-Header">Dislocations</div>
+<div data-bbox="843 65 882 83" data-label="Page-Header">§27</div>
+<div data-bbox="118 92 884 145" data-label="Text">
+<p>evident that this line cannot simply terminate within the crystal (see the next-but-one footnote): it must either reach the surface of the crystal at both ends or (as usually happens in actual cases) form a closed loop.</p>
+</div>
+<div data-bbox="118 143 886 230" data-label="Text">
+<p>The condition (27.1) thus signifies that in the presence of a dislocation the displacement vector is not a single-valued function of the coordinates, but receives a certain increment in a passage round the dislocation line. Physically, of course, there is no ambiguity: the increment <math>b</math> denotes an additional displacement of the lattice points equal to a lattice vector, and this does not affect the lattice itself.</p>
+</div>
+<div data-bbox="141 228 711 247" data-label="Text">
+<p>In the subsequent discussion it is convenient to use the notation</p>
+</div>
+<div data-bbox="438 253 887 271" data-label="Equation-Block">
+<math display="block">w_{ik} = \partial u_k / \partial x_i, \quad (27.2)</math>
+</div>
+<div data-bbox="120 280 444 298" data-label="Text">
+<p>so that the condition (27.1) becomes</p>
+</div>
+<div data-bbox="421 305 887 353" data-label="Equation-Block">
+<math display="block">\oint_L w_{ik} dx_i = -b_k. \quad (27.3)</math>
+</div>
+<div data-bbox="122 361 888 397" data-label="Text">
+<p>The (unsymmetrical) tensor <math>w_{ik}</math> is called the <i>distortion tensor</i>. Its symmetrical part gives the ordinary strain tensor:</p>
+</div>
+<div data-bbox="424 395 887 414" data-label="Equation-Block">
+<math display="block">u_{ik} = \frac{1}{2} (w_{ik} + w_{ki}). \quad (27.4)</math>
+</div>
+<div data-bbox="122 433 889 469" data-label="Text">
+<p>According to the foregoing discussion the tensors <math>w_{ik}</math> and <math>u_{ik}</math>, and therefore the stress tensor <math>\sigma_{ik}</math>, are single-valued functions of the coordinates, unlike the function <math>u(r)</math>.</p>
+</div>
+<div data-bbox="122 467 889 503" data-label="Text">
+<p>The condition (27.3) may also be written in a differential form. To do so, we transform the integral round the contour <math>L</math> into one over a surface <math>S_L</math> spanning this contour:†</p>
+</div>
+<div data-bbox="381 518 890 569" data-label="Equation-Block">
+<math display="block">\oint_L w_{mk} dx_m = \int_{S_L} e_{ilm} \frac{\partial w_{mk}}{\partial x_l} df_i. \quad (27.5)</math>
+</div>
+<div data-bbox="124 574 893 729" data-label="Text">
+<p>Since the tensor <math>e_{ilm}</math> is antisymmetrical in the suffixes <math>l</math> and <math>m</math>, and the tensor <math>\partial w_{mk} / \partial x_l = \partial^2 u_k / \partial x_l \partial x_m</math> is symmetrical in them, the integrand is identically zero everywhere except where the line <math>D</math> meets the surface <math>S_L</math>; on the dislocation line itself, which is a line of singularities, the representation of the <math>w_{mk}</math> as the derivatives (27.2) is no longer meaningful.† At these points, the <math>w_{ik}</math> are to be determined by means of the appropriate delta function so that the integral (27.5) has the required value <math>-b_k</math>. Let <math>\xi</math> be a two-dimensional position vector from a given point on the dislocation axis, in a plane perpendicular to <math>\tau</math>. The element of area in this plane is expressed in terms of the element <math>df</math> of the surface <math>S_L</math> as <math>\tau \cdot df</math>. From this definition of the two-dimensional delta function <math>\delta(\xi)</math>,</p>
+</div>
+<div data-bbox="363 744 637 795" data-label="Equation-Block">
+<math display="block">\int \delta(\xi) \tau \cdot df = \tau_i \int_{S_L} \delta(\xi) df_i = 1.</math>
+</div>
+<div data-bbox="128 829 893 871" data-label="Footnote">
+<p>† The transformation is made, according to Stokes' theorem, by replacing <math>dx_m</math> by the operator <math>df_i e_{ilm} \partial / \partial x_l</math>, where <math>e_{ilm}</math> is the antisymmetric unit tensor. It should be recalled also that any expression have the form <math>e_{ilm} a_i b_l</math> is the <math>m</math> component of the vector product <math>a \times b</math>.</p>
+</div>
+<div data-bbox="128 867 893 907" data-label="Footnote">
+<p>† If the dislocation line ended at some point within the body, the surface <math>S_L</math> could be chosen so as to enclose that point and thus nowhere intersect the line <math>D</math>. The integral (27.5) would then be zero, contrary to the condition stated.</p>
+</div>

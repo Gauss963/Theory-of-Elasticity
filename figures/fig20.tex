@@ -1,0 +1,18 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small]
+\draw[section hatch] (-.2,-2.6) rectangle (0,2.72);
+\draw (0,-2.6)--(0,2.72) node[left=7pt] {$y$};
+\draw[construction] (0,0)--(3.95,0) node[above] {$x$};
+\tikzset{ray/.style={postaction={decorate},decoration={markings,
+ mark=at position #1 with {\arrow{Latex}}}}}
+\draw[profile,ray=.26] (46:3.58)--(0,0);
+\node[BodyBlue] at (1.15,2.14) {$\vect n_0,\,\vect u_0$};
+\draw[profile,ray=.78] (0,0)--(-46:3.58);
+\node[BodyBlue] at (1.23,-2.21) {$\vect n_l,\,\vect u_l$};
+\draw[FieldTeal,ray=.81] (0,0)--(-22:3.98);
+\node[FieldTeal] at (3.34,-1.72) {$\vect n_t$};
+\draw[direction] (-22:2.58)--++(68:.56) node[right] {$\vect u_t$};
+\draw[angle arc] (0:.67) arc(0:46:.67) (0:1.18) arc(0:-22:1.18) (0:.61) arc(0:-46:.61);
+\node[AngleInk] at (23:1.02) {$\theta_0$};
+\node[AngleInk] at (-11:1.57) {$\theta_t$};
+\node[AngleInk] at (-34:1.39) {$\theta_l$};
+\end{tikzpicture}

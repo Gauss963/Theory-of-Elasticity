@@ -1,0 +1,58 @@
+<div data-bbox="121 67 147 84" data-label="Page-Header">§8</div>
+<div data-bbox="269 66 734 84" data-label="Page-Header">Equilibrium of an elastic medium bounded by a plane</div>
+<div data-bbox="858 68 889 84" data-label="Page-Header">23</div>
+<div data-bbox="119 93 750 111" data-label="Text">
+<p>Substituting (8.2) in (8.1), we then obtain the following equation for <math>\phi</math>:</p>
+</div>
+<div data-bbox="403 118 889 136" data-label="Equation-Block">
+<math display="block">2(1-\sigma)\Delta\phi = -\operatorname{div} \mathbf{f}. \quad (8.4)</math>
+</div>
+<div data-bbox="119 144 888 181" data-label="Text">
+<p>We take the free surface of the elastic medium as the x-y-plane; the medium is in <math>z &gt; 0</math>. We write the functions <math>f_x</math> and <math>f_y</math> as the z-derivatives of some functions <math>g_x</math> and <math>g_y</math>:</p>
+</div>
+<div data-bbox="375 187 889 205" data-label="Equation-Block">
+<math display="block">f_x = \partial g_x / \partial z, \quad f_y = \partial g_y / \partial z. \quad (8.5)</math>
+</div>
+<div data-bbox="119 212 889 247" data-label="Text">
+<p>Since <math>f_x</math> and <math>f_y</math> are harmonic functions, we can always choose the functions <math>g_x</math> and <math>g_y</math> so as to satisfy Laplace's equation:</p>
+</div>
+<div data-bbox="401 256 889 273" data-label="Equation-Block">
+<math display="block">\Delta g_x = 0, \quad \Delta g_y = 0. \quad (8.6)</math>
+</div>
+<div data-bbox="119 280 375 298" data-label="Text">
+<p>Equation (8.4) then becomes</p>
+</div>
+<div data-bbox="337 305 665 342" data-label="Equation-Block">
+<math display="block">2(1-\sigma)\Delta\phi = -\frac{\partial}{\partial z} \left( \frac{\partial g_x}{\partial x} + \frac{\partial g_y}{\partial y} + f_z \right).</math>
+</div>
+<div data-bbox="119 350 889 386" data-label="Text">
+<p>Since <math>g_x</math>, <math>g_y</math> and <math>f_z</math> are harmonic functions, we easily see that a function <math>\phi</math> which satisfies this equation can be written as</p>
+</div>
+<div data-bbox="341 393 889 430" data-label="Equation-Block">
+<math display="block">\phi = -\frac{z}{4(1-\sigma)} \left( f_z + \frac{\partial g_x}{\partial x} + \frac{\partial g_y}{\partial y} \right) + \psi, \quad (8.7)</math>
+</div>
+<div data-bbox="119 438 460 456" data-label="Text">
+<p>where <math>\psi</math> is again a harmonic function:</p>
+</div>
+<div data-bbox="464 464 889 481" data-label="Equation-Block">
+<math display="block">\Delta\psi = 0. \quad (8.8)</math>
+</div>
+<div data-bbox="119 493 889 529" data-label="Text">
+<p>Thus the problem of determining the displacement <math>\mathbf{u}</math> reduces to that of finding the functions <math>g_x</math>, <math>g_y</math>, <math>f_z</math>, <math>\psi</math>, all of which satisfy Laplace's equation.</p>
+</div>
+<div data-bbox="119 527 891 629" data-label="Text">
+<p>We shall now write out the boundary conditions which must be satisfied at the free surface of the medium (the plane <math>z = 0</math>). Since the unit outward normal vector <math>\mathbf{n}</math> is in the negative z-direction, it follows from the general formula (2.9) that <math>\sigma_{iz} = -P_i</math>. Using for <math>\sigma_{ik}</math> the general expression (5.11) and expressing the components of the vector <math>\mathbf{u}</math> in terms of the auxiliary quantities <math>g_x</math>, <math>g_y</math>, <math>f_z</math> and <math>\psi</math>, we obtain after a simple calculation the boundary conditions</p>
+</div>
+<div data-bbox="211 645 889 780" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \left[ \frac{\partial^2 g_x}{\partial z^2} \right]_{z=0} + \left[ \frac{\partial}{\partial x} \left\{ \frac{1-2\sigma}{2(1-\sigma)} f_z - \frac{1}{2(1-\sigma)} \left( \frac{\partial g_x}{\partial x} + \frac{\partial g_y}{\partial y} \right) + 2 \frac{\partial \psi}{\partial z} \right\} \right]_{z=0} \\ = -2(1+\sigma) P_x / E, \end{aligned} \right\} \quad (8.9)</math>
+<math display="block">\left. \begin{aligned} \left[ \frac{\partial^2 g_y}{\partial z^2} \right]_{z=0} + \left[ \frac{\partial}{\partial v} \left\{ \frac{1-2\sigma}{2(1-\sigma)} f_z - \frac{1}{2(1-\sigma)} \left( \frac{\partial g_x}{\partial x} + \frac{\partial g_y}{\partial y} \right) + 2 \frac{\partial \psi}{\partial z} \right\} \right]_{z=0} \\ = -2(1+\sigma) P_y / E, \end{aligned} \right\} \quad (8.10)</math>
+</div>
+<div data-bbox="261 786 889 826" data-label="Equation-Block">
+<math display="block">\left[ \frac{\partial}{\partial z} \left\{ f_z - \left( \frac{\partial g_x}{\partial x} + \frac{\partial g_y}{\partial y} \right) + 2 \frac{\partial \psi}{\partial z} \right\} \right]_{z=0} = -2(1+\sigma) P_z / E.</math>
+</div>
+<div data-bbox="124 841 892 876" data-label="Text">
+<p>The components <math>P_x</math>, <math>P_y</math>, <math>P_z</math> of the external forces applied to the surface are given functions of the coordinates <math>x</math> and <math>y</math>, and vanish at infinity.</p>
+</div>
+<div data-bbox="124 875 892 910" data-label="Text">
+<p>The formulae by which the auxiliary quantities <math>g_x</math>, <math>g_y</math>, <math>f_z</math> and <math>\psi</math> were defined do not determine them uniquely. We can therefore impose an arbitrary additional condition on</p>
+</div>

@@ -1,0 +1,75 @@
+<div data-bbox="121 65 154 83" data-label="Page-Header">
+<p>§41</p>
+</div>
+<div data-bbox="359 65 647 84" data-label="Page-Header">
+<p><i>Equations of motion of nematics</i></p>
+</div>
+<div data-bbox="850 68 889 85" data-label="Page-Header">
+<p>159</p>
+</div>
+<div data-bbox="119 90 889 162" data-label="Text">
+<p>In the general case of any motion, the right-hand side contains terms which depend on <b>h</b> and on the space derivatives of the velocity; in the first non-vanishing hydrodynamic approximation, we take just the terms linear in these quantities. The derivatives <math>\partial v_i / \partial x_k</math> form a tensor, which may be divided into symmetrical and antisymmetrical parts:</p>
+</div>
+<div data-bbox="322 168 888 188" data-label="Equation-Block">
+<math display="block">v_{ik} = \frac{1}{2}(\partial_i v_k + \partial_k v_i), \quad \Omega_{ik} = \frac{1}{2}(\partial_i v_k - \partial_k v_i). \quad (41.2)</math>
+</div>
+<div data-bbox="119 194 890 246" data-label="Text">
+<p>To determine the dependence on <math>\Omega_{ik}</math>, it is sufficient to note that, in uniform rotation of the nematic as a whole with angular velocity <math>\Omega</math>, the entire field <math>\mathbf{n}(\mathbf{r})</math> rotates with that velocity. Such a rotation is represented by</p>
+</div>
+<div data-bbox="317 253 676 273" data-label="Equation-Block">
+<math display="block">d\mathbf{n}/dt = \frac{1}{2} \mathbf{curl} \mathbf{v} \times \mathbf{n} \quad \text{or} \quad d\mathbf{n}_i/dt = \Omega_{ki} n_k;</math>
+</div>
+<div data-bbox="119 279 888 350" data-label="Text">
+<p>the velocity of points in a body rotating as a whole is <math>\mathbf{v} = \Omega \times \mathbf{r}</math>, and so <math>\mathbf{curl} \mathbf{v} = 2\Omega</math>, and the rate of change of the director is given by a similar expression, <math>d\mathbf{n}/dt = \Omega \times \mathbf{n}</math>. The terms depending on <math>v_{ik}</math> are subject to the condition <math>\mathbf{n} \cdot d\mathbf{n}/dt = 0</math>, since <math>\mathbf{n}^2 = 1</math> is constant. We thus arrive at the following general form of the equation of motion of the director:</p>
+</div>
+<div data-bbox="330 356 886 376" data-label="Equation-Block">
+<math display="block">d\mathbf{n}_i/dt = \Omega_{ki} n_k + \lambda(\delta_{il} - n_i n_l) n_k v_{kl} + N_i, \quad (41.3)</math>
+</div>
+<div data-bbox="118 373 187 390" data-label="Text">
+<p>where <math>\dagger</math></p>
+</div>
+<div data-bbox="458 392 886 410" data-label="Equation-Block">
+<math display="block">\mathbf{N} = \mathbf{h}/\gamma. \quad (41.4)</math>
+</div>
+<div data-bbox="116 415 886 487" data-label="Text">
+<p>The term <math>\mathbf{N}</math> represents the relaxation of the director towards equilibrium under the action of the molecular field; the second term in (41.3) gives the orienting effect of the velocity gradient on the director. The coefficients <math>\gamma</math>, with the dimensions of viscosity, and <math>\lambda</math>, dimensionless, in these terms are kinetic, not thermodynamic, coefficients. <math>\dagger</math></p>
+</div>
+<div data-bbox="138 484 881 504" data-label="Text">
+<p>The equation for the time derivative of the liquid density is the continuity equation</p>
+</div>
+<div data-bbox="407 512 886 530" data-label="Equation-Block">
+<math display="block">\partial \rho / \partial t + \operatorname{div}(\rho \mathbf{v}) = 0. \quad (41.5)</math>
+</div>
+<div data-bbox="117 536 886 568" data-label="Text">
+<p>This essentially determines the hydrodynamic velocity as the material flux density per unit mass.</p>
+</div>
+<div data-bbox="138 569 827 590" data-label="Text">
+<p>The equation for the time derivative of the velocity is the dynamical equation</p>
+</div>
+<div data-bbox="441 597 886 615" data-label="Equation-Block">
+<math display="block">\rho d\mathbf{v}/dt = \mathbf{F}, \quad (41.6)</math>
+</div>
+<div data-bbox="116 620 884 657" data-label="Text">
+<p>where <math>\mathbf{F}</math> is the force on unit volume. In accordance with the general arguments in §2, body forces can be written as a tensor divergence:</p>
+</div>
+<div data-bbox="448 665 547 683" data-label="Equation-Block">
+<math display="block">F_i = \partial_k \sigma_{ik},</math>
+</div>
+<div data-bbox="116 689 723 709" data-label="Text">
+<p>where <math>\sigma_{ik}</math> is the stress tensor. The dynamical equation then becomes</p>
+</div>
+<div data-bbox="343 715 884 753" data-label="Equation-Block">
+<math display="block">\rho \frac{dv_i}{dt} = \rho \left[ \frac{\partial v_i}{\partial t} + (\mathbf{v} \cdot \nabla) v_i \right] = \partial_k \sigma_{ik}. \quad (41.7)</math>
+</div>
+<div data-bbox="116 759 595 778" data-label="Text">
+<p>The form of the stress tensor will be established later.</p>
+</div>
+<div data-bbox="116 776 884 813" data-label="Text">
+<p>Lastly, there is an equation for the entropy. In the absence of dissipative processes, the motion of the liquid would be adiabatic, and would be so in each volume element, which</p>
+</div>
+<div data-bbox="116 843 884 871" data-label="Footnote">
+<p><math>\dagger</math> The notation <math>\mathbf{N}</math> is used to show more clearly the structure of some of the following formulae, and with a view to further generalizations in §44.</p>
+</div>
+<div data-bbox="116 869 884 909" data-label="Footnote">
+<p><math>\dagger</math> The absence of terms containing the gradients of density and entropy (or temperature) on the right of (41.3) is due to the necessary invariance under spatial inversion and under a change in the sign of <math>\mathbf{n}</math>. This is further discussed in §44.</p>
+</div>

@@ -1,0 +1,33 @@
+\begin{tikzpicture}[line cap=round,line join=round,font=\small,
+  axis/.style={Guide,thin,dash pattern=on 10pt off 2pt on 1pt off 2pt},
+  dim/.style={FieldTeal,{Latex[length=1mm,width=.9mm]}-{Latex[length=1mm,width=.9mm]},thin}]
+  \begin{scope}[yshift=4.08cm]
+    \node at (-2.7,.37) {(a)};
+    \draw[axis] (-2.65,0)--(2.65,0) (0,-2.1) node[below] {$z'$}--(0,2.1) node[above] {$z$};
+    \foreach \s in {-1,1}{
+      \begin{scope}[yscale=\s]
+        \draw[profile] (-2,1.68) .. controls (-1.93,.7) and (-1.1,0) .. (0,0)
+                    .. controls (1.1,0) and (1.93,.7) .. (2,1.68);
+      \end{scope}}
+    \node at (.26,.31) {$O$};
+  \end{scope}
+  \begin{scope}[yscale=1.16]
+  \node at (-2.7,.18) {(b)};
+  \foreach \s in {-1,1}{
+    \begin{scope}[yscale=\s]
+      % The two undeformed profiles intersect inside the solid contours.
+      \draw[construction] (-2.25,1.35) .. controls (-1.98,-.03) and (-.94,-.7) .. (0,-.7)
+                        .. controls (.94,-.7) and (1.98,-.03) .. (2.25,1.35);
+      \draw[profile] (-2.25,1.35) .. controls (-1.89,.29) and (-1.25,0) .. (-.69,0)
+                       --(.69,0) .. controls (1.25,0) and (1.89,.29) .. (2.25,1.35);
+      \draw[axis] (0,.7)--(3.11,.7);
+      \draw[dim] (.72,0)--(.72,.5702);
+      \draw[dim] (1.055,.4146)--(1.055,.7);
+    \end{scope}}
+  \draw[dim] (2.97,-.7)--(2.97,.7) node[midway,right] {$h$};
+  \node at (.38,.26) {$u'_z$};
+  \node at (.38,-.26) {$u_z$};
+  \node at (1.32,.527) {$z'$};
+  \node at (1.32,-.527) {$z$};
+  \end{scope}
+\end{tikzpicture}

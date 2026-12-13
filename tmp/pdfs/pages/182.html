@@ -1,0 +1,54 @@
+<div data-bbox="121 67 156 84" data-label="Page-Header">§47</div>
+<div data-bbox="360 67 643 84" data-label="Page-Header">Equations of motion of smectics</div>
+<div data-bbox="850 67 889 83" data-label="Page-Header">179</div>
+<div data-bbox="119 93 889 127" data-label="Text">
+<p>in order to ensure convergence, we must treat <math>k_x</math> as <math>k_x - i0</math>. The result of integrating with respect to <math>x'</math>, <math>y'</math> and <math>k_y</math> is then</p>
+</div>
+<div data-bbox="335 136 667 192" data-label="Equation-Block">
+<math display="block">u(\mathbf{r}) = -b \int_{-\infty}^{\infty} \frac{\exp(ik_x x)}{k_x - i0} I(k_x, z) \frac{dk_x}{2\pi},</math>
+</div>
+<div data-bbox="119 193 177 208" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="290 210 712 266" data-label="Equation-Block">
+<math display="block">I(k_x, z) = \int_{-\infty}^{\infty} \frac{k_z \exp(ik_z z) dk_z}{k_z^2 + \lambda^2 k_x^4 / 2\pi}, \quad \lambda^2 = K_1 / \rho_0 B'.</math>
+</div>
+<div data-bbox="119 273 890 326" data-label="Text">
+<p>This last integral is calculated by closing the contour of integration with an infinite semicircle in the upper or lower half-plane (for <math>z &gt; 0</math> and <math>z &lt; 0</math> respectively) of the complex variable <math>k_z</math> and taking the residue at the pole <math>k_z = i\lambda k_x^2</math> or <math>k_z = -i\lambda k_x^2</math>:</p>
+</div>
+<div data-bbox="390 331 612 351" data-label="Equation-Block">
+<math display="block">I = \pm \frac{1}{2} i \exp(-\lambda k_x^2 |z|),</math>
+</div>
+<div data-bbox="119 358 890 376" data-label="Text">
+<p>where the upper and lower signs correspond to <math>z &gt; 0</math> and <math>z &lt; 0</math>. The displacement is thus</p>
+</div>
+<div data-bbox="276 385 890 440" data-label="Equation-Block">
+<math display="block">u(x, z) = \pm \frac{b}{4\pi i} \int_{-\infty}^{\infty} \exp\{-\lambda k_x^2 |z| + ik_x x\} \frac{dk_x}{k_x - i0}. \quad (46.6)</math>
+</div>
+<div data-bbox="119 449 890 483" data-label="Text">
+<p>The spatial derivatives of this are, however, more interesting than the displacement itself. The derivative <math>\partial u / \partial x</math> is</p>
+</div>
+<div data-bbox="313 492 892 593" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{\partial u}{\partial x} &amp;= \pm \frac{b}{4\pi} \int_{-\infty}^{\infty} \exp\{-\lambda k_x^2 |z| + ik_x x\} dk_x \\ &amp;= \pm \frac{b}{4\sqrt{(\pi\lambda|z|)}} \exp\{-x^2/4\lambda|z|\}. \end{aligned} \quad (46.7)</math>
+</div>
+<div data-bbox="122 601 773 619" data-label="Text">
+<p>According to (46.6), the derivatives with respect to <math>z</math> and <math>x</math> are related by</p>
+</div>
+<div data-bbox="410 626 597 644" data-label="Equation-Block">
+<math display="block">\partial u / \partial z = \pm \lambda \partial^2 u / \partial x^2,</math>
+</div>
+<div data-bbox="122 645 192 660" data-label="Text">
+<p>whence</p>
+</div>
+<div data-bbox="327 661 892 697" data-label="Equation-Block">
+<math display="block">\frac{\partial u}{\partial z} = -\frac{bx}{8\sqrt{(\pi\lambda|z|^3)}} \exp\{-x^2/4\lambda|z|\}. \quad (46.8)</math>
+</div>
+<div data-bbox="122 706 892 740" data-label="Text">
+<p>The deformation tends to zero exponentially as <math>|x| \rightarrow \infty</math>, but much more slowly (by a power law) as <math>|z| \rightarrow \infty</math>.</p>
+</div>
+<div data-bbox="125 766 463 782" data-label="Section-Header">
+<h4>§47. Equations of motion of smectics</h4>
+</div>
+<div data-bbox="122 790 893 908" data-label="Text">
+<p>The mechanics of smectics has in common with that of nematics the fact that both involve hydrodynamics with extra variables in comparison with an ordinary liquid. For nematics, the variable concerned is the director <math>\mathbf{n}</math>; for smectics it is the displacement <math>u</math> of the layers (P. Martin, O. Parodi and P. S. Pershan 1972). The latter point needs elucidation. The velocity is defined in hydrodynamics as the momentum of unit mass of matter. Its component <math>v_z</math> need not, in the present case, be equal to <math>\partial u / \partial t</math>. In a smectic, mass transfer (in the <math>z</math>-direction) can take place not only by the deformation of layers but also by the</p>
+</div>

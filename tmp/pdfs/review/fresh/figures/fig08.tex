@@ -1,0 +1,19 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small]
+\def\R{2.26}
+\coordinate (A) at (0,-\R);
+\coordinate (B) at (0,\R);
+\coordinate (P) at (1.35,.64);
+\draw[profile] (0,0) circle(\R);
+\draw[load arrow] (0,3.26) node[right] {$F$}--(B);
+\draw[load arrow] (0,-3.26) node[right] {$F$}--(A);
+\draw[construction] (A)--(B);
+\draw[dashed,FieldTeal,semithick] (A)--node[pos=.53,below right=1pt] {$r_1$} (P)
+ --node[pos=.49,above right=1pt] {$r_2$} (B);
+\fill (P) circle(1.3pt) node[right=1pt] {$P$};
+\node at (-.32,-1.96) {$A$};
+\node at (-.32,1.96) {$B$};
+\pic[angle arc,draw,angle radius=8mm] {angle=P--A--B};
+\pic[angle arc,draw,angle radius=6mm] {angle=A--B--P};
+\node[AngleInk] at ($(A)+(77.52:1.43)$) {$\phi_1$};
+\node[AngleInk] at ($(B)+(-70.1:1.05)$) {$\phi_2$};
+\end{tikzpicture}

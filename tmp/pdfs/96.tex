@@ -1,0 +1,145 @@
+% Source PDF 96
+is said to have three branches. Substituting each root in turn back into (23.2) and solving, we find the directions of the displacement vector $\mathbf{u}$ in these waves---the directions of \emph{polarization} of the waves; since the equations (23.2) are homogeneous, they of course do not determine the magnitude of $\mathbf{u}$, which remains arbitrary.\fn{In an isotropic body the branches are $\omega = c_l k$ (longitudinally polarized waves) and two coincident roots $\omega = c_l k$ corresponding to waves with two independent transverse directions of polarization.} The directions of polarization of the three waves with the same wave vector $\mathbf{k}$ are mutually perpendicular. This important result follows directly from the fact that (23.3) may be regarded as an equation for the principal values of the symmetrical tensor of rank $\text{two} \dagger \lambda_{iklm} k_k k_l$; the equations (23.2) determine the principal directions of this tensor, which are known to be mutually perpendicular. None of these directions is, however, in general either purely longitudinal or purely transverse with respect to the direction of $\mathbf{k}$.
+
+The velocity with which the wave is propagated (its \emph{group velocity}) is given by the derivative
+\[\mathbf{U} = \partial \omega / \partial \mathbf{k};\tag{23.4}\]
+see \emph{FM}, \S{}67. In an isotropic medium, the dependence of $\omega$ on $\mathbf{k}$ reduces to a direct proportionality to the magnitude $k$, and the group velocity is parallel to the wave vector. In crystals, this is not so, and the direction of propagation of the wave is in general different from that of $\mathbf{k}$. Only certain exceptional directions (the symmetry axes of the crystal) can be those of both $\mathbf{k}$ and $\mathbf{U}$.
+
+It is seen from the dispersion equation (23.3) that, in a crystal, $\omega$ is a first-order homogeneous function of the components of $\mathbf{k}$. (If the ratio $\omega/k$ is treated as the unknown, the coefficients in the equation are independent of $k$.) Thus $\mathbf{U}$ is a zero-order homogeneous function of $k_x, k_y, k_z$. In other words, the velocity of propagation of the wave depends on its direction but not on the frequency.
+
+If we construct in $\mathbf{k}$-space (i.e.~in the coordinates $k_x, k_y, k_z$) a surface of constant frequency, $\omega(\mathbf{k}) = \text{constant}$, for any branch of the dispersion relation, then the vector (23.4) is along the normal to the surface. Evidently, if this surface is everywhere convex, there is a one-to-one relation between the directions of $\mathbf{U}$ and $\mathbf{k}$: a definite direction of $\mathbf{U}$ corresponds to each direction of $\mathbf{k}$, and vice versa. If, however, the constant-frequency surface is not everywhere convex, the relation is no longer one-to-one: there is again one direction of $\mathbf{U}$ for each direction of $\mathbf{k}$ (in a given branch of the dispersion relation), but a particular direction of $\mathbf{U}$ may occur for various directions of $\mathbf{k}$.
+
+\problems
+
+\problem Determine the dispersion relation of elastic waves in a cubic crystal which are propagated (a) in the (001) crystal plane, that of a cube face, (b) in the [111] crystal direction, that of a cube diagonal.
+
+\solution In a cubic crystal, the non-zero elastic moduli are $\lambda_{xxxx} \equiv \lambda_1, \lambda_{xxyy} \equiv \lambda_2, \lambda_{xyxy} \equiv \lambda_3$ (and the equal components with $x$ and $y$ replaced by other pairs from $x, y, z$; see \S{}10); the $x, y$, and $z$ axes are along the edges of the cube.
+\[\lambda_{iklm} k_k k_l = \lambda_{klmi} k_k k_l = \lambda_{mikl} k_k k_l.\]
+The last expression differs from the first on\fn{From the symmetry of $\lambda_{iklm}$,}
+
+% Source PDF 97
+(a) We take the (001) plane as the xy-plane. Let $\theta$ be the angle between the wave vector $\mathbf{k}$ in this plane and the x-axis. By constructing and solving the dispersion equation (23.3), we find three branches of the dispersion relation:
+\[\begin{aligned} \rho\omega_{1,2}^2 &= \frac{1}{2}k^2\{\lambda_1 + \lambda_3 \pm [(\lambda_1 - \lambda_3)^2 - 4(\lambda_1 + \lambda_2)(\lambda_1 - \lambda_2 - 2\lambda_3)\sin^2\theta \cos^2\theta]^{1/2}\}, \\
+\rho\omega_3^2 &= \lambda_3 k^2. \end{aligned}\]
+The third-branch wave is transverse and is polarized along the z-axis. The waves of the first two branches are polarized in the xy-plane. It is evident from symmetry that the propagation velocity $\mathbf{U} = \partial\omega/\partial\mathbf{k}$ of all these waves is also in the xy-plane; the expressions obtained are therefore sufficient to calculate it.
+
+When $\theta = 0$ ($\mathbf{k}$ is along the x-axis),
+\[\rho\omega_1^2 = \lambda_1 k^2, \quad \rho\omega_2^2 = \lambda_3 k^2,\]
+wave 1 being longitudinal (polarized along the x-axis) and wave 2 transverse (polarized along the y-axis).
+
+When $\theta = \frac{1}{2}\pi$ ($\mathbf{k}$ along the diagonal of the cube face),
+\[\begin{aligned} \rho\omega_1^2 &= \frac{1}{2}(\lambda_1 + \lambda_2 + 2\lambda_3)k^2, \\
+\rho\omega_2^2 &= \frac{1}{2}(\lambda_1 - \lambda_2)k^2. \end{aligned}\]
+Wave 1 is longitudinal; wave 2 is transverse and is polarized in the xy-plane.
+
+(b) Here the wave vector components are $k_x = k_y = k_z = k/\sqrt{3}$. The solutions of the dispersion equation are
+\[\begin{aligned} \rho\omega_1^2 &= \frac{1}{2}k^2(\lambda_1 + 2\lambda_2 + 4\lambda_3), \\
+\rho\omega_{2,3}^2 &= \frac{1}{2}k^2(\lambda_1 + \lambda_2 + \lambda_3). \end{aligned}\]
+Wave 1 is longitudinal; waves 2 and 3 are transverse.
+
+\problem Determine the dispersion relation for elastic waves in a crystal of the hexagonal system.
+
+\solution A hexagonal crystal has five independent elastic moduli (\S{}10, Problem 1), for which we use the notation
+\[\begin{aligned} \lambda_{xxxx} &= \lambda_{yyyy} = a, & \lambda_{xyxy} &= b, & \lambda_{xxyy} &= a - 2b, \\
+\lambda_{xxxx} &= \lambda_{yyxx} = c, & \lambda_{xxxx} &= \lambda_{yyxy} = d, & \lambda_{xxxx} &= f. \end{aligned}\]
+The z-axis is along the sixth-order axis of symmetry; the directions of the x and y axes may be chosen arbitrarily. We shall take the xz-plane so as to contain the wave vector $\mathbf{k}$. Then $k_x = k \sin \theta$, $k_y = 0$, $k_z = k \cos \theta$, where $\theta$ is the angle between $\mathbf{k}$ and the z-axis. By constructing and solving the equation (23.3), we find
+\[\begin{aligned} \rho\omega_1^2 &= k^2(b \sin^2\theta + d \cos^2\theta), \\
+\rho\omega_{2,3}^2 &= \frac{1}{2}k^2\{a \sin^2\theta + f \cos^2\theta + d \pm [(a - d) \sin^2\theta + (d - f) \cos^2\theta]^2 + 4(c + d)^2 \sin^2\theta \cos^2\theta]^{1/2}\}. \end{aligned}\]
+When $\theta = 0$,
+\[\rho\omega_{1,2}^2 = k^2 d, \quad \rho\omega_3^2 = k^2 f;\]
+wave 3 is longitudinal, waves 1 and 2 transverse.
+
+\section{Surface waves}
+
+A particular kind of elastic waves are those propagated near the surface of a body without penetrating into it (\emph{Rayleigh waves}). We write the equation of motion in the form (22.11) and (22.12):
+\[\pdd{u}{t} - c^2 \Delta u = 0,\tag{24.1}\]
+where $u$ is any component of the vectors $\mathbf{u}_i$, $\mathbf{u}_i$, and $c$ is the corresponding velocity $c_i$ or $c_i$, and seek solutions corresponding to these surface waves. The surface of the elastic medium is supposed plane and of infinite extent. We take this plane as the xy-plane; let the medium be in $z < 0$.
+
+Let us consider a plane monochromatic surface wave propagated along the x-axis. Accordingly $u = e^{i(kx - \omega t)} f(z)$. Substituting this expression in (24.1), we obtain for the function $f(z)$ the equation
+\[\frac{d^2 f}{dz^2} = \left( k^2 - \frac{\omega^2}{c^2}\]
+
+% Source PDF 98
+If $k^2 - \omega^2/c^2 < 0$, this equation gives a periodic function $f$, i.e.~we obtain an ordinary plane wave which is not damped inside the body. We must therefore suppose that $k^2 - \omega^2/c^2 > 0$. Then the solutions for $f$ are
+\[f(z) = \text{constant} \times \exp\left(\pm \sqrt{\left[k^2 - \frac{\omega^2}{c^2}\right]z}\right).\]
+The solution with the minus sign would correspond to an unlimited increase in the deformation for $z \rightarrow -\infty$. This solution is clearly impossible, and so the plus sign must be taken.
+
+Thus we have the following solution of the equations of motion:
+\[u = \text{constant} \times e^{i(kx - \omega t)} e^{\kappa z},\tag{24.2}\]
+where
+\[\kappa = \sqrt{(k^2 - \omega^2/c^2)}.\tag{24.3}\]
+It corresponds to a wave which is exponentially damped towards the interior of the medium, i.e.~is propagated only near the surface. The quantity $\kappa$ determines the rapidity of the damping.
+
+The true displacement vector $\mathbf{u}$ in the wave is the sum of the vectors $\mathbf{u}_i$ and $\mathbf{u}_r$, the components of each of which satisfy the equation (24.1) with $c = c_i$ for $\mathbf{u}_i$ and $c_r$ for $\mathbf{u}_r$. For volume waves in an infinite medium, the two parts are independently propagated waves. For surface waves, however, this division into two independent parts is not possible, on account of the boundary conditions. The displacement vector $\mathbf{u}$ must be a definite linear combination of the vectors $\mathbf{u}_i$ and $\mathbf{u}_r$. It should also be mentioned that these latter vectors have no longer the simple significance of the displacement components parallel and perpendicular to the direction of propagation.
+
+To determine the linear combination of the vectors $\mathbf{u}_i$ and $\mathbf{u}_r$ which gives the true displacement $\mathbf{u}$, we must use the conditions at the boundary of the body. These give a relation between the wave vector $\mathbf{k}$ and the frequency $\omega$, and therefore the velocity of propagation of the wave. At the free surface we must have $\sigma_{ik} n_k = 0$. Since the normal vector $\mathbf{n}$ is parallel to the $z$-axis, it follows that $\sigma_{xz} = \sigma_{yz} = \sigma_{zz} = 0$, whence
+\[u_{xz} = 0, \quad u_{yz} = 0, \quad \sigma(u_{xx} + u_{yy}) + (1 - \sigma)u_{zz} = 0.\tag{24.4}\]
+Since all quantities are independent of the coordinate $y$, the second of these conditions gives
+\[u_{yz} = \frac{1}{2} \left( \pd{u_y}{z} + \pd{u_z}{y} \right) = \frac{1}{2} \partial u_y / \partial z = 0.\]
+Using (24.2), we therefore have
+\[u_y = 0.\tag{24.5}\]
+Thus the displacement vector $\mathbf{u}$ in a surface wave is in a plane through the direction of propagation perpendicular to the surface.
+
+The transverse part $\mathbf{u}_r$ of the wave must satisfy the condition (22.8) $\text{div } \mathbf{u}_r = 0$, or
+\[\frac{\partial u_{tx}}{\partial x} + \frac{\partial u_{tz}}{\partial z} = 0.\]
+The dependence of $u_{tx}$ and $u_{tz}$ on $x$ and $z$ is determined by the factor $e^{ikx + \kappa t}$, where $\kappa_r$ is given by the expression (24.3) with $c = c_r$, i.e.
+\[\kappa = \sqrt{(k^2 - \omega^2/c_r^2)}.\]
+
+% Source PDF 99
+Hence the above condition leads to the equation
+\[iku_{tx} + \kappa_l u_{tz} = 0, \quad \text{or} \quad u_{tx}/u_{tz} = -\kappa_l/ik.\]
+Thus we can write
+\[u_{tx} = \kappa_l a e^{ikx + \kappa_l z - i\omega t}, \quad u_{tz} = -ik a e^{ikx + \kappa_l z - i\omega t},\tag{24.6}\]
+where $a$ is some constant.
+
+The longitudinal part $\mathbf{u}_l$ satisfies the condition (22.9) $\text{curl } \mathbf{u}_l = 0$, or
+\[\frac{\partial u_{lx}}{\partial z} - \frac{\partial u_{lz}}{\partial x} = 0,\]
+whence
+\[iku_{lz} - \kappa_l u_{lx} = 0 \quad (\kappa_l = \sqrt{[k^2 - \omega^2/c_l^2]}).\]
+Thus we must have
+\[u_{lx} = kb e^{ikx + \kappa_l z - i\omega t}, \quad u_{lz} = -i\kappa_l b e^{ikx + \kappa_l z - i\omega t},\tag{24.7}\]
+where $b$ is a constant.
+
+We now use the first and third conditions (24.4). Expressing $u_{lk}$ in terms of the derivatives of $u_l$, and using the velocities $c_l$, $c_l$, we can write these conditions as
+\[\left. \begin{aligned} \pd{u_x}{z} + \pd{u_z}{x} &= 0, \\
+c_l^2 \pd{u_z}{z} + (c_l^2 - 2c_l^2) \pd{u_x}{x} &= 0. \end{aligned} \right\}\tag{24.8}\]
+Here we must substitute $u_x = u_{lx} + u_{lx}$, $u_z = u_{lz} + u_{lz}$. The result is that the first condition (24.8) gives
+\[a(k^2 + \kappa_l^2) + 2bk\kappa_l = 0.\tag{24.9}\]
+The second condition leads to the equation
+\[2ac_l^2\kappa_l k + b[c_l^2(\kappa_l^2 - k^2) + 2c_l^2k^2] = 0.\]
+Dividing this equation by $c_l^2$ and substituting
+\[\kappa_l^2 - k^2 = -\omega^2/c_l^2 = -(k^2 - \kappa_l^2)c_l^2/c_l^2,\]
+we can write it as
+\[2a\kappa_l k + b(k^2 + \kappa_l^2) = 0.\tag{24.10}\]
+The condition for the two homogeneous equations (24.9) and (24.10) to be compatible is $(k^2 + \kappa_l^2)^2 = 4k^2\kappa_l\kappa_l$ or, squaring and substituting the values of $\kappa_l^2$ and $\kappa_l^2$,
+\[\left(2k^2 - \frac{\omega^2}{c_l^2}\right)^4 = 16k^4 \left(k^2 - \frac{\omega^2}{c_l^2}\right) \left(k^2 - \frac{\omega^2}{c_l^2}\right).\tag{24.11}\]
+From this equation we obtain the relation between $\omega$ and $k$. It is convenient to put
+\[\omega = c_l k \xi;\tag{24.12}\]
+$k^8$ then cancels from both sides of the equation, and, expanding, we obtain for $\xi$ the equation
+\[\xi^6 - 8\xi^4 + 8\xi^2 \left(3 - 2\frac{c_l^2}{c_l^2}\right) - 16 \left(1 - \frac{c_l^2}{c_l^2}\right) = 0.\tag{24.13}\]
+
+% Source PDF 100
+Hence we see that $\xi$ depends only on the ratio $c_i/c_l$, which is a constant characteristic of any given substance and in turn depends only on Poisson's ratio:
+\[c_i/c_l = \sqrt{\{(1-2\sigma)/(2(1-\sigma))\}}.\]
+The quantity $\xi$ must, of course, be real and positive, and $\xi < 1$ (so that $\kappa_i$ and $\kappa_l$ are real). Equation (24.13) has only one root satisfying these conditions, and so a single value of $\xi$ is obtained for any given value of $c_i/c_l$.\fn{In going from (24.11) to (24.13), the root $\omega^2 = 0$ ($\kappa_i = \kappa_l = k$) is lost; it corresponds to $\xi = 0$, which also is less than unity. However, it can be seen from (24.9) and (24.10) that this root gives $a = -b$ and hence a total displacement $\mathbf{u} = \mathbf{u}_i + \mathbf{u}_l = 0$, so that there is no motion at all.}
+
+Thus, for both surface waves and volume waves, the frequency is proportional to the wave number. The proportionality coefficient is the velocity of propagation of the wave,
+\[U = c_i \xi.\tag{24.14}\]
+This gives the velocity of propagation of surface waves in terms of the velocities $c_i$ and $c_l$ of the transverse and longitudinal volume waves. The ratio of the amplitudes of the transverse and longitudinal parts of the wave is given in terms of $\xi$ by the formula
+\[\frac{a}{b} = -\frac{2 - \xi^2}{2\sqrt{(1-\xi^2)}}.\tag{24.15}\]
+The ratio $c_i/c_l$ actually varies from $1/\sqrt{2}$ to 0 for various substances, corresponding to the variation of $\sigma$ from 0 to $\frac{1}{2}$; $\xi$ then varies from 0.874 to 0.955. Fig.~21 shows a graph of $\xi$ as a function of $\sigma$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig21}
+  \caption{}\label{fig:21}
+\end{figure}
+
+\problems
+
+\problem A plane-parallel slab with thickness $h$ (medium 1) lies on an elastic half-space (medium 2). Determine the frequency as a function of the wave number for transverse waves in the slab whose direction of oscillation is parallel to its boundaries.
+
+\solution We take the plane separating the slab from the half-space as the $xy$-plane, the half-space being in $z < 0$ and the slab in $0 \leq z \leq h$. In the slab we have
+\[u_{x1} = u_{x1} = 0, \quad u_{y1} = f(z)e^{i(kx - \omega t)},\]
+and in medium 2 a damped wave:
+\[u_{x2} = u_{x2} = 0, \quad u_{y2} = Ae^{\kappa_2 z} e^{i(kx - \omega t)}, \quad \kappa_2 = \sqrt{(k^2 - \omega^2/c_{i2}^2)}.\]
+For the function $f(z)$ we have the equation
+\[f'' + \kappa_1^2 f = 0, \quad \kappa_1 = \sqrt{(\omega^2/c_{i1}^2 - k^2)}\]

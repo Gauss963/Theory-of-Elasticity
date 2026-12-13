@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small,scale=.78]
+\fill[pattern=north east lines,pattern color=Guide!60,even odd rule]
+ (-3.9,0) .. controls (-1.4,1.36) and (1.4,1.36) .. (3.9,0)
+ .. controls (1.4,-1.36) and (-1.4,-1.36) .. cycle
+ (-3.1,0) .. controls (-1,.62) and (1,.62) .. (3.1,0)
+ .. controls (1,-.62) and (-1,-.62) .. cycle;
+\draw[profile] (-3.1,0) .. controls (-1,.62) and (1,.62) .. (3.1,0)
+ .. controls (1,-.62) and (-1,-.62) .. cycle;
+\draw[construction] (-4.5,0)--(4.5,0) node[right] {$x$} (0,-2.4)--(0,2.38) node[right] {$y$};
+\foreach \x/\label in {-3.1/{-L},3.1/L}{
+  \draw[thin] (\x,-.09)--(\x,-.47) node[below] {$\label$};}
+\draw[<->,semithick,FieldTeal] (.68,-.44)--(.68,.44);
+\draw[thin,FieldTeal] (.78,0)--(1.51,-1.12) node[below] {$h(x)$};
+\end{tikzpicture}

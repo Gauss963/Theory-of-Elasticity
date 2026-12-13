@@ -1,0 +1,217 @@
+{
+  "table_of_contents": [
+    {
+      "title": "CHAPTE R 1",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          210.84867095947266,
+          104.32548522949219
+        ],
+        [
+          279.5031433105469,
+          104.32548522949219
+        ],
+        [
+          279.5031433105469,
+          117.3240966796875
+        ],
+        [
+          210.84867095947266,
+          117.3240966796875
+        ]
+      ]
+    },
+    {
+      "title": "FUNDAMENTAL EQUATIONS",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          138.42609786987305,
+          131.4268913269043
+        ],
+        [
+          352.8067321777344,
+          131.4268913269043
+        ],
+        [
+          352.8067321777344,
+          148.5479736328125
+        ],
+        [
+          138.42609786987305,
+          148.5479736328125
+        ]
+      ]
+    },
+    {
+      "title": "\u00a71. The strain tensor",
+      "heading_level": null,
+      "page_id": 3,
+      "polygon": [
+        [
+          57.84773826599121,
+          170.33584213256836
+        ],
+        [
+          153.44674682617188,
+          170.33584213256836
+        ],
+        [
+          153.44674682617188,
+          183.20404052734375
+        ],
+        [
+          57.84773826599121,
+          183.20404052734375
+        ]
+      ]
+    },
+    {
+      "title": "\u00a72. The stress tensor",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          61.14205741882324,
+          597.7020721435547
+        ],
+        [
+          154.8894500732422,
+          597.7020721435547
+        ],
+        [
+          154.8894500732422,
+          610.4440002441406
+        ],
+        [
+          61.14205741882324,
+          610.4440002441406
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          171
+        ],
+        [
+          "Line",
+          52
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "Equation",
+          4
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "Footnote",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          159
+        ],
+        [
+          "Line",
+          48
+        ],
+        [
+          "Text",
+          9
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "Equation",
+          3
+        ],
+        [
+          "Footnote",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          192
+        ],
+        [
+          "Line",
+          45
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "Equation",
+          4
+        ],
+        [
+          "PageHeader",
+          3
+        ],
+        [
+          "SectionHeader",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/Theory of Elasticity note"
+}

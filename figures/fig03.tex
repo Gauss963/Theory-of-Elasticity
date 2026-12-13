@@ -1,0 +1,12 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small]
+\draw[thin] (0,3.55) node[left] {$y$} --(0,0)--(3.2,0) node[below] {$x$};
+\begin{scope}[shift={(1.65,1.65)}]
+  \draw[profile] (-1.22,.94) .. controls (-.64,.72) and (126:.51) .. (0,0)
+   .. controls (-54:.53) and (.55,-.91) .. (.77,-1.36);
+  \draw[construction] (0,0)--(1.63,0);
+  \draw[direction] (0,0)--(36:1.42) node[right] {$\vect n$};
+  \draw[direction] (0,0)--(126:1.49) node[above right] {$\vect l$};
+  \draw[angle arc] (.57,0) arc(0:36:.57);
+  \node[AngleInk] at (18:.92) {$\theta$};
+\end{scope}
+\end{tikzpicture}

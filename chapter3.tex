@@ -1,0 +1,575 @@
+% Source PDF 90
+\chapter{Elastic Waves}
+\origpage{87}%
+
+\section{Elastic waves in an isotropic medium}
+
+If motion occurs in a deformed body, its temperature is not in general constant, but varies in both time and space. This considerably complicates the exact equations of motion in the general case of arbitrary motions.
+
+Usually, however, matters are simplified in that the transfer of heat from one part of the body to another (by simple thermal conduction) occurs very slowly. If the heat exchange during times of the order of the period of oscillatory motions in the body is negligible, we can regard any part of the body as thermally insulated, i.e.~the motion is adiabatic. In adiabatic deformations, however, $\sigma_{ik}$ is given in terms of $u_{ik}$ by the usual formulae, the only difference being that the ordinary (isothermal) values of $E$ and $\sigma$ must be replaced by their adiabatic values (see \S{}6). We shall assume in what follows that this condition is fulfilled, and accordingly $E$ and $\sigma$ in this chapter will be understood to have their adiabatic values.
+
+In order to obtain the equations of motion for an elastic medium, we must equate the internal stress force $\partial\sigma_{ik}/\partial x_k$ to the product of the acceleration $\ddot{u}_i$ and the mass per unit volume of the body, i.e.~its density $\rho$:
+\[\rho \ddot{u}_i = \partial\sigma_{ik}/\partial x_k.\tag{22.1}\]
+This is the general equation of motion.\fn{It is assumed that the velocity $\mathbf{v}$ of a point in the medium is equal to the derivative $\dot{\mathbf{u}}$ of its displacement. We must emphasize, however, that the identity of these two quantities is by no means self-evident. In crystals, $\mathbf{u}$ is the displacement of a lattice site, but $\mathbf{v}$ is defined in continuum mechanics as the momentum of unit mass of the substance. The equation $\mathbf{v} = \dot{\mathbf{u}}$ is, strictly speaking, valid only for perfect crystals, with one atom at every lattice site and none elsewhere. If the crystal contains defects (vacancies or interstitial atoms), mass transport relative to the lattice (i.e.~a non-zero momentum) can occur even without deformation of the lattice if there is diffusion of defects through it. The identity of $\mathbf{v}$ and $\dot{\mathbf{u}}$ implies that such effects are neglected, on the grounds that diffusion is slow or that the defect concentration is low.}
+
+In particular, the equations of motion for an isotropic elastic medium can be written down at once by analogy with the equation of equilibrium (7.2). We have
+\[\rho \ddot{\mathbf{u}} = \frac{E}{2(1+\sigma)} \Delta \mathbf{u} + \frac{E}{2(1+\sigma)(1-2\sigma)} \grad\divg \mathbf{u}.\tag{22.2}\]
+Since all deformations are supposed small, the motions considered in the theory of elasticity are small \emph{elastic oscillations} or \emph{elastic waves}. We shall begin by discussing a plane elastic wave in an infinite isotropic medium, i.e.~a wave in which the deformation $\mathbf{u}$ is a function only of one coordinate ($x$, say) and of the time. All derivatives with respect to $y$ and $z$ in equations (22.2) are then zero, and we obtain for the components of the vector $\mathbf{u}$ the equations
+\[\pdd{u_x}x-\frac1{c_l^2}\pdd{u_x}t=0,\qquad \pdd{u_y}x-\frac1{c_t^2}\pdd{u_y}t=0\tag{22.3}\]
+% Source PDF 91
+\origpage{88}%
+(the equation for $u_z$ is the same as that for $u_y$); here\fn{We may give also expressions for $c_l$ and $c_t$ in terms of the moduli of compression and rigidity and the Lamé coefficients: $c_l = \sqrt{\{(3K + 4\mu)/3\rho\}} = \sqrt{\{(\lambda + 2\mu)/\rho\}}$, $c_t = \sqrt{(\mu/\rho)}$.}
+\[c_l = \sqrt{\frac{E(1-\sigma)}{\rho(1+\sigma)(1-2\sigma)}}, \quad c_t = \sqrt{\frac{E}{2\rho(1+\sigma)}}.\tag{22.4}\]
+Equations (22.3) are ordinary wave equations in one dimension, and the quantities $c_l$ and $c_t$ which appear in them are the velocities of propagation of the wave. We see that the velocity of propagation for the component $u_x$ is different from that for $u_y$ and $u_z$.
+
+Thus an elastic wave is essentially two waves propagated independently. In one ($u_x$) the displacement is in the direction of propagation; this is called the \emph{longitudinal wave}, and is propagated with velocity $c_l$. In the other wave ($u_y$, $u_z$) the displacement is in a plane perpendicular to the direction of propagation; this is called the \emph{transverse wave}, and is propagated with velocity $c_t$. It is seen from (22.4) that the velocity of longitudinal waves is always greater than that of transverse waves: we always have\fn{Since $\sigma$ actually varies only between 0 and $\tfrac12$ (see the second footnote to \S5), we always have $c_l>\sqrt2\,c_t$.}
+\[c_l>\sqrt{4/3}\,c_t.\tag{22.5}\]
+The velocities $c_l$ and $c_t$ are often called the \emph{longitudinal and transverse velocities of sound}.
+
+We know that the volume change in a deformation is given by the sum of the diagonal terms in the strain tensor, i.e.~by $u_{ii} \equiv \divg  \mathbf{u}$. In the transverse wave there is no component $u_x$, and, since the other components do not depend on $y$ or $z$, $\divg  \mathbf{u} = 0$ for such a wave. Thus transverse waves do not involve any change in volume of the parts of the body. For longitudinal waves, however, $\divg  \mathbf{u} \neq 0$, and these waves involve compressions and expansions in the body.
+
+The separation of the wave into two parts propagated independently with different velocities can also be effected in the general case of an arbitrary (not plane) elastic wave in an infinite medium. We rewrite equation (22.2) in terms of the velocities $c_l$ and $c_t$:
+\[\ddot{\vect u}=c_t^2\lap\vect u+(c_l^2-c_t^2)\grad\divg\vect u.\tag{22.6}\]
+We then represent the vector $\mathbf{u}$ as the sum of two parts:
+\[\mathbf{u} = \mathbf{u}_l + \mathbf{u}_t,\tag{22.7}\]
+of which one satisfies
+\[\divg\vect u_t=0\tag{22.8}\]
+and the other satisfies
+\[\curl\vect u_l=0.\tag{22.9}\]
+We know from vector analysis that this representation (i.e.~the expression of a vector as the sum of the curl of a vector and the gradient of a scalar) is always possible.
+
+Substituting $\mathbf{u} = \mathbf{u}_l + \mathbf{u}_t$ in (22.6), we obtain
+\[\ddot{\vect u}_l+\ddot{\vect u}_t=c_t^2\lap(\vect u_l+\vect u_t)+(c_l^2-c_t^2)\grad\divg\vect u_l.\tag{22.10}\]
+We take the divergence of both sides. Since $\divg\vect u_t=0$, the result is
+\[\divg\ddot{\vect u}_l=c_t^2\lap\divg\vect u_l+(c_l^2-c_t^2)\lap\divg\vect u_l,\]
+or $\divg(\ddot{\vect u}_l-c_l^2\lap\vect u_l)=0$. The curl of the expression in parentheses is also zero, by (22.9). If
+% Source PDF 92
+\origpage{89}%
+the curl and divergence of a vector both vanish in all space, that vector must be zero identically. Thus
+\[\pdd{\vect u_l}t-c_l^2\lap\vect u_l=0.\tag{22.11}\]
+Similarly, taking the curl of equation (22.10) we have, since the curls of $\vect u_l$ and of any gradient are zero, $\curl(\ddot{\vect u}_t-c_t^2\lap\vect u_t)=0$. Since the divergence of the expression in parentheses is also zero, we obtain an equation of the same form as (22.11):
+\[\pdd{\vect u_t}t-c_t^2\lap\vect u_t=0.\tag{22.12}\]
+Equations (22.11) and (22.12) are ordinary wave equations in three dimensions. Each of them represents the propagation of an elastic wave, with velocity $c_l$ and $c_t$ respectively. One wave ($\vect u_t$) does not involve a change in volume (since $\divg\vect u_t=0$), while the other ($\vect u_l$) is accompanied by volume compressions and expansions.
+
+In a monochromatic elastic wave, the displacement vector is
+\[\mathbf{u} = \Real \{\mathbf{u}_0(\mathbf{r})\e^{-\ii\omega t}\},\tag{22.13}\]
+where $\mathbf{u}_0$ is a function of the coordinates which satisfies the equation
+\[c_t^2\lap\vect u_0+(c_l^2-c_t^2)\grad\divg\vect u_0+\omega^2\vect u_0=0,\tag{22.14}\]
+obtained by substituting (22.13) in (22.6). The longitudinal and transverse parts of a monochromatic wave satisfy the equations
+\[\lap\vect u_l+k_l^2\vect u_l=0,\qquad\lap\vect u_t+k_t^2\vect u_t=0,\tag{22.15}\]
+where $k_l=\omega/c_l$, $k_t=\omega/c_t$ are the wave numbers of the longitudinal and transverse waves.
+
+Finally, let us consider the reflection and refraction of a plane monochromatic elastic wave at the boundary between two different elastic media. It must be borne in mind that the nature of the wave is in general changed when it is reflected or refracted. If a purely transverse or purely longitudinal wave is incident on a surface of separation, the result is a mixed wave containing both transverse and longitudinal parts. The nature of the wave remains unchanged (as we see from symmetry) only when it is incident normally on the surface of separation, or when a transverse wave whose oscillations are parallel to the plane of separation is incident (at any angle).
+
+The relations giving the directions of the reflected and refracted waves can be obtained immediately from the constancy of the frequency and of the tangential components of the wave vector.\fn{See \emph{FM}, \S{}66. The arguments given there are applicable in their entirety.} Let $\theta$ and $\theta'$ be the angles of incidence and reflection (or refraction) and $c$, $c'$ the velocities of the two waves. Then
+\[\frac{\sin \theta}{\sin \theta'} = \frac{c}{c'}.\tag{22.16}\]
+For example, let the incident wave be transverse. Then $c = c_{t1}$ is the velocity of transverse waves in medium 1. For the transverse reflected wave we have $c' = c_{t1}$ also, so
+% Source PDF 93
+\origpage{90}%
+that (22.16) gives $\theta = \theta'$, i.e.~the angle of incidence is equal to the angle of reflection. For the longitudinal reflected wave, however, $c' = c_{l1}$, and so
+\[\frac{\sin \theta}{\sin \theta'} = \frac{c_{t1}}{c_{l1}}.\]
+For the transverse part of the refracted wave $c' = c_{t2}$, and for a transverse incident wave
+\[\frac{\sin \theta}{\sin \theta'} = \frac{c_{t1}}{c_{t2}}.\]
+Similarly, for the longitudinal refracted wave
+\[\frac{\sin \theta}{\sin \theta'} = \frac{c_{t1}}{c_{l2}}.\]
+\problems
+
+\problem Determine the reflection coefficient for a longitudinal monochromatic wave incident at any angle on the surface of a body (with a vacuum outside).\fn{The more general case of the reflection of sound waves from a solid-liquid interface, and the similar problem of the reflection of a wave incident from a liquid on to a solid, are discussed by L. M. Brekhovskikh, \emph{Waves in Layered Media}, 2nd edition, \S{}7, Academic Press, New York 1980.}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig20}
+  \caption{}\label{fig:20}
+\end{figure}
+
+\solution When the wave is reflected, there are in general both longitudinal and transverse reflected waves. It is clear from symmetry that the displacement vector in the transverse reflected wave lies in the plane of incidence (Fig.~20, where $\mathbf{n}_0$, $\mathbf{n}_l$ and $\mathbf{n}_t$ are unit vectors in the direction of propagation of the incident, longitudinal reflected and transverse reflected waves, and $\mathbf{u}_0$, $\mathbf{u}_l$, $\mathbf{u}_t$ the corresponding displacement vectors). The total displacement in the body is given by the sum (omitting the common factor $\e^{-\ii\omega t}$ for brevity)
+\[\vect u=A_0\vect n_0 \e^{\ii\vect k_0\cdot\vect r}+A_l\vect n_l \e^{\ii\vect k_l\cdot\vect r}
++A_t\vect a\times\vect n_t \e^{\ii\vect k_t\cdot\vect r},\]
+where $\vect a$ is a unit vector perpendicular to the plane of incidence. The magnitudes of the wave vectors are $k_0=k_l=\omega/c_l$, $k_t=\omega/c_t$, and the angles of incidence $\theta_0$ and of reflection $\theta_l,\theta_t$ are related by $\theta_l=\theta_0$, $\sin\theta_t=(c_t/c_l)\sin\theta_0$. For the components of the strain tensor at the boundary we obtain
+\[\begin{aligned}
+u_{xx}&=\ii k_0(A_0+A_l)\cos^2\theta_0+\ii A_t k_t\cos\theta_t\sin\theta_t,\qquad u_{ii}=\ii k_0(A_0+A_l),\\
+u_{xy}&=\ii k_0(A_0-A_l)\sin\theta_0\cos\theta_0+\tfrac12 \ii A_t k_t(\cos^2\theta_t-\sin^2\theta_t),
+\end{aligned}\]
+again omitting the common exponential factor. The components of the stress tensor can be calculated from the general formula (5.11), which can here be conveniently written
+\[\sigma_{ik}=2\rho c_t^2u_{ik}+\rho(c_l^2-2c_t^2)u_{ii}\delta_{ik}.\]
+
+% Source PDF 94
+\origpage{91}%
+The boundary conditions at the free surface of the medium are $\sigma_{ik}n_k = 0$, whence
+\[\sigma_{xx} = \sigma_{yx} = 0,\]
+giving two equations which express $A_l$ and $A_t$ in terms of $A_0$. The result is
+\[\begin{aligned}
+A_l&= A_0\frac{c_t^2\sin2\theta_t\sin2\theta_0-c_l^2\cos^22\theta_t}{c_t^2\sin2\theta_t\sin2\theta_0+c_l^2\cos^22\theta_t},\\
+A_t&=-A_0\frac{2c_l c_t\sin2\theta_0\cos2\theta_t}{c_t^2\sin2\theta_t\sin2\theta_0+c_l^2\cos^22\theta_t}.
+\end{aligned}\]
+For $\theta_0=0$ we have $A_l=-A_0$, $A_t=0$, i.e.~the wave is reflected as a purely longitudinal wave. The ratio of the energy flux density components normal to the surface in the reflected and incident longitudinal waves is $R_l=|A_l/A_0|^2$. The corresponding ratio for the reflected transverse wave is
+\[R_t=\frac{c_t\cos\theta_t}{c_l\cos\theta_0}\left|\frac{A_t}{A_0}\right|^2.\]
+The sum of $R_l$ and $R_t$ is, of course, 1.
+
+\problem The same as Problem 1, but for a transverse incident wave (with the oscillations in the plane of incidence).\fn{If the oscillations are perpendicular to the plane of incidence, the wave is entirely reflected as a wave of the same kind, and so $R_t = 1$.}
+
+\solution The wave is reflected as a transverse and a longitudinal wave, with $\theta_t=\theta_0$, $c_t\sin\theta_l=c_l\sin\theta_0$. The total displacement vector is
+\[\vect u=\vect a\times\vect n_0 A_0 \e^{\ii\vect k_0\cdot\vect r}+\vect n_l A_l \e^{\ii\vect k_l\cdot\vect r}
++\vect a\times\vect n_t A_t \e^{\ii\vect k_t\cdot\vect r}.\]
+The expressions for the amplitudes of the reflected waves are
+\[\begin{aligned}
+\frac{A_t}{A_0}&=\frac{c_t^2\sin2\theta_l\sin2\theta_0-c_l^2\cos^22\theta_0}{c_t^2\sin2\theta_l\sin2\theta_0+c_l^2\cos^22\theta_0},\\
+\frac{A_l}{A_0}&=\frac{2c_t c_l\sin2\theta_0\cos2\theta_0}{c_t^2\sin2\theta_l\sin2\theta_0+c_l^2\cos^22\theta_0}.
+\end{aligned}\]
+\problem Determine the characteristic frequencies of radial vibrations of an elastic sphere with radius $R$.
+
+\solution We take spherical polar coordinates, with the origin at the centre of the sphere. For radial vibrations, $\mathbf{u}$ is along the radius, and is a function of $r$ and $t$ only. Hence $\curl  \mathbf{u} = 0$. We define the displacement ``potential'' $\phi$ by $u_r = u = \partial\phi/\partial r$. The equation of motion, expressed in terms of $\phi$, is just the wave equation $c_l^2 \Delta \phi = \ddot{\phi}$, or, for oscillations periodic in time ($\propto \e^{-\ii\omega t}$),
+\[\Delta \phi \equiv \frac{1}{r^2} \pd{}{r} \left( r^2 \pd{\phi}{r} \right) = -k^2 \phi, \quad k = \omega/c_l.\tag{1}\]
+The solution which is finite at the origin is $\phi = (A/r) \sin kr$ (the time factor is omitted). The radial stress is
+\[\begin{aligned}\sigma_{rr}&=\rho\{(c_l^2-2c_t^2)u_{ii}+2c_t^2 u_{rr}\}\\
+&=\rho\{(c_l^2-2c_t^2)\lap\phi+2c_t^2\phi''\}\end{aligned}\]
+or, using (1),
+\[\sigma_{rr}/\rho = -\omega^2 \phi - 4c_t^2 \phi'/r.\tag{2}\]
+The boundary condition $\sigma_{rr}(R) = 0$ leads to the equation
+\[\frac{\tan kR}{kR} = \frac{1}{1 - (kRc_l/2c_t)^2},\tag{3}\]
+whose roots determine the characteristic frequencies $\omega = kc_l$ of the vibrations.
+
+\problem Determine the frequency of radial vibrations of a spherical cavity in an infinite elastic medium for which $c_l \gg c_t$ (M. A. Isakovich 1949).
+
+\solution In an infinite medium, radial oscillations of the cavity are accompanied by the emission of longitudinal sound waves, leading to loss of energy and hence to damping of the oscillations. When $c_l \gg c_t$ (i.e.
+% Source PDF 95
+\origpage{92}%
+$K \gg \mu$), this emission is weak, and we can speak of the characteristic frequencies of oscillations with a small coefficient of damping.
+
+We seek a solution of equation (1), Problem 3, in the form of an outgoing spherical wave $\phi = A\e^{\ii kr}/r$, $k = \omega/c_l$ and, using (2), obtain from the boundary condition $\sigma_{rr}(R) = 0$ the result $(kRc_l/c_t)^2 = 4(1 - \ii kR)$. Hence, when $c_l \gg c_t$,
+\[\omega=\frac{2c_t}R\left(1-\ii\frac{c_t}{c_l}\right).\]
+The real part of $\omega$ gives the characteristic frequency of oscillation; the imaginary part gives the damping coefficient. In an incompressible medium ($c_l \rightarrow \infty$) there would of course be no damping. These vibrations are specifically due to the shear resistance of the medium ($\mu \neq 0$). It should be noticed that they have $kR = 2c_t/c_l \ll 1$, i.e.~the corresponding wavelength is large compared with $R$; it is interesting to compare this with the result for vibrations of an elastic sphere, where with $c_l \gg c_t$ the first characteristic frequency is given by (3): $kR = \pi$.
+
+\section{Elastic waves in crystals}
+
+The propagation of elastic waves in anisotropic media, i.e.~in crystals, is more complicated than for the case of isotropic media. To investigate such waves, we must return to the general equations of motion $\rho \ddot{u}_i = \partial \sigma_{ik} / \partial x_k$ and use for $\sigma_{ik}$ the general expression (10.3) $\sigma_{ik} = \lambda_{iklm} u_{lm}$. According to what was said at the beginning of \S{}22, $\lambda_{iklm}$ always denotes the adiabatic moduli of elasticity.
+
+Substituting for $\sigma_{ik}$ in the equations of motion, we obtain
+\[\begin{aligned} \rho \ddot{u}_i &= \lambda_{iklm} \frac{\partial u_{lm}}{\partial x_k} = \frac{1}{2} \lambda_{iklm} \frac{\partial}{\partial x_k} \left( \frac{\partial u_l}{\partial x_m} + \frac{\partial u_m}{\partial x_l} \right) \\
+&= \frac{1}{2} \lambda_{iklm} \frac{\partial^2 u_l}{\partial x_k \partial x_m} + \frac{1}{2} \lambda_{iklm} \frac{\partial^2 u_m}{\partial x_k \partial x_l}. \end{aligned}\]
+Since the tensor $\lambda_{iklm}$ is symmetrical with respect to the suffixes $l$ and $m$ we can interchange these in the first term, which then becomes identical with the second term. Thus the equations of motion are
+\[\rho \ddot{u}_i = \lambda_{iklm} \frac{\partial^2 u_m}{\partial x_k \partial x_l}.\tag{23.1}\]
+Let us consider a monochromatic elastic wave in a crystal. We can seek a solution of the equations of motion in the form $u_i = u_{0i} \e^{\ii(\mathbf{k} \cdot \mathbf{r} - \omega t)}$, where the $u_{0i}$ are constants, the relation between the wave vector $\mathbf{k}$ and the frequency $\omega$ being such that this function actually satisfies equation (23.1). Differentiation of $u_i$ with respect to time results in multiplication by $-\ii\omega$, and differentiation with respect to $x_k$ leads to multiplication by $\ii k_k$. Hence the above substitution converts equation (23.1) into $\rho \omega^2 u_i = \lambda_{iklm} k_k k_l u_m$. Putting $u_i = \delta_{im} u_m$, we can write this as
+\[(\rho \omega^2 \delta_{im} - \lambda_{iklm} k_k k_l) u_m = 0.\tag{23.2}\]
+This is a set of three homogeneous equations of the first degree for the unknowns $u_x$, $u_y$, $u_z$. Such equations have non-zero solutions only if the determinant of the coefficients is zero. Thus we must have
+\[|\lambda_{iklm} k_k k_l - \rho \omega^2 \delta_{im}| = 0.\tag{23.3}\]
+This equation (the \emph{dispersion equation}) determines the relation between the wave frequency and the wave vector, called the \emph{dispersion relation}. The equation (23.3) is cubic in $\omega^2$, and has three roots $\omega^2 = \omega_j^2(\mathbf{k})$, which are in general different; the dispersion relation
+% Source PDF 96
+\origpage{93}%
+is said to have three branches. Substituting each root in turn back into (23.2) and solving, we find the directions of the displacement vector $\mathbf{u}$ in these waves---the directions of \emph{polarization} of the waves; since the equations (23.2) are homogeneous, they of course do not determine the magnitude of $\mathbf{u}$, which remains arbitrary.\fn{In an isotropic body the branches are $\omega = c_l k$ (longitudinally polarized waves) and two coincident roots $\omega = c_t k$ corresponding to waves with two independent transverse directions of polarization.} The directions of polarization of the three waves with the same wave vector $\mathbf{k}$ are mutually perpendicular. This important result follows directly from the fact that (23.3) may be regarded as an equation for the principal values of the symmetrical tensor of rank two\fn{From the symmetry of $\lambda_{iklm}$, $\lambda_{iklm}k_k k_l=\lambda_{kiml}k_k k_l=\lambda_{mlki}k_k k_l$. The last expression differs from the first only in the naming of the dummy suffixes $k$ and $l$, so that $\lambda_{iklm}k_k k_l$ is in fact symmetrical in the suffixes $i$ and $m$.} $\lambda_{iklm} k_k k_l$; the equations (23.2) determine the principal directions of this tensor, which are known to be mutually perpendicular. None of these directions is, however, in general either purely longitudinal or purely transverse with respect to the direction of $\mathbf{k}$.
+
+The velocity with which the wave is propagated (its \emph{group velocity}) is given by the derivative
+\[\mathbf{U} = \partial \omega / \partial \mathbf{k};\tag{23.4}\]
+see \emph{FM}, \S{}67. In an isotropic medium, the dependence of $\omega$ on $\mathbf{k}$ reduces to a direct proportionality to the magnitude $k$, and the group velocity is parallel to the wave vector. In crystals, this is not so, and the direction of propagation of the wave is in general different from that of $\mathbf{k}$. Only certain exceptional directions (the symmetry axes of the crystal) can be those of both $\mathbf{k}$ and $\mathbf{U}$.
+
+It is seen from the dispersion equation (23.3) that, in a crystal, $\omega$ is a first-order homogeneous function of the components of $\mathbf{k}$. (If the ratio $\omega/k$ is treated as the unknown, the coefficients in the equation are independent of $k$.) Thus $\mathbf{U}$ is a zero-order homogeneous function of $k_x, k_y, k_z$. In other words, the velocity of propagation of the wave depends on its direction but not on the frequency.
+
+If we construct in $\mathbf{k}$-space (i.e.~in the coordinates $k_x, k_y, k_z$) a surface of constant frequency, $\omega(\mathbf{k}) = \text{constant}$, for any branch of the dispersion relation, then the vector (23.4) is along the normal to the surface. Evidently, if this surface is everywhere convex, there is a one-to-one relation between the directions of $\mathbf{U}$ and $\mathbf{k}$: a definite direction of $\mathbf{U}$ corresponds to each direction of $\mathbf{k}$, and vice versa. If, however, the constant-frequency surface is not everywhere convex, the relation is no longer one-to-one: there is again one direction of $\mathbf{U}$ for each direction of $\mathbf{k}$ (in a given branch of the dispersion relation), but a particular direction of $\mathbf{U}$ may occur for various directions of $\mathbf{k}$.
+
+\problems
+
+\problem Determine the dispersion relation of elastic waves in a cubic crystal which are propagated (a) in the (001) crystal plane, that of a cube face, (b) in the [111] crystal direction, that of a cube diagonal.
+
+\solution In a cubic crystal, the non-zero elastic moduli are $\lambda_{xxxx} \equiv \lambda_1, \lambda_{xxyy} \equiv \lambda_2, \lambda_{xyxy} \equiv \lambda_3$ (and the equal components with $x$ and $y$ replaced by other pairs from $x, y, z$; see \S{}10); the $x, y$, and $z$ axes are along the edges of the cube.
+% Source PDF 97
+\origpage{94}%
+(a) We take the (001) plane as the $xy$-plane. Let $\theta$ be the angle between the wave vector $\mathbf{k}$ in this plane and the $x$-axis. By constructing and solving the dispersion equation (23.3), we find three branches of the dispersion relation:
+\[\begin{aligned}
+\rho\omega_{1,2}^2&=\tfrac12 k^2\bigl\{\lambda_1+\lambda_3\pm[(\lambda_1-\lambda_3)^2\\
+&\qquad-4(\lambda_1+\lambda_2)(\lambda_1-\lambda_2-2\lambda_3)\sin^2\theta\cos^2\theta]^{1/2}\bigr\},\\
+\rho\omega_3^2 &= \lambda_3 k^2. \end{aligned}\]
+The third-branch wave is transverse and is polarized along the $z$-axis. The waves of the first two branches are polarized in the $xy$-plane. It is evident from symmetry that the propagation velocity $\mathbf{U} = \partial\omega/\partial\mathbf{k}$ of all these waves is also in the $xy$-plane; the expressions obtained are therefore sufficient to calculate it.
+
+When $\theta = 0$ ($\mathbf{k}$ is along the $x$-axis),
+\[\rho\omega_1^2 = \lambda_1 k^2, \quad \rho\omega_2^2 = \lambda_3 k^2,\]
+wave 1 being longitudinal (polarized along the $x$-axis) and wave 2 transverse (polarized along the $y$-axis).
+
+When $\theta = \frac{1}{4}\pi$ ($\mathbf{k}$ along the diagonal of the cube face),
+\[\begin{aligned} \rho\omega_1^2 &= \frac{1}{2}(\lambda_1 + \lambda_2 + 2\lambda_3)k^2, \\
+\rho\omega_2^2 &= \frac{1}{2}(\lambda_1 - \lambda_2)k^2. \end{aligned}\]
+Wave 1 is longitudinal; wave 2 is transverse and is polarized in the $xy$-plane.
+
+(b) Here the wave vector components are $k_x = k_y = k_z = k/\sqrt{3}$. The solutions of the dispersion equation are
+\[\begin{aligned} \rho\omega_1^2 &= \frac{1}{3}k^2(\lambda_1 + 2\lambda_2 + 4\lambda_3), \\
+\rho\omega_{2,3}^2 &= \frac{1}{3}k^2(\lambda_1 + \lambda_2 + \lambda_3). \end{aligned}\]
+Wave 1 is longitudinal; waves 2 and 3 are transverse.
+
+\problem Determine the dispersion relation for elastic waves in a crystal of the hexagonal system.
+
+\solution A hexagonal crystal has five independent elastic moduli (\S{}10, Problem 1), for which we use the notation
+\[\begin{aligned} \lambda_{xxxx} &= \lambda_{yyyy} = a, & \lambda_{xyxy} &= b, & \lambda_{xxyy} &= a - 2b, \\
+\lambda_{xxzz}&=\lambda_{yyzz}=c,&\lambda_{xzxz}&=\lambda_{yzyz}=d,&\lambda_{zzzz}&=f.\end{aligned}\]
+The $z$-axis is along the sixth-order axis of symmetry; the directions of the $x$ and $y$ axes may be chosen arbitrarily. We shall take the $xz$-plane so as to contain the wave vector $\mathbf{k}$. Then $k_x = k \sin \theta$, $k_y = 0$, $k_z = k \cos \theta$, where $\theta$ is the angle between $\mathbf{k}$ and the $z$-axis. By constructing and solving the equation (23.3), we find
+\[\begin{aligned} \rho\omega_1^2 &= k^2(b \sin^2\theta + d \cos^2\theta), \\
+\rho\omega_{2,3}^2&=\tfrac12 k^2\Bigl\{a\sin^2\theta+f\cos^2\theta+d\\
+&\quad\pm\bigl[\{(a-d)\sin^2\theta+(d-f)\cos^2\theta\}^2+4(c+d)^2\sin^2\theta\cos^2\theta\bigr]^{1/2}\Bigr\}.
+\end{aligned}\]
+When $\theta = 0$,
+\[\rho\omega_{1,2}^2 = k^2 d, \quad \rho\omega_3^2 = k^2 f;\]
+wave 3 is longitudinal, waves 1 and 2 transverse.
+
+\section{Surface waves}
+
+A particular kind of elastic waves are those propagated near the surface of a body without penetrating into it (\emph{Rayleigh waves}). We write the equation of motion in the form (22.11) and (22.12):
+\[\pdd{u}{t} - c^2 \Delta u = 0,\tag{24.1}\]
+where $u$ is any component of the vectors $\mathbf{u}_l$, $\mathbf{u}_t$, and $c$ is the corresponding velocity $c_l$ or $c_t$, and seek solutions corresponding to these surface waves. The surface of the elastic medium is supposed plane and of infinite extent. We take this plane as the $xy$-plane; let the medium be in $z < 0$.
+
+Let us consider a plane monochromatic surface wave propagated along the $x$-axis. Accordingly $u = \e^{\ii(kx - \omega t)} f(z)$. Substituting this expression in (24.1), we obtain for the function $f(z)$ the equation
+\[\frac{\dd^2f}{\dd z^2}=\left(k^2-\frac{\omega^2}{c^2}\right)f.\]
+
+% Source PDF 98
+\origpage{95}%
+If $k^2 - \omega^2/c^2 < 0$, this equation gives a periodic function $f$, i.e.~we obtain an ordinary plane wave which is not damped inside the body. We must therefore suppose that $k^2 - \omega^2/c^2 > 0$. Then the solutions for $f$ are
+\[f(z) = \text{constant} \times \exp\left(\pm \sqrt{\left[k^2 - \frac{\omega^2}{c^2}\right]}\,z\right).\]
+The solution with the minus sign would correspond to an unlimited increase in the deformation for $z \rightarrow -\infty$. This solution is clearly impossible, and so the plus sign must be taken.
+
+Thus we have the following solution of the equations of motion:
+\[u = \text{constant} \times \e^{\ii(kx - \omega t)} \e^{\kappa z},\tag{24.2}\]
+where
+\[\kappa = \sqrt{(k^2 - \omega^2/c^2)}.\tag{24.3}\]
+It corresponds to a wave which is exponentially damped towards the interior of the medium, i.e.~is propagated only near the surface. The quantity $\kappa$ determines the rapidity of the damping.
+
+The true displacement vector $\mathbf{u}$ in the wave is the sum of the vectors $\mathbf{u}_l$ and $\mathbf{u}_t$, the components of each of which satisfy the equation (24.1) with $c = c_l$ for $\mathbf{u}_l$ and $c_t$ for $\mathbf{u}_t$. For volume waves in an infinite medium, the two parts are independently propagated waves. For surface waves, however, this division into two independent parts is not possible, on account of the boundary conditions. The displacement vector $\mathbf{u}$ must be a definite linear combination of the vectors $\mathbf{u}_l$ and $\mathbf{u}_t$. It should also be mentioned that these latter vectors have no longer the simple significance of the displacement components parallel and perpendicular to the direction of propagation.
+
+To determine the linear combination of the vectors $\mathbf{u}_l$ and $\mathbf{u}_t$ which gives the true displacement $\mathbf{u}$, we must use the conditions at the boundary of the body. These give a relation between the wave vector $\mathbf{k}$ and the frequency $\omega$, and therefore the velocity of propagation of the wave. At the free surface we must have $\sigma_{ik} n_k = 0$. Since the normal vector $\mathbf{n}$ is parallel to the $z$-axis, it follows that $\sigma_{xz} = \sigma_{yz} = \sigma_{zz} = 0$, whence
+\[u_{xz} = 0, \quad u_{yz} = 0, \quad \sigma(u_{xx} + u_{yy}) + (1 - \sigma)u_{zz} = 0.\tag{24.4}\]
+Since all quantities are independent of the coordinate $y$, the second of these conditions gives
+\[u_{yz} = \frac{1}{2} \left( \pd{u_y}{z} + \pd{u_z}{y} \right) = \frac{1}{2} \partial u_y / \partial z = 0.\]
+Using (24.2), we therefore have
+\[u_y = 0.\tag{24.5}\]
+Thus the displacement vector $\mathbf{u}$ in a surface wave is in a plane through the direction of propagation perpendicular to the surface.
+
+The transverse part $\mathbf{u}_t$ of the wave must satisfy the condition (22.8) $\divg  \mathbf{u}_t = 0$, or
+\[\frac{\partial u_{tx}}{\partial x} + \frac{\partial u_{tz}}{\partial z} = 0.\]
+The dependence of $u_{tx}$ and $u_{tz}$ on $x$ and $z$ is determined by the factor $\e^{\ii kx + \kappa_t z}$, where $\kappa_t$ is given by the expression (24.3) with $c = c_t$, i.e.
+\[\kappa = \sqrt{(k^2 - \omega^2/c_t^2)}.\]
+
+% Source PDF 99
+\origpage{96}%
+Hence the above condition leads to the equation
+\[\ii ku_{tx} + \kappa_t u_{tz} = 0, \quad \text{or} \quad u_{tx}/u_{tz} = -\kappa_t/\ii k.\]
+Thus we can write
+\[u_{tx} = \kappa_t a \e^{\ii kx + \kappa_t z - \ii\omega t}, \quad u_{tz} = -\ii k a \e^{\ii kx + \kappa_t z - \ii\omega t},\tag{24.6}\]
+where $a$ is some constant.
+
+The longitudinal part $\mathbf{u}_l$ satisfies the condition (22.9) $\curl  \mathbf{u}_l = 0$, or
+\[\frac{\partial u_{lx}}{\partial z} - \frac{\partial u_{lz}}{\partial x} = 0,\]
+whence
+\[\ii ku_{lz} - \kappa_l u_{lx} = 0 \quad (\kappa_l = \sqrt{[k^2 - \omega^2/c_l^2]}).\]
+Thus we must have
+\[u_{lx} = kb \e^{\ii kx + \kappa_l z - \ii\omega t}, \quad u_{lz} = -\ii\kappa_l b \e^{\ii kx + \kappa_l z - \ii\omega t},\tag{24.7}\]
+where $b$ is a constant.
+
+We now use the first and third conditions (24.4). Expressing $u_{ik}$ in terms of the derivatives of $u_i$, and using the velocities $c_l$, $c_t$, we can write these conditions as
+\[\left. \begin{aligned} \pd{u_x}{z} + \pd{u_z}{x} &= 0, \\
+c_l^2 \pd{u_z}{z} + (c_l^2 - 2c_t^2) \pd{u_x}{x} &= 0. \end{aligned} \right\}\tag{24.8}\]
+Here we must substitute $u_x = u_{lx} + u_{tx}$, $u_z = u_{lz} + u_{tz}$. The result is that the first condition (24.8) gives
+\[a(k^2 + \kappa_t^2) + 2bk\kappa_l = 0.\tag{24.9}\]
+The second condition leads to the equation
+\[2ac_t^2\kappa_t k+b[c_l^2(\kappa_l^2-k^2)+2c_t^2k^2]=0.\]
+Dividing this equation by $c_t^2$ and substituting
+\[\kappa_l^2-k^2=-\omega^2/c_l^2=-(k^2-\kappa_t^2)c_t^2/c_l^2,\]
+we can write it as
+\[2a\kappa_t k + b(k^2 + \kappa_t^2) = 0.\tag{24.10}\]
+The condition for the two homogeneous equations (24.9) and (24.10) to be compatible is $(k^2+\kappa_t^2)^2=4k^2\kappa_t\kappa_l$ or, squaring and substituting the values of $\kappa_t^2$ and $\kappa_l^2$,
+\[\left(2k^2-\frac{\omega^2}{c_t^2}\right)^4=16k^4\left(k^2-\frac{\omega^2}{c_t^2}\right)\left(k^2-\frac{\omega^2}{c_l^2}\right).\tag{24.11}\]
+From this equation we obtain the relation between $\omega$ and $k$. It is convenient to put
+\[\omega = c_t k \xi;\tag{24.12}\]
+$k^8$ then cancels from both sides of the equation, and, expanding, we obtain for $\xi$ the equation
+\[\xi^6 - 8\xi^4 + 8\xi^2 \left(3 - 2\frac{c_t^2}{c_l^2}\right) - 16 \left(1 - \frac{c_t^2}{c_l^2}\right) = 0.\tag{24.13}\]
+
+% Source PDF 100
+\origpage{97}%
+Hence we see that $\xi$ depends only on the ratio $c_t/c_l$, which is a constant characteristic of any given substance and in turn depends only on Poisson's ratio:
+\[c_t/c_l = \sqrt{\{(1-2\sigma)/(2(1-\sigma))\}}.\]
+The quantity $\xi$ must, of course, be real and positive, and $\xi < 1$ (so that $\kappa_t$ and $\kappa_l$ are real). Equation (24.13) has only one root satisfying these conditions, and so a single value of $\xi$ is obtained for any given value of $c_t/c_l$.\fn{In going from (24.11) to (24.13), the root $\omega^2 = 0$ ($\kappa_t = \kappa_l = k$) is lost; it corresponds to $\xi = 0$, which also is less than unity. However, it can be seen from (24.9) and (24.10) that this root gives $a = -b$ and hence a total displacement $\mathbf{u} = \mathbf{u}_t + \mathbf{u}_l = 0$, so that there is no motion at all.}
+
+Thus, for both surface waves and volume waves, the frequency is proportional to the wave number. The proportionality coefficient is the velocity of propagation of the wave,
+\[U = c_t \xi.\tag{24.14}\]
+This gives the velocity of propagation of surface waves in terms of the velocities $c_t$ and $c_l$ of the transverse and longitudinal volume waves. The ratio of the amplitudes of the transverse and longitudinal parts of the wave is given in terms of $\xi$ by the formula
+\[\frac{a}{b} = -\frac{2 - \xi^2}{2\sqrt{(1-\xi^2)}}.\tag{24.15}\]
+The ratio $c_t/c_l$ actually varies from $1/\sqrt{2}$ to 0 for various substances, corresponding to the variation of $\sigma$ from 0 to $\frac{1}{2}$; $\xi$ then varies from 0.874 to 0.955. Fig.~21 shows a graph of $\xi$ as a function of $\sigma$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig21}
+  \caption{}\label{fig:21}
+\end{figure}
+
+\problems
+
+\problem A plane-parallel slab with thickness $h$ (medium 1) lies on an elastic half-space (medium 2). Determine the frequency as a function of the wave number for transverse waves in the slab whose direction of oscillation is parallel to its boundaries.
+
+\solution We take the plane separating the slab from the half-space as the $xy$-plane, the half-space being in $z < 0$ and the slab in $0 \leq z \leq h$. In the slab we have
+\[u_{x1} = u_{z1} = 0, \quad u_{y1} = f(z)\e^{\ii(kx - \omega t)},\]
+and in medium 2 a damped wave:
+\[u_{x2} = u_{z2} = 0, \quad u_{y2} = A\e^{\kappa_2 z} \e^{\ii(kx - \omega t)}, \quad \kappa_2 = \sqrt{(k^2 - \omega^2/c_{t2}^2)}.\]
+For the function $f(z)$ we have the equation
+\[f'' + \kappa_1^2 f = 0, \quad \kappa_1 = \sqrt{(\omega^2/c_{t1}^2 - k^2)}\]
+% Source PDF 101
+\origpage{98}%
+(we shall see below that $\kappa_1^2 > 0$), whence $f(z) = B \sin \kappa_1 z + C \cos \kappa_1 z$. At the free surface of the slab ($z = h$) we must have $\sigma_{zy} = 0$, i.e.~$\partial u_{y1}/\partial z = 0$. At the boundary between the two media ($z = 0$) the conditions are $u_{y1} = u_{y2}$, $\mu_1 \partial u_{y1}/\partial z = \mu_2 \partial u_{y2}/\partial z$, $\mu_1$ and $\mu_2$ being the moduli of rigidity for the two media. From these conditions we find three equations for $A$, $B$, $C$, and the compatibility condition is $\tan \kappa_1 h = \mu_2 \kappa_2 / \mu_1 \kappa_1$. This equation gives $\omega$ as an implicit function of $k$; it has solutions only for real $\kappa_1$ and $\kappa_2$, and so $c_{t2} > \omega/k > c_{t1}$. Hence we see that such waves can be propagated only if $c_{t2} > c_{t1}$.
+
+\problem Determine the depth of penetration and the velocity of surface waves propagated in the crystal direction [100] (cube edge) on the plane surface (001) (cube face) of a cubic crystal. The crystal is assumed to have highly anisotropic elastic properties, in the sense that, if $\eta = (\lambda_1 - \lambda_2)/2\lambda_3$, either (a) $\eta \gg 1$ or (b) $\eta \ll 1$. The elastic moduli are denoted as in \S{}23, Problem 1.\fn{When $\eta=1$, the crystal behaves as an isotropic body regarding its elastic properties; see the third footnote to \S10.}
+
+\solution We take the crystal surface as the $xy$-plane, with the medium in the half-space $z < 0$, and the wave propagated in the $x$-direction. As in the text, it can be shown that $u_y = 0$, i.e.~the displacement vector $\mathbf{u}$ is in the $xz$-plane. We seek it in the form
+\[u_z = a\e^{\kappa z} \e^{\ii(kx - \omega t)}, \quad u_x = \ii b\e^{\kappa z} \e^{\ii(kx - \omega t)}\tag{1}\]
+and use the ratios $\gamma = \kappa/k$ and $\Gamma = b/a = -\ii(u_x/u_z)_{z=0}$; $\gamma$ measures the depth of penetration of the surface wave in units of the wavelength $1/k$, and $\Gamma$ gives the axis ratio of the wave polarization ellipse at the surface. The stress tensor components are
+\[\begin{aligned} \sigma_{xx} &= \lambda_1 u_{xx} + \lambda_2 u_{zz}, \\
+\sigma_{zz} &= \lambda_1 u_{zz} + \lambda_2 u_{xx}, \\
+\sigma_{xz} &= 2\lambda_3 u_{xz}. \end{aligned}\]
+The volume equations of motion (22.1) with $\mathbf{u}$ from (1) give the two algebraic equations
+\[\left. \begin{aligned} a(\lambda_2 + \lambda_3)\gamma + b(\lambda_3\gamma^2 - \lambda_1 + \rho U^2) &= 0, \\
+a(\lambda_1\gamma^2 - \lambda_3 + \rho U^2) - b(\lambda_2 + \lambda_3)\gamma &= 0, \end{aligned} \right\}\tag{2}\]
+where $U = \omega/k$ is the velocity of propagation.\fn{Because of the symmetric position of the $x$-axis and the (first-order) homogeneity of $\omega(k_x,k_y)$, the velocity $\vect U=\partial\omega/\partial\vect k$ is also in the $x$-direction, and its magnitude is $\omega/k$.} Hence
+\[\Gamma = \frac{(\lambda_1 + \lambda_3)\gamma}{\lambda_1 - \lambda_3\gamma^2 - \rho U^2},\tag{3}\]
+and the compatibility condition for the two equations (2) gives
+\[\begin{aligned}
+\lambda_1\lambda_3\gamma^4&-\gamma^2[\lambda_1(\lambda_1-\rho U^2)+\lambda_3(\lambda_3-\rho U^2)-(\lambda_2+\lambda_3)^2]\\
+&+(\lambda_1-\rho U^2)(\lambda_3-\rho U^2)=0.
+\end{aligned}\tag{4}\]
+This equation determines two values $\gamma_1$ and $\gamma_2$ for given values of $\omega$ and $k$.
+
+Accordingly, we now seek the displacement vector in the form
+\[\left. \begin{aligned} u_z &= (a_1 \e^{\gamma_1 kz} + a_2 \e^{\gamma_2 kz}) \e^{\ii(kx - \omega t)}, \\
+u_x &= \ii(a_1 \Gamma_1 \e^{\gamma_1 kz} + a_2 \Gamma_2 \e^{\gamma_2 kz}) \e^{\ii(kx - \omega t)}. \end{aligned} \right\}\tag{5}\]
+Substituting these expressions in the boundary conditions $\sigma_{xz} = \sigma_{zz} = 0$ for $z = 0$, we find the two equations
+\[\left. \begin{aligned} a_1 (1 + \Gamma_1 \gamma_1) + a_2 (1 + \Gamma_2 \gamma_2) &= 0, \\
+a_1 (\lambda_1 \gamma_1 - \lambda_2 \Gamma_1) + a_2 (\lambda_1 \gamma_2 - \lambda_2 \Gamma_2) &= 0. \end{aligned} \right\}\tag{6}\]
+The compatibility condition for these equations can be put, by means of (3), in the form
+\[\begin{aligned}
+\bigl\{&(\lambda_2+\rho U^2)(\lambda_3-\rho U^2)\lambda_2+\lambda_1^2\lambda_3\gamma_1^2\gamma_2^2\\
+ &+\lambda_1\lambda_2(\gamma_1^2+\gamma_2^2+\gamma_1\gamma_2)(\lambda_3-\rho U^2)\\
+ &-\lambda_1\lambda_3(\lambda_2+\rho U^2)\gamma_1\gamma_2\bigr\}(\gamma_1-\gamma_2)=0.
+\end{aligned}\tag{7}\]
+When $\gamma_1 \neq \gamma_2$, the factor $\gamma_1 - \gamma_2$ may be omitted. The sum $\gamma_1^2 + \gamma_2^2$ and the product $\gamma_1^2 \gamma_2^2$ are given by the coefficients in the quadratic (in $\gamma^2$) equation (4), and (7) becomes
+\[\rho U^2[\lambda_1\lambda_3(\lambda_1-\rho U^2)]^{1/2}=(\lambda_3-\rho U^2)^{1/2}(\lambda_1^2-\lambda_2^2-\lambda_1\rho U^2).\tag{8}\]
+Let us now consider the two cases mentioned in the statement of the problem.
+% Source PDF 102
+\origpage{99}%
+(a) When $\eta \gg 1$, $\lambda_3$ may be regarded as a small quantity. We then find from (7)
+\[\rho U^2 = \lambda_3 \left[ 1 - \frac{\lambda_1^2}{4\eta^2(\lambda_1 + \lambda_2)^2} \right].\]
+This velocity $U$ is much less than the velocity $\sqrt{(\lambda_1/\rho)}$ (see \S{}23, Problem 1(a)) of a longitudinal volume wave in the same direction, and in that sense the surface wave is slow, like the transverse volume waves. From (4), we then find the two values of $\gamma$:
+\[\gamma_1 = \left[ \frac{\lambda_1}{2\eta(\lambda_1 + \lambda_3)} \right]^{3/2} \ll 1, \quad \gamma_2 = \left[ \frac{2\eta(\lambda_1 + \lambda_3)}{\lambda_1} \right]^{1/2} \gg 1,\]
+and from (3)
+\[\Gamma_1 = \lambda_2 \gamma_1 / \lambda_1 \sim \eta^{-3/2} \ll 1, \quad \Gamma_2 = \lambda_1 \gamma_2 / \lambda_2 \sim \eta^{1/2} \gg 1.\]
+Lastly, from (6),
+\[a_1/a_2 = \Gamma_2 \gamma_2 = \lambda_1 \gamma_2^2 / \lambda_2 \sim \eta \gg 1.\]
+Thus, since $\gamma_1 \gg 1$ and $a_1 \gg a_2$, the depth of penetration of the surface wave is (on account of the first terms in (5)) much greater than the wavelength. \fn{The possibility of deeply penetrating slow surface waves in a crystal was first noted by S. V. Gerus and V. V. Tarasenko (1975).} Its polarization ellipse in the $xz$-plane is elongated in the direction of the $z$-axis normal to the surface ($\Gamma_1 \ll 1$).
+
+(b) When $\eta \ll 1$, $\lambda_1 - \lambda_2$ is small. Then, from (4),
+\[\rho U^2 = (\lambda_1 - \lambda_2) \left[ 1 - \frac{\eta(\lambda_1 + \lambda_3)}{2\lambda_1} \right].\]
+The values of $\gamma$ from (4) are now complex: $\gamma_{1,2} = \gamma' \pm \ii\gamma''$, where
+\[\gamma' = \frac{1}{2}\eta(1 + \lambda_3/\lambda_1), \quad \gamma'' = 1 - \frac{1}{2}\eta(1 + \lambda_3/\lambda_1).\]
+In consequence, $\Gamma_{1,2} = \pm \ii, a_1/a_2 = \ii$. In this case too, therefore, the wave is slow and deeply penetrating ($\gamma' \ll 1$). Since $\gamma$ is complex, the wave damping into the medium is here not monotonic but oscillatory; the oscillation period (in the $z$-direction) is $\sim 1/\gamma'' k$, about the same as the wavelength and therefore much less than the penetration depth.
+
+\section{Vibration of rods and plates}
+
+Waves propagated in thin rods and plates are fundamentally different from those propagated in a medium infinite in all directions. Here we are speaking of waves of length large compared with the thickness of the rod or plate. If the wavelength is small compared with this thickness, the rod or plate is effectively infinite in all directions as regards the propagation of the wave, and we return to the results obtained for infinite media.
+
+Waves in which the oscillations are parallel to the axis of the rod or the plane of the plate must be distinguished from those in which they are perpendicular to it. We shall begin by studying longitudinal waves in rods.
+
+A longitudinal deformation of the rod (uniform over any cross-section), with no external force on the sides of the rod, is a simple extension or compression. Thus longitudinal waves in a rod are simple extensions or compressions propagated along its length. In a simple extension, however, only the component $\sigma_{zz}$ of the stress tensor (the $z$-axis being along the rod) is different from zero; it is related to the strain tensor by $\sigma_{zz} = E u_{zz} = E \partial u_z / \partial z$ (see \S{}5). Substituting this in the general equation of motion $\rho\ddot u_z = \partial \sigma_{zk} / \partial x_k$, we find
+\[\frac{\partial^2 u_z}{\partial z^2} - \frac{\rho}{E} \frac{\partial^2 u_z}{\partial t^2} = 0. \tag{25.1}\]
+
+% Source PDF 103
+\origpage{100}%
+This is the equation of longitudinal vibrations in rods. We see that it is an ordinary wave equation. The velocity of propagation of longitudinal waves in rods is
+\[\sqrt{(E/\rho)}.\tag{25.2}\]
+Comparing this with the expression (22.4) for $c_l$, we see that it is less than the velocity of propagation of longitudinal waves in an infinite medium.
+
+Let us now consider longitudinal waves in thin plates. The equations of motion for such vibrations can be written down at once by substituting $-\rho h \partial^2 u_x / \partial t^2$ and $-\rho h \partial^2 u_y / \partial t^2$ for $P_x$ and $P_y$ in the equilibrium equations (13.4):
+\[\left. \begin{aligned} \frac{\rho}{E} \frac{\partial^2 u_x}{\partial t^2} &= \frac{1}{1-\sigma^2} \frac{\partial^2 u_x}{\partial x^2} + \frac{1}{2(1+\sigma)} \frac{\partial^2 u_x}{\partial y^2} + \frac{1}{2(1-\sigma)} \frac{\partial^2 u_y}{\partial x \partial y}, \\
+\frac{\rho}{E} \frac{\partial^2 u_y}{\partial t^2} &= \frac{1}{1-\sigma^2} \frac{\partial^2 u_y}{\partial y^2} + \frac{1}{2(1+\sigma)} \frac{\partial^2 u_y}{\partial x^2} + \frac{1}{2(1-\sigma)} \frac{\partial^2 u_x}{\partial x \partial y}. \end{aligned} \right\}\tag{25.3}\]
+We take the case of a plane wave propagated along the $x$-axis, i.e.~a wave in which the deformation depends only on the coordinate $x$, and not on $y$. Then equations (25.3) are much simplified, becoming
+\[\frac{\partial^2 u_x}{\partial t^2} - \frac{E}{\rho(1-\sigma^2)} \frac{\partial^2 u_x}{\partial x^2} = 0, \quad \frac{\partial^2 u_y}{\partial t^2} - \frac{E}{2\rho(1+\sigma)} \frac{\partial^2 u_y}{\partial x^2} = 0.\tag{25.4}\]
+We thus again obtain wave equations. The coefficients are different for $u_x$ and $u_y$. The velocity of propagation of a wave with oscillations parallel to the direction of propagation ($u_x$) is
+\[\sqrt{[E/\rho(1-\sigma^2)]}.\tag{25.5}\]
+The velocity for a wave ($u_y$) with oscillations perpendicular to the direction of propagation (but still in the plane of the plate) is equal to the velocity $c_t$ of transverse waves in an infinite medium.
+
+Thus we see that longitudinal waves in rods and plates are of the same nature as in an infinite medium, only the velocity being different; as before, it is independent of the frequency. Entirely different results are obtained for \emph{bending waves} in rods and plates, for which the oscillations are in a direction perpendicular to the axis of the rod or the plane of the plate, i.e.~involve bending.
+
+The equations for free oscillations of a plate can be written down at once from the equilibrium equation (12.5). To do so, we must replace $-P$ by the acceleration $\ddot\zeta$ multiplied by the mass $\rho h$ per unit area of the plate. This gives
+\[\rho \pdd{\zeta}{t} + (D/h) \Delta^2 \zeta = 0,\tag{25.6}\]
+where $\Delta$ is the two-dimensional Laplacian.
+
+Let us consider a monochromatic elastic wave, and accordingly seek a solution of equation (25.6) in the form
+\[\zeta = \text{constant} \times \e^{\ii(\mathbf{k} \cdot \mathbf{r} - \omega t)},\tag{25.7}\]
+where the wave vector $\mathbf{k}$ has, of course, only two components, $k_x$ and $k_y$. Substituting in (25.6), we obtain the equation
+\[-\rho \omega^2 + D k^4 / h = 0.\]
+% Source PDF 104
+\origpage{101}%
+Hence we have the following relation between the frequency and the wave number:
+\[\omega = k^2 \sqrt{(D/\rho h)} = k^2 \sqrt{\{Eh^2/12\rho(1-\sigma^2)\}}.\tag{25.8}\]
+Thus the frequency is proportional to the square of the wave number, whereas in waves in an infinite medium it is proportional to the wave number itself.
+
+Knowing the relation between the frequency and the wave number, we can determine the velocity of propagation of the wave from the formula
+\[\mathbf{U} = \partial\omega/\partial\mathbf{k}.\]
+The derivatives of $k^2$ with respect to the components $k_x$, $k_y$ are respectively $2k_x$, $2k_y$. The velocity of propagation of the wave is therefore
+\[\mathbf{U} = \mathbf{k} \sqrt{\{Eh^2/3\rho(1-\sigma^2)\}}.\tag{25.9}\]
+It is proportional to the wave vector, and not a constant as it is for waves in a medium infinite in three dimensions.\fn{The wave number $k = 2\pi/\lambda$, where $\lambda$ is the wavelength. Hence the velocity of propagation should increase without limit as $\lambda$ tends to zero. This physically impossible result is obtained because formula (25.9) is not valid for short waves.}
+
+Similar results are obtained for bending waves in thin rods. The bending deflections of the rod are supposed small. The equations of motion are obtained by replacing $-K_x$ and $-K_y$ in the equations of equilibrium for a slightly bent rod (20.4) by the product of the acceleration $\ddot X$ or $\ddot Y$ and the mass $\rho S$ per unit length of the rod ($S$ being its cross-sectional area). Thus
+\[\rho S\ddot X=EI_y\partial^4 X/\partial z^4,\qquad \rho S\ddot Y=EI_x\partial^4Y/\partial z^4.\tag{25.10}\]
+We again seek solutions of these equations in the form
+\[X = \text{constant} \times \e^{\ii(kz - \omega t)}, \quad Y = \text{constant} \times \e^{\ii(kz - \omega t)}.\]
+Substituting in (25.10), we obtain the following relations between the frequency and the wave number:
+\[\omega = k^2 \sqrt{(EI_y/\rho S)}, \quad \omega = k^2 \sqrt{(EI_x/\rho S)},\tag{25.11}\]
+for vibrations in the $x$ and $y$ directions respectively. The corresponding velocities of propagation are
+\[U^{(x)} = 2k \sqrt{(EI_y/\rho S)}, \quad U^{(y)} = 2k \sqrt{(EI_x/\rho S)}.\tag{25.12}\]
+Finally, there is a particular case of vibration of rods called \emph{torsional vibration}. The corresponding equations of motion are derived by equating $C \partial \tau / \partial z$ (see \S{}18) to the time derivative of the angular momentum of the rod per unit length. This angular momentum is $\rho I \partial \phi / \partial t$, where $\partial \phi / \partial t$ is the angular velocity ($\phi$ being the angle of rotation of the cross-section considered) and $I = \int (x^2 + y^2) \,\dd f$ is the moment of inertia of the cross-section about its centre of mass; for pure torsional vibration each cross-section of the rod performs rotary vibrations about its centre of mass, which remains at rest. Putting $\tau = \partial \phi / \partial z$, we obtain the equation of motion in the form
+\[C \partial^2 \phi / \partial z^2 = \rho I \partial^2 \phi / \partial t^2.\tag{25.13}\]
+Hence we see that the velocity of propagation of torsional oscillations along the rod is
+\[\sqrt{(C/\rho I)}.\tag{25.14}\]
+
+% Source PDF 105
+\origpage{102}%
+\problems
+
+\problem Determine the characteristic frequencies of longitudinal vibrations of a rod with length $l$, with one end fixed and the other free.
+
+\solution At the fixed end ($z = 0$) we must have $u_z = 0$, and at the free end ($z = l$) $\sigma_{zz} = Eu_{zz} = 0$, i.e.~$\partial u_z / \partial z = 0$. We seek a solution of equation (25.1) in the form
+\[u_z = A \cos(\omega t + \alpha) \sin kz,\]
+where $k = \omega \sqrt{(\rho/E)}$. From the condition at $z = l$ we have $\cos kl = 0$, whence the characteristic frequencies are
+\[\omega=\sqrt{E/\rho}\,(2n+1)\pi/2l,\]
+$n$ being any integer.
+
+\problem The same as Problem 1, but for a rod with both ends free or both fixed.
+
+\solution In either case $\omega=\sqrt{E/\rho}\,n\pi/l$.
+
+\problem Determine the characteristic frequencies of vibration of a string with length $l$.
+
+\solution The equation of motion of the string is
+\[\pdd{X}{z} - \frac{\rho S}{T} \pdd{X}{t} = 0;\]
+cf.~the equilibrium equation (20.17). The boundary conditions are that $X=0$ for $z=0$ and $l$. The characteristic frequencies are $\omega=\sqrt{\rho S/T}\,n\pi/l$.
+
+\problem Determine the characteristic transverse vibrations of a rod (with length $l$) with clamped ends.
+
+\solution Equation (25.10), on substituting $X = X_0(z) \cos(\omega t + \alpha)$, becomes
+\[\dd^4 X_0 / \dd z^4 = \kappa^4 X_0,\]
+where $\kappa^4 = \omega^2 \rho S / EI_y$. The general integral of this equation is
+\[X_0 = A \cos \kappa z + B \sin \kappa z + C \cosh \kappa z + D \sinh \kappa z.\]
+The constants $A$, $B$, $C$ and $D$ are determined from the boundary conditions that $X = \dd X/\dd z = 0$ for $z = 0$ and $l$. The result is
+\[\begin{aligned} X_0 &= A \{ (\sin \kappa l - \sinh \kappa l) (\cos \kappa z - \cosh \kappa z) \\
+&\quad - (\cos \kappa l - \cosh \kappa l) (\sin \kappa z - \sinh \kappa z) \}, \end{aligned}\]
+and the equation $\cos \kappa l \cosh \kappa l = 1$, the roots of which give the characteristic frequencies. The smallest characteristic frequency is
+\[\omega_{\min} = \frac{22.4}{l^2} \sqrt{\frac{EI_y}{\rho S}}.\]
+\problem The same as Problem 4, but for a rod with supported ends.
+
+\solution In the same way as in Problem 4, we obtain $X_0 = A \sin \kappa z$, and the frequencies are given by $\sin \kappa l = 0$, i.e.~$\kappa = n\pi/l$ ($n = 1, 2, \dots$). The smallest frequency is
+\[\omega_{\min} = \frac{9.87}{l^2} \sqrt{\frac{EI_y}{\rho S}}.\]
+\problem The same as Problem 4, but for a rod with one end clamped and the other free.
+
+\solution We have for the displacement
+\[\begin{aligned} X_0 &= A \{ (\cos \kappa l + \cosh \kappa l) (\cos \kappa z - \cosh \kappa z) \\
+&\quad + (\sin \kappa l - \sinh \kappa l) (\sin \kappa z - \sinh \kappa z) \} \end{aligned}\]
+(the clamped end being at $z = 0$ and the free end at $z = l$), and for the characteristic frequencies the equation $\cos \kappa l \cosh \kappa l + 1 = 0$. The smallest frequency is
+\[\omega_{\min} = \frac{3.52}{l^2} \sqrt{\frac{EI_y}{\rho S}}.\]
+% Source PDF 106
+\origpage{103}%
+\problem Determine the characteristic vibrations of a rectangular plate with sides $a$ and $b$, with its edges supported.
+
+\solution Equation (25.6), on substituting $\zeta = \zeta_0(x, y) \cos(\omega t + \alpha)$, becomes
+\[\Delta^2 \zeta_0 - \kappa^4 \zeta_0 = 0,\]
+where $\kappa^4 = 12\rho(1 - \sigma^2)\omega^2/Eh^2$. We take the coordinate axes along the sides of the plate. The boundary conditions (12.11) become $\zeta = \partial^2 \zeta / \partial x^2 = 0$ for $x \neq 0$ and $a$,
+\[\zeta = \partial^2 \zeta / \partial y^2 = 0\]
+for $y = 0$ and $b$. The solution which satisfies these conditions is
+\[\zeta_0 = A \sin(m\pi x/a) \sin(n\pi y/b),\]
+where $m$ and $n$ are integers. The frequencies are given by
+\[\omega = h \sqrt{\frac{E}{12\rho(1 - \sigma^2)}} \pi^2 \left[ \frac{m^2}{a^2} + \frac{n^2}{b^2} \right].\]
+\problem Determine the characteristic frequencies for the vibration of a rectangular membrane with sides $a$ and $b$.
+
+\solution The equation for the vibration of a membrane is $T \Delta \zeta = \rho h\ddot\zeta$; cf.~the equilibrium equation (14.9). The edges of the membrane must be fixed, so that $\zeta = 0$. The corresponding solution for a rectangular membrane is
+\[\zeta = A \sin(m\pi x/a) \sin(n\pi y/b) \cos \omega t,\]
+where the characteristic frequencies are given by
+\[\omega^2 = \frac{T\pi^2}{\rho h} \left( \frac{m^2}{a^2} + \frac{n^2}{b^2} \right),\]
+$m$ and $n$ being integers.
+
+\problem Determine the velocity of propagation of torsional vibrations in a rod whose cross-section is a circle, an ellipse, or an equilateral triangle, and in a rod in the form of a long thin rectangular plate.
+
+\solution For a circular cross-section with radius $R$, the moment of inertia is $I = \frac{1}{2} \pi R^4$; $C$ is given in \S{}16, Problem 1, and we find the velocity to be $\sqrt{(\mu/\rho)}$, which is the same as the velocity $c_t$.
+
+Similarly (using the results of \S{}16, Problems 2 to 4), we find for a rod with an elliptical cross-section the velocity $[2ab/(a^2 + b^2)]c_t$, for one with an equilateral triangular cross-section $\sqrt{(3/5)}c_t$, and for one which is a long rectangular plate $(2h/d)c_t$. All these are less than $c_t$.
+
+\problem The surface of an incompressible fluid of infinite depth is covered by a thin elastic plate. Determine the relation between the wave number and the frequency for waves which are simultaneously propagated in the plate and near the surface of the fluid.
+
+\solution We take the plane of the plate as $z = 0$, and the $x$-axis in the direction of propagation of the wave; let the fluid be in $z < 0$. The equation of motion of the plate alone would be
+\[\rho_0 h \pdd{\zeta}{t} = -D \frac{\partial^4 \zeta}{\partial x^4},\]
+where $\rho_0$ is the volume density of the plate. When the fluid is present, the right-hand side of this equation must also include the force exerted by the fluid on unit area of the plate, i.e.~the pressure $p$ of the fluid. The pressure in the wave, however, can be expressed in terms of the velocity potential by $p = -\rho \partial \phi / \partial t$ (we neglect gravity). Hence we obtain
+\[\rho_0 h \pdd{\zeta}{t} = -D \frac{\partial^4 \zeta}{\partial x^4} - \left[ \rho \pd{\phi}{t} \right]_{z=0}.\tag{1}\]
+Next, the normal component of the fluid velocity at the surface must be equal to that of the plate, whence
+\[\partial \zeta / \partial t = [\partial \phi / \partial z]_{z=0}.\tag{2}\]
+The potential $\phi$ must satisfy everywhere in the fluid the equation
+\[\pdd{\phi}{x} + \pdd{\phi}{z} = 0.\tag{3}\]
+We seek $\zeta$ in the form of a travelling wave $\zeta=\zeta_0 \e^{\ii kx-\ii\omega t}$; accordingly, we take as the solution of equation (3) the
+% Source PDF 107
+\origpage{104}%
+surface wave $\phi = \phi_0 \e^{\ii(kx - \omega t)} \e^{kz}$, which is damped in the interior of the fluid. Substituting these expressions in (1) and (2), we obtain two equations for $\phi_0$ and $\zeta_0$, and the compatibility condition is
+\[\omega^2 = \frac{Dk^5}{\rho + h\rho_0 k}.\]
+\section{Anharmonic vibrations}
+
+The whole of the theory of elastic vibrations given above is approximate to the extent that any theory of elasticity is so which is based on Hooke's law. It should be recalled that the theory begins from an expansion of the elastic energy as a power series with respect to the strain tensor, which includes terms up to and including the second order. The components of the stress tensor are then linear functions of those of the strain tensor, and the equations of motion are linear.
+
+The most characteristic property of elastic waves in this approximation is that any wave can be obtained by simple superposition (i.e.~as a linear combination) of separate monochromatic waves. Each of these is propagated independently, and could exist by itself without involving any other motion. We may say that the various monochromatic waves which are simultaneously propagated in a single medium do not interact with one another.
+
+These properties, however, no longer hold in subsequent approximations. The effects which appear in these approximations, though small, may be of importance as regards certain phenomena. They are usually called \emph{anharmonic effects}, since the corresponding equations of motion are non-linear and do not admit simple periodic (harmonic) solutions.
+
+We shall consider here anharmonic effects of the third order, arising from terms in the elastic energy which are cubic in the strains. It would be too cumbersome to write out the corresponding equations of motion in their general form. However, the nature of the resulting effects can be ascertained as follows. The cubic terms in the elastic energy give quadratic terms in the stress tensor, and therefore in the equations of motion. Let us suppose that all the linear terms in these equations are on the left-hand side, and all the quadratic terms on the right-hand side. Solving these equations by the method of successive approximations, we omit the quadratic terms in the first approximation. This leaves the ordinary linear equations, whose solution $\mathbf{u}_0$ can be put in the form of a superposition of monochromatic travelling waves: $\text{constant} \times \e^{\ii(\mathbf{k} \cdot \mathbf{r} - \omega t)}$, with definite relations between $\omega$ and $\mathbf{k}$. On going to the second approximation, we must put $\mathbf{u} = \mathbf{u}_0 + \mathbf{u}_1$ and retain only the terms in $\mathbf{u}_0$ on the right-hand sides of the equations (the quadratic terms). Since $\mathbf{u}_0$, by definition, satisfies the homogeneous linear equations obtained by putting the right-hand sides equal to zero, the terms in $\mathbf{u}_0$ on the left-hand sides will cancel. The result is a set of inhomogeneous linear equations for the components of the vector $\mathbf{u}_1$, where the right-hand sides contain only known functions of the coordinates and time. These functions, which are obtained by substituting $\mathbf{u}_0$ for $\mathbf{u}$ in the right-hand sides of the original equations, are sums of terms each of which is proportional to
+\[\e^{\ii [(\mathbf{k}_1 - \mathbf{k}_2) \cdot \mathbf{r} - (\omega_1 - \omega_2)t]}\]
+or
+\[\e^{\ii [(\mathbf{k}_1 + \mathbf{k}_2) \cdot \mathbf{r} - (\omega_1 + \omega_2)t]},\]
+% Source PDF 108
+\origpage{105}%
+where $\omega_1, \omega_2, \mathbf{k}_1, \mathbf{k}_2$ are the frequencies and wave vectors of any two monochromatic waves in the first approximation.
+
+A particular integral of linear equations of this type is a sum of terms containing similar exponential factors to those in the free terms (the right-hand sides) of the equations, with suitably chosen coefficients. Each such term corresponds to a travelling wave with frequency $\omega_1 \pm \omega_2$ and wave vector $\mathbf{k}_1 \pm \mathbf{k}_2$. Frequencies equal to the sum or difference of the frequencies of the original waves are called \emph{combination frequencies}.
+
+Thus the anharmonic effects in the third order have the result that the set of fundamental monochromatic waves (with frequencies $\omega_1, \omega_2, \dots$ and wave vectors $\mathbf{k}_1, \mathbf{k}_2, \dots$) has superposed on it other ``waves'' of small intensity, whose frequencies are the combination frequencies such as $\omega_1 \pm \omega_2$, and whose wave vectors are such as $\mathbf{k}_1 \pm \mathbf{k}_2$. We call these ``waves'' in quotation marks because they are a correction effect and cannot exist alone except in certain special cases (see below). The values $\omega_1 \pm \omega_2$ and $\mathbf{k}_1 \pm \mathbf{k}_2$ do not in general satisfy the relations which hold between the frequencies and wave vectors for ordinary monochromatic waves.
+
+It is clear, however, that there may happen to be particular values of $\omega_1, \mathbf{k}_1$ and $\omega_2, \mathbf{k}_2$ such that one of the relations for monochromatic waves in the medium considered also holds for $\omega_1 + \omega_2$ and $\mathbf{k}_1 + \mathbf{k}_2$ (for definiteness, we shall discuss sums and not differences). Putting $\omega_3 = \omega_1 + \omega_2, \mathbf{k}_3 = \mathbf{k}_1 + \mathbf{k}_2$, we can say that, mathematically, $\omega_3$ and $\mathbf{k}_3$ then correspond to waves which satisfy the homogeneous linear equations of motion (with zero on the right-hand side) in the first approximation. If the right-hand sides in the second approximation contain terms proportional to $\e^{\ii(\mathbf{k}_3 \cdot \mathbf{r} - \omega_3 t)}$, then a particular integral will be a wave with the same frequency and an amplitude which increases indefinitely with time.
+
+Thus the superposition of two monochromatic waves with values of $\omega_1, \mathbf{k}_1$ and $\omega_2, \mathbf{k}_2$ whose sum $\omega_3, \mathbf{k}_3$ satisfies the above condition leads, by the anharmonic effects, to resonance: a new monochromatic wave (with parameters $\omega_3, \mathbf{k}_3$) is formed, whose amplitude increases with time and eventually is no longer small. It is evident that, if a wave with $\omega_3, \mathbf{k}_3$ is formed on superposition of those with $\omega_1, \mathbf{k}_1$ and $\omega_2, \mathbf{k}_2$, then the superposition of waves with $\omega_1, \mathbf{k}_1$ and $\omega_3, \mathbf{k}_3$ will also give a resonance with $\omega_2 = \omega_3 - \omega_1, \mathbf{k}_2 = \mathbf{k}_3 - \mathbf{k}_1$, and similarly $\omega_2, \mathbf{k}_2$ and $\omega_3, \mathbf{k}_3$ lead to $\omega_1, \mathbf{k}_1$.
+
+In particular, for an isotropic body $\omega$ and $\mathbf{k}$ are related by $\omega = c_l k$ or $\omega = c_t k$, with $c_l > c_t$. It is easy to see in which cases either of these relations can hold for each of the three combinations
+\[\omega_1, \mathbf{k}_1; \quad \omega_2, \mathbf{k}_2; \quad \omega_3 = \omega_1 + \omega_2, \quad \mathbf{k}_3 = \mathbf{k}_1 + \mathbf{k}_2.\]
+If $\mathbf{k}_1$ and $\mathbf{k}_2$ are not in the same direction, $k_3 < k_1 + k_2$, and so it is clear that resonance can then occur only in the following two cases: (1) the waves with $\omega_1, \mathbf{k}_1$ and $\omega_2, \mathbf{k}_2$ are transverse and that with $\omega_3, \mathbf{k}_3$ longitudinal; (2) one of the waves with $\omega_1, \mathbf{k}_1$ and $\omega_2, \mathbf{k}_2$ is transverse and the other longitudinal, and that with $\omega_3, \mathbf{k}_3$ is longitudinal. If the vectors $\mathbf{k}_1$ and $\mathbf{k}_2$ are in the same direction, however, resonance is possible when all three waves are longitudinal or all three are transverse.
+
+The anharmonic effect involving resonance occurs not only when several monochromatic waves are superposed, but also when there is only one wave, with parameters $\omega_1,\vect k_1$. In this case the right-hand sides of the equations of motion contain terms proportional to $\e^{2\ii(\vect k_1\cdot\vect r-\omega_1t)}$. If $\omega_1$ and $\vect k_1$ satisfy the usual condition, however, then $2\omega_1$ and $2\vect k_1$ do so too, since this condition is homogeneous of degree one. Thus the anharmonic effect results in the appearance, besides the monochromatic waves with $\omega_1,\vect k_1$ previously obtained, of waves with $2\omega_1,2\vect k_1$, i.e.~with twice the frequency and twice the wave vector, and amplitude increasing with time.
+
+% Source PDF 109
+\origpage{106}%
+Finally, we may briefly discuss how we can set up the equations of motion, allowing for the anharmonic terms. The strain tensor must now be given by the complete expression (1.3):
+\[u_{ik}=\frac12\left(\pd{u_i}{x_k}+\pd{u_k}{x_i}+\pd{u_l}{x_i}\pd{u_l}{x_k}\right),\tag{26.1}\]
+in which the terms quadratic in $u_i$ can not be neglected. Next, the general expression for the energy density\fn{We here use the internal energy $\mathcal E$, and not the free energy $F$, since adiabatic vibrations are involved.} $\mathcal E$, in bodies having a given symmetry, must be written as a scalar formed from the components of the tensor $u_{ik}$ and some constant tensors characteristic of the substance involved; this scalar will contain terms up to a given power of $u_{ik}$. Substituting the expression (26.1) for $u_{ik}$ and omitting terms in $u_i$ of higher orders than that power, we find the energy $\mathcal E$ as a function of the derivatives $\partial u_i/\partial x_k$ to the required accuracy.
+
+In order to obtain the equations of motion, we notice the following result. The variation $\delta\mathcal E$ may be written
+\[\delta\mathcal E=\frac{\partial\mathcal E}{\partial(\partial u_i/\partial x_k)}\,\delta\pd{u_i}{x_k},\]
+or, putting
+\[\sigma_{ik}=\frac{\partial\mathcal E}{\partial(\partial u_i/\partial x_k)},\tag{26.2}\]
+\[\delta\mathcal E=\sigma_{ik}\pd{\delta u_i}{x_k}=\pd{}{x_k}(\sigma_{ik}\delta u_i)-\delta u_i\pd{\sigma_{ik}}{x_k}.\]
+The coefficients of $-\delta u_i$ are the components of the force per unit volume of the body. They formally appear the same as before, and so the equations of motion can again be written
+\[\rho_0\ddot u_i=\partial\sigma_{ik}/\partial x_k,\tag{26.3}\]
+where $\rho_0$ is the density of the undeformed body, and the components of the tensor $\sigma_{ik}$ are now given by (26.2), with $\mathcal E$ correct to the required accuracy. The tensor $\sigma_{ik}$ is no longer symmetrical.
+
+It should be emphasized that $\sigma_{ik}$ is no longer the momentum flux density (the stress tensor). In the ordinary theory this interpretation was derived by integrating the body force density $\partial\sigma_{ik}/\partial x_k$ over the volume of the body. This derivation depended on the fact that, in performing the integration, we made no distinction between the coordinates of points in the body before and after the deformation. In subsequent approximations, however, this distinction must be made, and the surface bounding the region of integration is not the same as the actual surface of the region considered after the deformation.
+
+It has been shown in \S2 that the symmetry of the tensor $\sigma_{ik}$ is due to the conservation of angular momentum. This result no longer holds, since the angular momentum density is not $x_i\dot u_k-x_k\dot u_i$ but $(x_i+u_i)\dot u_k-(x_k+u_k)\dot u_i$.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+Write down the general expression for the elastic energy of an isotropic body in the third approximation.
+
+\solution From the components of a symmetrical tensor of rank two we can form two quadratic scalars ($u_{ik}^2$ and $u_{ll}^2$) and three cubic scalars ($u_{ll}^3$, $u_{ll}u_{ik}^2$ and $u_{ik}u_{il}u_{kl}$). Hence the most general scalar containing terms
+% Source PDF 110
+\origpage{107}%
+quadratic and cubic in $u_{ik}$, with scalar coefficients (since the body is isotropic), is
+\[\mathcal E=\mu u_{ik}^2+(\tfrac12 K-\tfrac13\mu)u_{ll}^2+\tfrac13 A u_{ik}u_{il}u_{kl}
++B u_{ik}^2u_{ll}+\tfrac13 C u_{ll}^3;\]
+the coefficients of $u_{ik}^2$ and $u_{ll}^2$ have been expressed in terms of the moduli of compression and rigidity, and $A,B,C$ are three new constants. Substituting the expression (26.1) for $u_{ik}$ and retaining terms up to and including the third order, we find the elastic energy to be
+\[\begin{aligned}
+\mathcal E={}&\tfrac14\mu\left(\pd{u_i}{x_k}+\pd{u_k}{x_i}\right)^2+
+(\tfrac12 K-\tfrac13\mu)\left(\pd{u_l}{x_l}\right)^2\\
+&+(\mu+\tfrac14A)\pd{u_i}{x_k}\pd{u_l}{x_i}\pd{u_l}{x_k}
++(\tfrac12B+\tfrac12K-\tfrac13\mu)\pd{u_l}{x_l}\left(\pd{u_i}{x_k}\right)^2\\
+&+\tfrac1{12}A\pd{u_i}{x_k}\pd{u_k}{x_l}\pd{u_l}{x_i}
++\tfrac12 B\pd{u_i}{x_k}\pd{u_k}{x_i}\pd{u_l}{x_l}
++\tfrac13 C\left(\pd{u_l}{x_l}\right)^3.
+\end{aligned}\]

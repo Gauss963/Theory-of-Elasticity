@@ -1,0 +1,75 @@
+<div data-bbox="117 67 143 83" data-label="Page-Header">16</div>
+<div data-bbox="393 65 601 82" data-label="Page-Header">Fundamental Equations</div>
+<div data-bbox="853 65 882 82" data-label="Page-Header">§7</div>
+<div data-bbox="117 92 593 109" data-label="Section-Header">
+<h3>§7. The equations of equilibrium for isotropic bodies</h3>
+</div>
+<div data-bbox="117 117 883 152" data-label="Text">
+<p>Let us now derive the equations of equilibrium for isotropic solid bodies. To do so, we substitute in the general equations (2.7)</p>
+</div>
+<div data-bbox="417 160 577 177" data-label="Equation-Block">
+<math display="block">\partial \sigma_{ik}/\partial x_k + \rho g_i = 0</math>
+</div>
+<div data-bbox="117 186 568 203" data-label="Text">
+<p>the expression (5.11) for the stress tensor. We have</p>
+</div>
+<div data-bbox="323 211 672 248" data-label="Equation-Block">
+<math display="block">\frac{\partial \sigma_{ik}}{\partial x_k} = \frac{E\sigma}{(1+\sigma)(1-2\sigma)} \frac{\partial u_{il}}{\partial x_i} + \frac{E}{1+\sigma} \frac{\partial u_{ik}}{\partial x_k}.</math>
+</div>
+<div data-bbox="117 257 228 274" data-label="Text">
+<p>Substituting</p>
+</div>
+<div data-bbox="404 273 592 310" data-label="Equation-Block">
+<math display="block">u_{ik} = \frac{1}{2} \left( \frac{\partial u_i}{\partial x_k} + \frac{\partial u_k}{\partial x_i} \right),</math>
+</div>
+<div data-bbox="117 318 572 337" data-label="Text">
+<p>we obtain the equations of equilibrium in the form</p>
+</div>
+<div data-bbox="285 344 884 381" data-label="Equation-Block">
+<math display="block">\frac{E}{2(1+\sigma)} \frac{\partial^2 u_i}{\partial x_k^2} + \frac{E}{2(1+\sigma)(1-2\sigma)} \frac{\partial^2 u_i}{\partial x_i \partial x_i} + \rho g_i = 0. \quad (7.1)</math>
+</div>
+<div data-bbox="117 389 884 440" data-label="Text">
+<p>These equations can be conveniently rewritten in vector notation. The quantities <math>\partial^2 u_i/\partial x_k^2</math> are components of the vector <math>\Delta \mathbf{u}</math>, and <math>\partial u_i/\partial x_i \equiv \text{div } \mathbf{u}</math>. Thus the equations of equilibrium become</p>
+</div>
+<div data-bbox="321 441 884 476" data-label="Equation-Block">
+<math display="block">\Delta \mathbf{u} + \frac{1}{1-2\sigma} \text{grad div } \mathbf{u} = -\rho \mathbf{g} \frac{2(1+\sigma)}{E}. \quad (7.2)</math>
+</div>
+<div data-bbox="117 486 884 521" data-label="Text">
+<p>It is sometimes useful to transform this equation by using the vector identity <math>\text{grad div } \mathbf{u} = \Delta \mathbf{u} + \text{curl curl } \mathbf{u}</math>. Then (7.2) becomes</p>
+</div>
+<div data-bbox="362 529 884 610" data-label="Equation-Block">
+<math display="block">\begin{aligned} \text{grad div } \mathbf{u} - \frac{1-2\sigma}{2(1-\sigma)} \text{curl curl } \mathbf{u} \\ = -\rho \mathbf{g} \frac{(1+\sigma)(1-2\sigma)}{E(1-\sigma)}. \end{aligned} \quad (7.3)</math>
+</div>
+<div data-bbox="117 619 884 687" data-label="Text">
+<p>We have written the equations of equilibrium for a uniform gravitational field, since this is the body force most usually encountered in the theory of elasticity. If there are other body forces, the vector <math>\rho \mathbf{g}</math> on the right-hand side of the equation must be replaced accordingly.</p>
+</div>
+<div data-bbox="117 687 884 721" data-label="Text">
+<p>A very important case is that where the deformation of the body is caused, not by body forces, but by forces applied to its surface. The equation of equilibrium then becomes</p>
+</div>
+<div data-bbox="376 728 884 746" data-label="Equation-Block">
+<math display="block">(1-2\sigma) \Delta \mathbf{u} + \text{grad div } \mathbf{u} = 0 \quad (7.4)</math>
+</div>
+<div data-bbox="117 750 144 764" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="310 765 884 783" data-label="Equation-Block">
+<math display="block">2(1-\sigma) \text{grad div } \mathbf{u} - (1-2\sigma) \text{curl curl } \mathbf{u} = 0. \quad (7.5)</math>
+</div>
+<div data-bbox="117 790 841 809" data-label="Text">
+<p>The external forces appear in the solution only through the boundary conditions.</p>
+</div>
+<div data-bbox="140 807 689 825" data-label="Text">
+<p>Taking the divergence of equation (7.4) and using the identity</p>
+</div>
+<div data-bbox="436 832 564 850" data-label="Equation-Block">
+<math display="block">\text{div grad } \mathbf{u} \equiv \Delta \mathbf{u},</math>
+</div>
+<div data-bbox="117 849 188 865" data-label="Text">
+<p>we find</p>
+</div>
+<div data-bbox="445 866 884 884" data-label="Equation-Block">
+<math display="block">\Delta \text{div } \mathbf{u} = 0, \quad (7.6)</math>
+</div>
+<div data-bbox="117 891 884 909" data-label="Text">
+<p>i.e. <math>\text{div } \mathbf{u}</math> (which determines the volume change due to the deformation) is a harmonic</p>
+</div>

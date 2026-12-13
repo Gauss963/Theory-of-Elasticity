@@ -1,0 +1,253 @@
+% Source PDF 136
+\chapter{Thermal Conduction and Viscosity in Solids}
+\origpage{133}%
+
+\section{The equation of thermal conduction in solids}
+
+\lead{Non-uniform} heating of a solid does not cause convection as it generally does in fluids. Hence the transfer of heat is effected in solids by thermal conduction alone. The processes of thermal conduction in solids are therefore described by somewhat simpler equations than those for fluids, where they are complicated by convection.
+
+The equation of thermal conduction in a solid can be derived immediately from the law of conservation of energy in the form of an ``equation of continuity for heat''. The amount of heat absorbed per unit time in unit volume of the body is $T\partial S/\partial t$, where $S$ is the entropy per unit volume. This must be put equal to $-\divg  \mathbf{q}$, where $\mathbf{q}$ is the heat flux density. This flux can almost always be written as $-\kappa \grad  T$, i.e.~it is proportional to the temperature gradient ($\kappa$ being the thermal conductivity). Thus
+\[T\partial S/\partial t = \divg (\kappa \grad  T).\tag{32.1}\]
+According to formula (6.4), the entropy can be written as
+\[S = S_0(T) + K\alpha u_{ii},\]
+where $\alpha$ is the thermal expansion coefficient and $S_0$ the entropy in the undeformed state. We shall suppose that, as usually happens, the temperature differences in the body are so small that quantities such as $\kappa$, $\alpha$, etc. may be regarded as constants. Then equation (32.1), after substitution of the above expression for $S$, becomes
+\[T \pd{S_0}{t} + \alpha K T \frac{\partial u_{ii}}{\partial t} = \kappa \Delta T.\]
+According to a well-known formula of thermodynamics, we have
+\[C_p - C_v = K\alpha^2 T,\]
+whence
+\[\alpha K T = (C_p - C_v)/\alpha.\]
+The time derivative of $S_0$ can be written as $(\partial S_0/\partial T) \cdot (\partial T/\partial t)$, where the derivative $\partial S_0/\partial T$ is taken for $u_{ii} \equiv \divg  \mathbf{u} = 0$, i.e.~at constant volume, and therefore is equal to $C_v/T$.
+
+The resulting equation of thermal conduction is
+\[C_v \pd{T}{t} + \frac{C_p - C_v}{\alpha} \pd{}{t} \divg  \mathbf{u} = \kappa \Delta T.\tag{32.2}\]
+In order to obtain a complete system of equations, it is necessary to add an equation describing the deformation of a non-uniformly heated body. This is the equilibrium equation (7.8):
+\[2(1 - \sigma) \grad  \divg  \mathbf{u} - (1 - 2\sigma) \curl  \curl  \mathbf{u} = \frac{2}{3} \alpha (1 + \sigma) \grad  T.\tag{32.3}\]
+
+% Source PDF 137
+\origpage{134}%
+From equation (32.3) we can in principle determine the deformation of the body for any given temperature distribution. Substituting the expression for $\divg  \mathbf{u}$ thus obtained in equation (32.2), we derive an equation giving the temperature distribution, in which the only unknown function is $T(x, y, z, t)$.
+
+For example, let us consider thermal conduction in an infinite solid in which the temperature distribution satisfies only one condition: at infinity, the temperature tends to a constant value $T_0$, and there is no deformation. In such a case equation (32.3) leads to the following relation between $\divg  \mathbf{u}$ and $T$ (see \S{}7, Problem 8):
+\[\divg  \mathbf{u} = \frac{1 + \sigma}{3(1 - \sigma)} \alpha(T - T_0).\]
+Substituting this expression in (32.2), we obtain
+\[\frac{(1 + \sigma)C_p + 2(1 - 2\sigma)C_v}{3(1 - \sigma)} \pd{T}{t} = \kappa \Delta T,\tag{32.4}\]
+which is the ordinary equation of thermal conduction.
+
+An equation of this type also describes the temperature distribution along a thin straight rod, if one (or both) of its ends is free. The temperature may be assumed constant over any transverse cross-section, so that $T$ is a function only of the coordinate $x$ along the rod and of the time. The thermal expansion of such a rod causes a change in its length, but no departure from straightness and no internal stresses. Hence it is clear that the derivative $\partial S / \partial t$ in the general equation (32.1) must be taken at constant pressure and, since $(\partial S / \partial t)_p = C_p / T$, the temperature distribution will satisfy the one-dimensional thermal conduction equation $C_p \partial T / \partial t = \kappa \partial^2 T / \partial x^2$.
+
+It should be mentioned, however, that the temperature distribution in a solid can in practice always be determined, with sufficient accuracy, by a simple thermal conduction equation. The reason is that the second term on the left-hand side of equation (32.2) is a correction of order $(C_p - C_v)/C_v$ relative to the first term. In solids, however, the difference between the two specific heats is usually very small, and if it is neglected the equation of thermal conduction in solids can always be written
+\[\partial T / \partial t = \chi \Delta T,\tag{32.5}\]
+where $\chi$ is the thermometric conductivity, defined as the ratio of the thermal conductivity $\kappa$ to some mean specific heat per unit volume $C$.
+
+\section{Thermal conduction in crystals}
+
+In an anisotropic body, the direction of the heat flux $\mathbf{q}$ is not in general that of the temperature gradient. Hence, instead of the formula
+\[\mathbf{q} = -\kappa \grad  T\]
+relating $\mathbf{q}$ to the temperature gradient, we have in a crystal the more general relation
+\[q_i = -\kappa_{ik} \partial T / \partial x_k.\tag{33.1}\]
+The tensor $\kappa_{ik}$, of rank two, is called the \emph{thermal conductivity tensor} of the crystal. In accordance with (33.1), the equation of thermal conduction (32.5) has also a more general form,
+\[C \pd{T}{t} = \kappa_{ik} \frac{\partial^2 T}{\partial x_i \partial x_k}.\tag{33.2}\]
+
+% Source PDF 138
+\origpage{135}%
+A general theorem can be stated: the thermal conductivity tensor is symmetrical, i.e.
+\[\kappa_{ik} = \kappa_{ki}.\tag{33.3}\]
+This relation, which we shall now prove, is a consequence of the symmetry of the kinetic coefficients (see SP 1, \S{}120).
+
+The rate of increase of the total entropy of the body by irreversible processes of thermal conduction is
+\[\dot{S}_{\mathrm{tot}} = - \int \frac{\divg  \mathbf{q}}{T} \,\dd V = - \int \divg  \frac{\mathbf{q}}{T} \,\dd V + \int \mathbf{q} \cdot \grad  \frac{1}{T} \,\dd V.\]
+The first integral, on being transformed into a surface integral, is seen to be zero. Thus
+\[\dot{S}_{\mathrm{tot}} = \int \mathbf{q} \cdot \grad  \frac{1}{T} \,\dd V = - \int \frac{\mathbf{q} \cdot \grad  T}{T^2} \,\dd V,\]
+or
+\[\dot{S}_{\mathrm{tot}} = - \int \frac{1}{T^2} q_i \frac{\partial T}{\partial x_i} \,\dd V.\tag{33.4}\]
+In accordance with the general definition of the kinetic coefficients,\fn{We here use the definition given in FM, \S{}59.} we can deduce from (33.4) that in the case considered the coefficients $T^2 \kappa_{ik}$ in
+\[q_i = -T^2 \kappa_{ik} \left( \frac{1}{T^2} \frac{\partial T}{\partial x_k} \right)\]
+are kinetic coefficients. Hence the result (33.3) follows immediately from the symmetry of the kinetic coefficients.
+
+The quadratic form
+\[-q_i \frac{\partial T}{\partial x_i} = \kappa_{ik} \frac{\partial T}{\partial x_i} \frac{\partial T}{\partial x_k}\]
+must be positive, since the time derivative (33.4) of the entropy must be positive. The condition for a quadratic form to be positive is that the eigenvalues of the matrix of its coefficients be positive. Hence all the principal values of the thermal conductivity tensor $\kappa_{ik}$ are always positive; this is evident also from simple considerations regarding the direction of the heat flux.
+
+The number of independent components of the tensor $\kappa_{ik}$ depends on the symmetry of the crystal. Since the tensor $\kappa_{ik}$ is symmetrical, this number is evidently the same as the number for the thermal expansion tensor (\S{}10), which is also a symmetrical tensor of rank two.
+
+\section{Viscosity of solids}
+
+In discussing motion in elastic bodies, we have so far assumed that the deformation is reversible. In reality, this process is thermodynamically reversible only if it occurs with infinitesimal speed, so that thermodynamic equilibrium is established in the body at every instant. An actual motion, however, has finite velocities; the body is not in equilibrium at every instant, and therefore processes will take place in it which tend to return it to
+% Source PDF 139
+\origpage{136}%
+equilibrium. The existence of these processes has the result that the motion is irreversible, and, in particular, mechanical energy\fn{By \emph{mechanical energy} we here mean the sum of the kinetic energy of the macroscopic motion in the elastic body and its (elastic) potential energy arising from the deformation.} is dissipated, ultimately into heat.
+
+The dissipation of energy occurs by two means. Firstly, when the temperature at different points in the body is different, irreversible processes of thermal conduction take place in it. Secondly, if any internal motion occurs in the body, there are irreversible processes arising from the finite velocity of that motion. This means of energy dissipation may be referred to, as in fluids, as internal friction or \emph{viscosity}.
+
+In most cases the velocity of macroscopic motions in the body is so small that the energy dissipation is not considerable. Such ``almost irreversible'' processes can be described by means of what is called the \emph{dissipative function}.\fn{See \emph{SP} 1, \S{}121.} If we have a mechanical system whose motion involves the dissipation of energy, this motion can be described by the ordinary equations of motion, with the forces acting on the system augmented by the \emph{dissipative forces} or \emph{frictional forces}, which are linear functions of the velocities. These forces can be written as the velocity derivatives of a certain quadratic function $R$ of the velocities, called the dissipative function. The frictional force $f_a$ corresponding to a generalized coordinate $q_a$ of the system is then given by $f_a = -\partial R / \partial \dot{q}_a$. The dissipative function $R$ is a positive quadratic form in the velocities $\dot{q}_a$. The above relation is equivalent to
+\[\delta R = - \sum_a f_a \delta \dot{q}_a,\tag{34.1}\]
+where $\delta R$ is the change in the dissipative function caused by an infinitesimal change in the velocities. It can also be shown that the dissipative function is half the decrease in the mechanical energy of the system per unit time.
+
+It is easy to generalize equation (34.1) to the case of motion with friction in a continuous medium. The state of the system is then defined by a continuum of generalized coordinates. These are the displacement vector $\mathbf{u}$ at each point in the body. Accordingly, the relation (34.1) can be written in the integral form
+\[\delta \int R \,\dd V = - \int f_i \delta v_i \,\dd V\tag{34.2}\]
+where $\mathbf{v} = \dot{\mathbf{u}}$ and the $f_i$ are the components of the dissipative force vector $\mathbf{f}$ per unit volume of the body; we write the total dissipative function for the body as $\int R \,\dd V$, where $R$ is the dissipative function per unit volume.
+
+Let us now determine the general form of the dissipative function $R$ for deformed bodies. The function $R$, which describes the internal friction, must be zero if there is no internal friction, and in particular if the body executes only a general translatory or rotary motion. In other words, the dissipative function must be zero if $\dot{\mathbf{u}} = \text{constant}$ or $\dot{\mathbf{u}} = \bm\Omega \times \mathbf{r}$. This means that it must depend not on the velocity itself but on its gradient, and can contain only such combinations of the derivatives as vanish when $\dot{\mathbf{u}} = \bm\Omega \times \mathbf{r}$. These are the sums
+\[v_{ik} = \frac{1}{2} \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} \right),\]
+i.e.~the time derivatives of the components of the strain tensor.\fn{Cf. the entirely analogous arguments on the viscosity of fluids in \emph{FM}, \S{}15.} Thus the dissipative function must be a quadratic function of $v_{ik}$. The most general form of such a function is
+% Source PDF 140
+\origpage{137}%
+\[R = \frac{1}{2} \eta_{iklm} v_{ik} v_{lm}.\tag{34.3}\]
+The tensor $\eta_{iklm}$, of rank four, may be called the \emph{viscosity tensor}. It has the following evident symmetry properties:\fn{The existence of the dissipative function is a consequence of Onsager's principle of the symmetry of the kinetic coefficients. This principle leads to the first equation (34.4) for the coefficients in the linear relations (34.7), whereby the dissipative function can be defined. This will be shown directly in a similar context in \S{}42.}
+\[\eta_{iklm} = \eta_{lmik} = \eta_{kilm} = \eta_{ikml}.\tag{34.4}\]
+The expression (34.3) is exactly analogous to the expression (10.1) for the free energy of a crystal: the elastic modulus tensor is replaced by the tensor $\eta_{iklm}$, and $u_{ik}$ by $v_{ik}$. Hence the results obtained in \S{}10 for the tensor $\lambda_{iklm}$ in crystals of various symmetries are wholly valid for the tensor $\eta_{iklm}$ also.
+
+In particular, the tensor $\eta_{iklm}$ in an isotropic body has only two independent components, and $R$ can be written in a form analogous to the expression (4.3) for the elastic energy of an isotropic body:
+\[R = \eta(v_{ik} - \frac{1}{3} \delta_{ik} v_{ll})^2 + \frac{1}{2} \zeta v_{ll}^2,\tag{34.5}\]
+where $\eta$ and $\zeta$ are the two coefficients of viscosity. Since $R$ is a positive function, the coefficients $\eta$ and $\zeta$ must be positive.
+
+The relation (34.2) is entirely analogous to that for the elastic free energy, $\delta \int F \,\dd V = - \int F_i \delta u_i \,\dd V$, where $F_i = \delta \sigma_{ik} / \partial x_k$ is the force per unit volume. Hence the expression for the dissipative force $f_i$ in terms of the tensor $v_{ik}$ can be written down at once by analogy with the expression for $F_i$ in terms of $u_{ik}$. We have
+\[f_i = \partial \sigma'_{ik} / \partial x_k,\tag{34.6}\]
+where the dissipative stress tensor $\sigma'_{ik}$ is defined by
+\[\sigma'_{ik} = \partial R / \partial v_{ik} = \eta_{iklm} v_{lm}.\tag{34.7}\]
+The viscosity can therefore be taken into account in the equations of motion by simply replacing the stress tensor $\sigma_{ik}$ in those equations by the sum $\sigma_{ik} + \sigma'_{ik}$.
+
+In an isotropic body,
+\[\sigma'_{ik} = 2\eta(v_{ik} - \frac{1}{3} \delta_{ik} v_{ll}) + \zeta v_{ll} \delta_{ik}.\tag{34.8}\]
+This expression is, as we should expect, formally identical with that for the viscosity stress tensor in a fluid.
+
+\section{The absorption of sound in solids}
+
+The absorption of sound in solids can be calculated in a manner entirely analogous to that used for fluids (see \emph{FM}, \S{}79). Here we shall give the calculations for an isotropic body. The total energy dissipated in the body is the sum
+\[\dot{E}_{\mathrm{mech}} = -(\kappa/T) \int (\nabla T)^2 \,\dd V - 2 \int R \,\dd V,\]
+% Source PDF 141
+\origpage{138}%
+the first term being due to thermal conduction and the second to viscosity. Using the expression (34.5), we therefore have
+\[\dot{E}_{\mathrm{mech}} = -\frac{\kappa}{T} \int (\grad  T)^2 \,\dd V - 2\eta \int (v_{ik} - \frac{1}{3}\delta_{ik}v_{ll})^2 \,\dd V - \zeta \int v_{ll}^2 \,\dd V.\tag{35.1}\]
+To calculate the temperature gradient, we use the fact that sound oscillations are adiabatic in the first approximation. Using the expression (6.4) for the entropy, we can write the adiabatic condition as $S_0(T) + K\alpha u_{ii} = S_0(T_0)$, where $T_0$ is the temperature in the undeformed state. Expanding the difference $S_0(T) - S_0(T_0)$ in powers of $T - T_0$, we have as far as the first-order terms $S_0(T) - S_0(T_0) = (T - T_0) \partial S_0 / \partial T_0 = C_v(T - T_0)/T_0$. The derivative of the entropy is taken for $u_{ii} = 0$, i.e.~at constant volume. Thus
+\[T - T_0 = -T\alpha K u_{ii}/C_v.\]
+Using also the relations $K \equiv K_{\mathrm{iso}} = C_v K_{\mathrm{ad}}/C_p$ and $K_{\mathrm{ad}}/\rho = c_l^2 - 4c_t^2/3$, we can rewrite this result as
+\[T - T_0 = -\frac{T\alpha\rho(c_l^2 - 4c_t^2/3)}{C_p} u_{ii}.\tag{35.2}\]
+Let us first consider the absorption of transverse sound waves. The thermal conduction cannot result in the absorption of these waves (in the approximation considered). For, in a transverse wave, we have $u_{ii} = 0$, and therefore the temperature in it is constant, by (35.2). Let the wave be propagated along the x-axis; then
+\[u_x = 0, \quad u_y = u_{0y} \cos(kx - \omega t), \quad u_z = u_{0z} \cos(kx - \omega t),\]
+and the only non-zero components of the strain tensor are $u_{xy} = -\frac{1}{2}ku_{0y} \sin(kx - \omega t)$, $u_{xz} = -\frac{1}{2}ku_{0z} \sin(kx - \omega t)$.
+
+We shall consider the energy dissipation per unit volume of the body; the (time) average value of this quantity is, from (35.1),
+\[\overline{\dot E}_{\mathrm{mech}} = -\frac{1}{2}\eta\omega^4(u_{0y}^2 + u_{0z}^2)/c_t^2,\]
+where we have put $k = \omega/c_t$. The total mean energy of the wave is twice the mean kinetic energy, i.e.
+\[\bar{E} = \rho \int \overline{\dot{\vect u}^2} \,\dd V;\]
+for unit volume we have
+\[\bar{E} = \frac{1}{2}\rho\omega^2(u_{0y}^2 + u_{0z}^2).\]
+The sound absorption coefficient is defined as the ratio of the mean energy dissipation to twice the mean energy flux in the wave; this quantity gives the manner of variation of the wave amplitude with distance. The amplitude decreases as $\e^{-\gamma x}$. Thus we find the following expression for the absorption coefficient for transverse waves:
+\[\gamma_t = \frac{1}{2}|\overline{\dot E}_{\mathrm{mech}}|/c_t\bar{E} = \eta\omega^2/2\rho c_t^3.\tag{35.3}\]
+In a longitudinal sound wave $\dot{u}_x = u_0 \cos(kx - \omega t)$, $u_y = u_z = 0$. A similar calculation, using formulae (35.1) and (35.2), gives
+\[\gamma_l = \frac{\omega^2}{2\rho c_l^3} \left[ \left( \frac{4}{3}\eta + \zeta \right) + \frac{\kappa T \alpha^2 \rho^2 c_l^2}{C_p^2} \left( 1 - \frac{4c_t^2}{3c_l^2} \right)^2 \right].\tag{35.4}\]
+
+% Source PDF 142
+\origpage{139}%
+These formulae relate, strictly speaking, only to a completely isotropic and amorphous body. They give, however, the correct order of magnitude for the absorption of sound in anisotropic single crystals also.
+
+The absorption of sound in polycrystalline bodies exhibits peculiar properties. If the wavelength $\lambda$ of the sound is small in comparison with the dimensions $a$ of the individual crystallites (grains), then the sound is absorbed in each crystallite in the same way as in a large crystal, and the absorption coefficient is proportional to $\omega^2$.
+
+If $\lambda \gg a$, however, the nature of the absorption is different. In such a wave we can assume that each crystallite is subject to a uniformly distributed pressure. However, since the crystallites are anisotropic, and so are the boundary conditions at their surfaces of contact, the resulting deformation is not uniform. It varies considerably (by an amount of the same order as itself) over the dimension of a crystallite, and not over one wavelength as in a homogeneous body. When sound is absorbed, the rates of change of the deformation ($v_{ik}$) and the temperature gradients are of importance. Of these, the former are still of the usual order of magnitude. The temperature gradients within each crystallite are anomalously large, however. Hence the absorption due to thermal conduction will be large compared with that due to viscosity, and only the former need be calculated.
+
+Let us consider two limiting cases. The time during which the temperature is equalized by thermal conduction over distances $\sim a$ (the relaxation time for thermal conduction) is of the order of $a^2/\chi$. Let us first assume that $\omega \ll \chi/a^2$. This means that the relaxation time is small compared with the period of the oscillations in the wave, and so thermal equilibrium is nearly established in each crystallite; in this case we have almost isothermal oscillations.
+
+Let $T'$ be the temperature difference in a crystallite, and $T_0'$ the corresponding difference in an adiabatic process. The heat transferred by thermal conduction per unit volume is $-\divg  \mathbf{q} = \kappa \Delta T' \sim \kappa T'/a^2$. The amount of heat evolved in the deformation is of the order of $\dot{T}_0'C \sim \omega T_0'C$, where $C$ is the specific heat. Equating the two, we obtain $T' \sim T_0' \omega a^2/\chi$. The temperature varies by an amount of the order of $T'$ over the dimension of the crystallite, and so its gradient is of magnitude $\sim T'/a$. Finally, $T_0'$ is found from (35.2), with $u_{ii} \sim ku \sim \omega u/c$ ($u$ being the amplitude of the displacement vector):
+\[T_0' \sim T \alpha \rho c \omega u/C;\tag{35.5}\]
+in obtaining orders of magnitude, we naturally neglect the difference between the various velocities of sound. Using these results, we can calculate the energy dissipated per unit volume:
+\[\overline{\dot E}_{\mathrm{max}} \sim \frac{\kappa}{T} (\grad  T)^2 \sim \frac{\kappa}{T} \left( \frac{T'}{a} \right)^2.\]
+Dividing this by the energy flux $c \bar{E} \sim c \rho \omega^2 u^2$, we find the damping coefficient to be
+\[\gamma \sim T \alpha^2 \rho c a^2 \omega^2 / \chi C \quad \text{for } \omega \ll \chi/a^2\tag{35.6}\]
+(C. Zener 1938). Comparing this expression with the general expressions (35.3) and (35.4), we can say that, in the case considered, the absorption of sound by a polycrystalline body is the same as if it had a viscosity
+\[\eta \sim T \alpha^2 \rho^2 c^4 a^2 / \chi C,\]
+which is much larger than the actual viscosity of the component crystallites.
+
+% Source PDF 143
+\origpage{140}%
+Next, let us consider the opposite limiting case, where $\omega \gg \chi/a^2$. In other words, the relaxation time is large compared with the period of oscillations in the wave, and no noticeable equalization of the temperature differences due to the deformation can occur in one period. It would be incorrect, however, to suppose that the temperature gradients which determine the absorption of sound are of the order of $T_0'/a$. This assumption would take into account only thermal conduction in each crystallite, whereas heat exchange between neighbouring crystallites must be of importance in the case in question (M. A. Isakovich 1948). If the crystallites were thermally insulated the temperature differences occurring at their boundaries would be of the same order $T_0'$ as those within each individual crystallite. In reality, however, the boundary conditions require the continuity of the temperature across the surface separating two crystallites. We therefore have ``temperature waves'' propagated away from the boundary into the crystallite; these are damped at a distance\fn{It may be recalled that, if a thermally conducting medium is bounded by the plane $x = 0$, at which the excess temperature varies periodically according to $T' = T_0' \e^{-\ii\omega t}$, then the temperature distribution in the medium is given by the ``temperature wave'' $T' = T_0' \e^{-\ii\omega t} \exp[-(1+\ii)x\sqrt{(\omega/2\chi)}]$; see FM, \S{}52.} $\delta \sim \sqrt{(\chi/\omega)}$. In the case under consideration $\delta \ll a$, i.e.~the main temperature gradient is of the order of $T_0'/\delta$ and occurs over distances small compared with the total dimension of a crystallite. The corresponding fraction of the volume of the crystallite is $\sim a^2\delta$; taking the ratio of this to the total volume $\sim a^3$, we find the mean energy dissipation
+\[\overline{\dot E}_{\mathrm{mech}} \sim \frac{\kappa}{T} \left( \frac{T_0'}{\delta} \right)^2 \frac{a^2\delta}{a^3} \approx \frac{\kappa T_0'^2}{Ta\delta}.\]
+Substituting for $T_0'$ the expression (35.5) and dividing by $c\bar{E} \sim c\rho\omega^2u^2$, we obtain the required absorption coefficient:
+\[\gamma \sim T\alpha^2\rho c \sqrt{\chi\omega}/aC \quad \text{for } \omega \gg \chi/a^2\tag{35.7}\]
+It is proportional to the square root of the frequency.\fn{The same frequency dependence is found for the absorption of sound propagated in a fluid near a solid wall (in a pipe, for instance)\space(see \emph{FM}, \S{}79, Problems).}
+
+Thus the sound absorption coefficient in a polycrystalline body varies as $\omega^2$ at very low frequencies ($\omega \ll \chi/a^2$); for $\chi/a^2 \ll \omega \ll c/a$ it varies as $\sqrt{\omega}$, and for $\omega \gg c/a$ it again varies as $\omega^2$.
+
+Similar considerations hold for the damping of transverse waves in thin rods and plates (C. Zener 1938). If $h$ is the thickness of the rod or plate, then for $\lambda \gg h$ the transverse temperature gradient is important, and the damping is mainly due to thermal conduction (see the Problems). If also $\omega \ll \chi/h^2$, the oscillations may be regarded as isothermal, and therefore, in determining (for example) the characteristic frequencies of vibrations of the rod or plate, the isothermal values of the moduli of elasticity must be used.
+
+\problems
+
+\problem Determine the damping coefficient for longitudinal vibrations of a rod.
+
+\solution The damping coefficient for the vibrations is defined as $\beta = |\overline{\dot E}_{\mathrm{mech}}|/2\bar{E}$; the amplitude of the vibrations diminishes with time as $\e^{-\beta t}$.
+
+In a longitudinal wave, any short section of the rod is subject to simple extension or compression; the components of the strain tensor are $u_{zz} = \partial u_z / \partial z$, $u_{xx} = u_{yy} = -\sigma_{\mathrm{ad}} \partial u_z / \partial z$. We put $u_z = u_0 \cos kz \cos \omega t$, where
+% Source PDF 144
+\origpage{141}%
+$k = \omega/\sqrt{(E_{\mathrm{ad}}/\rho)}$. Calculations similar to those given above lead to the following expression for the damping coefficient:
+\[\beta=\frac{\omega^2}{2\rho}\left\{\frac{\eta}{3}\frac{3c_l^2-4c_t^2}{(c_l^2-c_t^2)c_t^2}+\frac{\zeta c_t^2}{(c_l^2-c_t^2)(3c_l^2-4c_t^2)}+\frac{\kappa T\alpha^2\rho^2}{9C_p^2}\right\}.\]
+Here we have written $E_{\mathrm{ad}}$ and $\sigma_{\mathrm{ad}}$ in terms of the velocities $c_l$, $c_t$ by means of formulae (22.4).
+
+\problem The same as Problem 1, but for longitudinal oscillations of a plate.
+
+\solution For waves whose direction of oscillation is parallel to that of their propagation (the $x$-axis, say) the non-zero components of the strain tensor are
+\[u_{xx} = \partial u_x / \partial x, \quad u_{zz} = -[\sigma_{\mathrm{ad}}/(1 - \sigma_{\mathrm{ad}})] \partial u_x / \partial x;\]
+see (13.1). The velocity of propagation of these waves is $\sqrt{[E_{\mathrm{ad}}/\rho(1 - \sigma_{\mathrm{ad}}^2)]}$. A calculation gives
+\[\beta=\frac{\omega^2}{2\rho}\left\{\frac{\eta}{3}\frac{3c_l^4+4c_t^4-6c_l^2c_t^2}{c_t^2c_l^2(c_l^2-c_t^2)}+\frac{\zeta c_t^2}{c_l^2(c_l^2-c_t^2)}+\frac{\kappa T\alpha^2\rho^2(1+\sigma_{\mathrm{ad}})^2}{9C_p^2}\right\}.\]
+For waves whose direction of oscillation is perpendicular to the direction of propagation, $u_{ii} = 0$, and the damping is caused only by the viscosity $\eta$. In this case the damping coefficient is $\beta = \eta \omega^2 / 2\rho c_t^2$. This applies also to the damping of torsional vibrations of rods.
+
+\problem Determine the damping coefficient for transverse vibrations of a rod (with frequencies such that $\omega \gg \chi/h^2$, where $h$ is the thickness of the rod).
+
+\solution The damping is due mainly to thermal conduction. According to \S{}17, we have for each volume element in the rod $u_{zz} = x/R$, $u_{xx} = u_{yy} = -\sigma_{\mathrm{ad}} x/R$ (for bending in the $xz$-plane); for $\omega \gg \chi/h^2$, the vibrations are adiabatic. For small deflections the radius of curvature $R = 1/X''$, so that $u_{ii} = (1 - 2\sigma_{\mathrm{ad}})xX''$, the prime denoting differentiation with respect to $z$. The temperature varies most rapidly across the rod, and so $(\grad  T)^2 \cong (\partial T / \partial x)^2$. Using (35.1) and (35.2), we obtain for the total mean energy dissipation in the rod $-(\kappa T \alpha^2 E_{\mathrm{ad}}^2 S / 9C_p^2) \int \overline{(X'')^2} \,\dd z$, where $S$ is the cross-sectional area of the rod. The mean total energy is twice the potential energy $E_{\mathrm{ad}} I_y \int \overline{(X'')^2} \,\dd z$. The damping coefficient is
+\[\beta = \kappa T \alpha^2 S E_{\mathrm{ad}} / 18 I_y C_p^2.\]
+\problem The same as Problem 3, but for transverse vibrations of a plate.
+
+\solution According to (11.4), we have for any volume element in the plate
+\[u_{ii} = -\frac{1 - 2\sigma_{\mathrm{ad}}}{1 - \sigma_{\mathrm{ad}}} z \pdd{\zeta}{x}\]
+for bending in the $xz$-plane. The energy dissipation is found from formulae (35.1) and (35.2) and the mean total energy is twice the expression (11.6). The damping coefficient is
+\[\beta = \frac{2\kappa T \alpha^2 E_{\mathrm{ad}}}{3C_p^2 h^2} \cdot \frac{1 + \sigma_{\mathrm{ad}}}{1 - \sigma_{\mathrm{ad}}} = \frac{2\kappa T \alpha^2 \rho}{3C_p^2 h^2} \cdot \frac{(3c_l^2 - 4c_t^2)^2 c_t^2}{(c_l^2 - c_t^2)c_l^2}.\]
+\problem Determine the change in the characteristic frequencies of transverse vibrations of a rod due to the fact that the vibrations are not adiabatic. The rod is in the form of a long plate of thickness $h$. The surface of the rod is supposed thermally insulated.
+
+\solution Let $T_{\mathrm{ad}}(x, t)$ be the temperature distribution in the rod for adiabatic vibrations, and $T(x, t)$ the actual temperature distribution; $x$ is a coordinate across the thickness of the rod, and the temperature variation in the $yz$-plane is neglected. Since, for $T=T_{\mathrm{ad}}$, there is no heat exchange between various parts of the body, it is clear that the thermal conduction equation must be
+\[\pd{}{t}(T-T_{\mathrm{ad}})=\chi\pdd{T}{x}.\]
+For periodic vibrations of frequency $\omega$, the differences $\tau_{\mathrm{ad}}=T_{\mathrm{ad}}-T_0$, $\tau=T-T_0$ from the equilibrium temperature $T_0$ are proportional to $\e^{-\ii\omega t}$, and we have $\tau''+\ii\omega\tau/\chi=\ii\omega\tau_{\mathrm{ad}}/\chi$, the prime denoting differentiation with respect to $x$. Since, by (35.2), $\tau_{\mathrm{ad}}$ is proportional to $u_{ii}$, and the components $u_{ik}$ are proportional to $x$ (see \S{}17), it follows that $\tau_{\mathrm{ad}}=Ax$, where $A$ is a constant which need not be calculated, since it does not appear in the final result. The solution of the equation $\tau''+\ii\omega\tau/\chi=\ii\omega Ax/\chi$, with the boundary condition $\tau'=0$ for $x=\pm\tfrac12 h$ (the surface of the rod being insulated), is
+\[\tau=A\left(x-\frac{\sin kx}{k\cos\tfrac12 kh}\right),\qquad k=(1+\ii)\sqrt{\omega/2\chi}.\]
+
+% Source PDF 145
+\origpage{142}%
+The moment $M_y$ of the internal stress forces in a rod bent in the $xz$-plane is composed of the isothermal part $M_{y, \mathrm{iso}}$ (i.e.~the value for isothermal bending) and the part due to the non-uniform heating of the rod. If $M_{y, \mathrm{ad}}$ is the moment in adiabatic bending, the second part of the moment is reduced from $M_{y, \mathrm{ad}} - M_{y, \mathrm{iso}}$ in the ratio
+\[1 + f(\omega) = \int_{-\frac{1}{2}h}^{\frac{1}{2}h} z\tau \,\dd z \Big/ \int_{-\frac{1}{2}h}^{\frac{1}{2}h} z\tau_{\mathrm{ad}} \,\dd z.\]
+Defining the Young's modulus $E_\omega$ for any frequency $\omega$ as the coefficient of proportionality between $M_y$ and $I_y/R$ (see (17.8)), and noticing that $E_{\mathrm{ad}} - E = E^2 T \alpha^2 / 9C_p$ (see (6.8); $E$ is the isothermal Young's modulus), we can put
+\[E_\omega = E + [1 + f(\omega)] E^2 T \alpha^2 / 9C_p.\]
+A calculation shows that $f(\omega) = (24/k^3 h^3) (\frac{1}{2}kh - \tan \frac{1}{2}kh)$. For $\omega \rightarrow \infty$ we obtain $f = 1$, which is correct, since $E_\omega = E_{\mathrm{ad}}$, and for $\omega \rightarrow 0$, $f = 0$ and $E_0 = E$.
+
+The frequencies of the characteristic vibrations are proportional to the square root of the Young's modulus (see \S{}25, Problems 4--6). Hence
+\[\omega = \omega_0 \left[ 1 + f(\omega_0) \frac{ET\alpha^2}{18C_p} \right],\]
+where $\omega_0$ are the characteristic frequencies for adiabatic vibrations. This value of $\omega$ is complex. Separating the real and imaginary parts ($\omega = \omega' + \ii\beta$), we find the characteristic frequencies
+\[\omega' = \omega_0 \left[ 1 - \frac{ET\alpha^2}{3C_p} \cdot \frac{1}{\xi^3} \cdot \frac{\sinh \xi - \sin \xi}{\cosh \xi + \cos \xi} \right]\]
+and the damping coefficient
+\[\beta = \frac{2ET\alpha^2 \chi}{3C_p h^2} \left[ 1 - \frac{1}{\xi} \cdot \frac{\sinh \xi + \sin \xi}{\cosh \xi + \cos \xi} \right],\]
+where $\xi = h\sqrt{(\omega_0/2\chi)}$.
+
+For large $\xi$ the frequency $\omega$ tends to $\omega_0$, as it should, and the damping coefficient to $2ET\alpha^2 \chi / 3C_p h^2$, in accordance with the result of Problem 3.
+
+Small values of $\xi$ correspond to almost isothermal conditions; in this case
+\[\omega \cong \omega_0 \left( 1 - \frac{ET\alpha^2}{18C_p} \right) \cong \omega_0 \sqrt{(E/E_{\mathrm{ad}})},\]
+and the damping coefficient $\beta = ET\alpha^2 h^2 \omega_0^2 / 180C_p \chi$.
+
+\section{Highly viscous fluids}
+
+For typical fluids, the Navier--Stokes equations are valid if the periods of the motion are large compared with times characterizing the molecules. This, however, is not true for very viscous fluids. In such fluids, the usual equations of fluid mechanics become invalid for much larger periods of the motion. There are viscous fluids which, during short intervals of time (though these are long compared with molecular times), behave as solids (for instance, glycerine and resin). Amorphous solids (for instance, glass) may be regarded as a limiting case of such fluids having a very large viscosity.
+
+The properties of these fluids can be described by the following method, due to Maxwell. They are elastically deformed during short intervals of time. When the deformation ceases, shear stresses remain in them, although these are damped in the course of time, so that after a sufficiently long time almost no internal stress remains in the fluid. Let $\tau$ be of the order of the time during which the stresses are damped (sometimes called the \emph{Maxwellian relaxation time}). Let us suppose that the fluid is subjected to some variable external forces, which vary periodically in time with frequency $\omega$. If the period $1/\omega$ is large compared with the relaxation time $\tau$, i.e.~$\omega\tau \ll 1$, the fluid under consideration will behave as an ordinary viscous fluid. If, however, the frequency $\omega$ is sufficiently large (so that $\omega\tau\gg 1$), the fluid will behave as an amorphous solid.
+
+% Source PDF 146
+\origpage{143}%
+In accordance with these ``intermediate'' properties, the fluids in question can be characterized by both a viscosity coefficient $\eta$ and a modulus of rigidity $\mu$. It is easy to obtain a relation between the orders of magnitude of $\eta$, $\mu$ and the relaxation time $\tau$. When periodic forces of sufficiently small frequency act, and so the fluid behaves like an ordinary fluid, the stress tensor is given by the usual expression for viscosity stresses in a fluid, i.e.
+\[\sigma_{ik} = 2\eta\dot{u}_{ik} = -2\ii\omega\eta u_{ik}.\]
+In the opposite limit of large frequencies, the fluid behaves like a solid, and the internal stresses must be given by the formulae of the theory of elasticity, i.e.~$\sigma_{ik} = 2\mu u_{ik}$; we are speaking of pure shear deformations, i.e.~we assume that $u_{ii} = \sigma_{ii} = 0$. For frequencies $\omega \sim 1/\tau$, the stresses given by these two expressions must be of the same order of magnitude. Thus $\eta u/\lambda\tau \sim \mu u/\lambda$, whence
+\[\eta \sim \tau\mu.\tag{36.1}\]
+This is the required relation.
+
+Finally, let us derive the equation of motion which qualitatively describes the behaviour of these fluids. To do so, we make a very simple assumption concerning the damping of the internal stresses (when motion ceases): namely, that they are damped exponentially, i.e.~$\dd\sigma_{ik}/\dd t = -\sigma_{ik}/\tau$. In a solid, however, we have $\sigma_{ik} = 2\mu u_{ik}$, and so $\dd\sigma_{ik}/\dd t = 2\mu \dd u_{ik}/\dd t$. It is easy to see that the equation
+\[\frac{\dd\sigma_{ik}}{\dd t} + \frac{\sigma_{ik}}{\tau} = 2\mu \frac{\dd u_{ik}}{\dd t}\tag{36.2}\]
+gives the correct result in both limiting cases of slow and rapid motions, and may therefore serve as an interpolatory equation for intermediate cases.
+
+For example, in periodic motion, where $u_{ik}$ and $\sigma_{ik}$ depend on the time through a factor $\e^{-\ii\omega t}$, we have from (36.2) $-\ii\omega\sigma_{ik} + \sigma_{ik}/\tau = -2\ii\omega\mu u_{ik}$, whence
+\[\sigma_{ik} = \frac{2\mu u_{ik}}{1 + \ii/\omega\tau}.\tag{36.3}\]
+For $\omega\tau \gg 1$, this formula gives $\sigma_{ik} = 2\mu u_{ik}$, i.e.~the usual expression for solid bodies, while for $\omega\tau \ll 1$ we have $\sigma_{ik} = -2\ii\omega\mu\tau u_{ik} = 2\mu\tau \dot{u}_{ik}$, the usual expression for a fluid of viscosity $\mu\tau$.

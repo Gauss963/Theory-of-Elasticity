@@ -1,0 +1,68 @@
+<div data-bbox="118 68 153 83" data-label="Page-Header">
+<p>114</p>
+</div>
+<div data-bbox="442 66 552 82" data-label="Page-Header">
+<p>Dislocations</p>
+</div>
+<div data-bbox="843 66 881 82" data-label="Page-Header">
+<p>§27</p>
+</div>
+<div data-bbox="116 94 881 122" data-label="Text">
+<p>components of the tensor <math>\lambda_{iklm}</math> are zero which contain the suffix <math>z</math> an odd number of times. Thus only two components of the tensor <math>\sigma_{ik}</math> are non-zero:</p>
+</div>
+<div data-bbox="408 126 593 198" data-label="Equation-Block">
+<math display="block">\sigma_{xx} = \lambda_{xxxx} \frac{\partial u}{\partial x} + \lambda_{xxyx} \frac{\partial u}{\partial y},</math>
+<math display="block">\sigma_{yx} = \lambda_{yxxx} \frac{\partial u}{\partial x} + \lambda_{yxyx} \frac{\partial u}{\partial y}.</math>
+</div>
+<div data-bbox="116 204 881 244" data-label="Text">
+<p>We define a two-dimensional vector <math>\sigma</math> and a two-dimensional tensor <math>\lambda_{ab}</math>: <math>\sigma_a = \sigma_{ax}</math>, <math>\lambda_{ab} = \lambda_{axbx}</math> (<math>\alpha = 1, 2</math>). Then <math>\sigma_a = \lambda_{ab} \partial u / \partial x_b</math>, and the equation of equilibrium becomes <math>\text{div } \sigma = 0</math>. The required solution of this equation must satisfy the condition (27.1): <math>\oint \text{grad } u \cdot dl = b</math>.</p>
+</div>
+<div data-bbox="116 242 881 282" data-label="Text">
+<p>In this form, the problem is the same as that of finding the magnetic induction and magnetic field (represented by <math>\sigma</math> and <math>\text{grad } u</math>) is an anisotropic medium with magnetic permeability <math>\lambda_{ab}</math> near a straight current of strength <math>I = cb/4\pi</math>. Using the solution derived in electrodynamics, we obtain (see ECM, §30, Problem 5)</p>
+</div>
+<div data-bbox="390 287 600 321" data-label="Equation-Block">
+<math display="block">\sigma_{ax} = -\frac{b}{2\pi} \frac{\lambda_{ab} e_{\beta \gamma z} x_\gamma}{\sqrt{|\lambda| \cdot \lambda_{a'\beta'}^{-1} x_a \cdot x_\beta'}},</math>
+</div>
+<div data-bbox="124 336 447 351" data-label="Text">
+<p>where <math>|\lambda|</math> is the determinant of the tensor <math>\lambda_{ab}</math>.</p>
+</div>
+<div data-bbox="136 361 824 375" data-label="Text">
+<p><b>PROBLEM 4.</b> Determine the deformation near a straight edge dislocation in an isotropic medium.</p>
+</div>
+<div data-bbox="119 380 884 433" data-label="Text">
+<p><b>SOLUTION.</b> Let the <math>z</math>-axis be along the dislocation line, and the Burgers vector be <math>b_x = b</math>, <math>b_y = b_z = 0</math>. It is evident from the symmetry of the problem that the displacement vector lies in the <math>xy</math>-plane and is independent of <math>z</math>, so that the problem is a two-dimensional one. In the rest of this solution all vectors and vector operations are two-dimensional in the <math>xy</math>-plane.</p>
+</div>
+<div data-bbox="136 432 423 445" data-label="Text">
+<p>We shall seek a solution of the equation</p>
+</div>
+<div data-bbox="379 451 621 483" data-label="Equation-Block">
+<math display="block">\Delta u + \frac{1}{1-2\sigma} \text{grad div } u = -bj\delta(r)</math>
+</div>
+<div data-bbox="119 488 884 555" data-label="Text">
+<p>(see Problem 1; <math>j</math> is a unit vector along the <math>y</math>-axis) in the form <math>u = u^{(0)} + w</math>, where <math>u^{(0)}</math> is a vector with components <math>u^{(0)_x} = b\phi/2\pi</math>, <math>u^{(0)_y} = (b/2\pi) \log r</math>; these are the imaginary and real parts of <math>(b/2\pi) \log(x + iy)</math>, <math>r</math> and <math>\phi</math> being polar coordinates in the <math>xy</math>-plane. This vector satisfies the condition (27.1). The problem therefore reduces to finding the single-valued function <math>w</math>. Since, as is easily verified, <math>\text{div } u^{(0)} = 0</math>, <math>\Delta u^{(0)} = bj\delta(r)</math>, it follows that <math>w</math> satisfies the equation</p>
+</div>
+<div data-bbox="371 555 631 586" data-label="Equation-Block">
+<math display="block">\Delta w + \frac{1}{1-2\sigma} \text{grad div } w = -2bj\delta(r).</math>
+</div>
+<div data-bbox="120 593 884 633" data-label="Text">
+<p>This is the equation of equilibrium under forces concentrated along the <math>z</math>-axis with volume density <math>Ebj\delta(r)/(2(1+\sigma))</math>; cf. §8, Problem, equation (1). By means of the Green's tensor found in that problem for an infinite medium, the calculation of <math>w</math> is reduced to that of the integral</p>
+</div>
+<div data-bbox="357 639 645 705" data-label="Equation-Block">
+<math display="block">w = \frac{b}{8\pi(1-\sigma)} \cdot 2 \int_0^\infty \left[ \frac{(3-4\sigma)j}{R} + \frac{ry}{R^3} \right] dz',</math>
+<math display="block">R = \sqrt{(r^2 + z'^2)}.</math>
+</div>
+<div data-bbox="122 703 213 716" data-label="Text">
+<p>The result is</p>
+</div>
+<div data-bbox="301 715 693 782" data-label="Equation-Block">
+<math display="block">u_x = \frac{b}{2\pi} \left\{ \tan^{-1} \frac{y}{x} + \frac{1}{2(1-\sigma)} \frac{xy}{x^2 + y^2} \right\},</math>
+<math display="block">u_y = -\frac{b}{2\pi} \left\{ \frac{1-2\sigma}{2(1-\sigma)} \log \sqrt{(x^2 + y^2)} + \frac{1}{2(1-\sigma)} \frac{x^2}{x^2 + y^2} \right\}.</math>
+</div>
+<div data-bbox="122 787 578 802" data-label="Text">
+<p>The stress tensor calculated from this has Cartesian components</p>
+</div>
+<div data-bbox="418 806 586 908" data-label="Equation-Block">
+<math display="block">\sigma_{xx} = -bB \frac{y(3x^2 + y^2)}{(x^2 + y^2)^2},</math>
+<math display="block">\sigma_{yy} = bB \frac{y(x^2 - y^2)}{(x^2 + y^2)^2},</math>
+<math display="block">\sigma_{xy} = bB \frac{x(x^2 - y^2)}{(x^2 + y^2)^2},</math>
+</div>

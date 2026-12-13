@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small]
+\begin{scope}[scale=.43]
+\draw[construction] (-4.6,0) .. controls (0,.19) .. (4.8,0) node[right] {$x$};
+\draw[construction] (0,.09) -- (0,4.95) node[above] {$y$};
+\foreach \j in {0,...,3}{
+  \foreach \i in {-4,...,4}{
+    \fill[BodyBlue] ({\i*(.975+.013*\j)-.11*\i/(1+\i*\i+\j*\j)},.54+\j) circle (1.22mm);}
+  \foreach \i in {-3.5,-2.5,...,3.5}{
+    \fill[BodyBlue] ({\i*(1.075-.007*\j)+.15*\i/(1+\i*\i+\j*\j)},-.49-\j) circle (1.22mm);}
+}
+\foreach \j in {0,...,3}\fill[ForceRed] (0,.54+\j) circle (1.45mm);
+\end{scope}
+\end{tikzpicture}

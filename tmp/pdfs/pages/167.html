@@ -1,0 +1,53 @@
+<div data-bbox="117 67 153 83" data-label="Page-Header">164</div>
+<div data-bbox="367 65 627 83" data-label="Page-Header">Mechanics of Liquid Crystals</div>
+<div data-bbox="843 65 882 83" data-label="Page-Header">§42</div>
+<div data-bbox="119 93 484 110" data-label="Section-Header">
+<h4>§42. Dissipative coefficients of nematics</h4>
+</div>
+<div data-bbox="117 117 883 203" data-label="Text">
+<p>The <math>\mathbf{N}</math> and <math>\sigma_{ik}'</math> terms in the equations of motion represent relaxation processes arising from the departure of the medium from thermodynamic equilibrium, which causes <math>\mathbf{h}</math> and <math>v_{ik}</math> to have non-zero values. In the ordinary hydrodynamic approximation, the departure from equilibrium is assumed to be weak; that is, <math>\mathbf{h}</math> and <math>v_{ik}</math> are in some sense small. Then the <math>\sigma_{ik}'</math> are linear functions of them.</p>
+</div>
+<div data-bbox="117 202 885 289" data-label="Text">
+<p>However, with the above form of the equations of motion, the terms in <math>\sigma_{ik}'</math> that depend on <math>\mathbf{h}</math> need not be written out. The reason is that such terms from the components of <math>\mathbf{h}</math> and <math>\mathbf{n}</math> would have the form constant <math>\times (n_i h_k + n_k h_i)</math>. Such a term is already present in the non-dissipative part of the stress tensor <math>\sigma_{ik}^{(r)}</math> (41.18); the addition of a similar term in <math>\sigma_{ik}'</math> would therefore simply amount to redefining the coefficient <math>\lambda</math>.</p>
+</div>
+<div data-bbox="141 288 654 306" data-label="Text">
+<p>The general form of the linear dependence of <math>\sigma_{ik}'</math> on <math>v_{ik}</math> is</p>
+</div>
+<div data-bbox="436 313 886 332" data-label="Equation-Block">
+<math display="block">\sigma_{ik}' = \eta_{iklm} v_{lm}. \quad (42.1)</math>
+</div>
+<div data-bbox="119 334 886 371" data-label="Text">
+<p>where the rank-four tensor <math>\eta_{iklm}</math> has the obvious symmetry properties (resulting from the symmetry of <math>\sigma_{ik}'</math> and <math>v_{ik}</math>)</p>
+</div>
+<div data-bbox="411 363 885 379" data-label="Equation-Block">
+<math display="block">\eta_{iklm} = \eta_{kilm} = \eta_{ikml}. \quad (42.2)</math>
+</div>
+<div data-bbox="117 387 886 508" data-label="Text">
+<p>This tensor also has a deeper symmetry which results from Onsager's general principle of the symmetry of the kinetic coefficients (see SP 1, §120; as in §33, in the rest of this section we shall formulate this principle as in FM, §59, and use <math>x_a</math> and <math>X_a</math> as defined there). The expression <math>R/T</math> for the rate of increase of entropy shows that, if the <math>\dot{x}_a</math> are taken to be the components of the tensor <math>\sigma_{ik}'</math>, then the <math>X_a</math> thermodynamically conjugate to them are the components of the tensor <math>-v_{lm}/T</math>. The components of the tensor <math>\eta_{iklm}</math> act as the kinetic coefficients <math>\gamma_{ab}</math>. Onsager's principle requires that <math>\gamma_{ab} = \gamma_{ba}</math>, i.e.</p>
+</div>
+<div data-bbox="442 516 886 533" data-label="Equation-Block">
+<math display="block">\eta_{iklm} = \eta_{lmik}. \quad (42.3)</math>
+</div>
+<div data-bbox="119 540 886 592" data-label="Text">
+<p>The tensor <math>\eta_{iklm}</math> has to be constructed from only the unit tensor <math>\delta_{ik}</math> and the vector <math>\mathbf{n}</math>, taking account of the symmetry properties mentioned. There are only five linearly independent combinations of this kind:</p>
+</div>
+<div data-bbox="340 601 658 661" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp; n_i n_k n_l n_m, \quad n_i n_k \delta_{lm} + n_l n_m \delta_{ik}, \\ &amp; n_i n_l \delta_{km} + n_k n_l \delta_{im} + n_i n_m \delta_{kl} + n_k n_m \delta_{il}, \\ &amp; \delta_{ik} \delta_{lm}, \quad \delta_{il} \delta_{km} + \delta_{kl} \delta_{im}. \end{aligned}</math>
+</div>
+<div data-bbox="119 668 886 701" data-label="Text">
+<p>Accordingly, <math>\eta_{iklm}</math> has five independent components; the stress tensor formed from it may be written as <math>\ddagger</math></p>
+</div>
+<div data-bbox="171 706 886 750" data-label="Equation-Block">
+<math display="block">\begin{aligned} \sigma_{ik}' = &amp; 2\eta_1 v_{ik} + (\eta_2 - \eta_1) \delta_{ik} v_{ll} + (\eta_4 + \eta_1 - \eta_2) (\delta_{ik} n_l n_m v_{lm} + n_i n_k v_{ll}) + \\ &amp; + (\eta_3 - 2\eta_1) (n_i n_l v_{kl} + n_k n_l v_{il}) + (\eta_5 + \eta_1 + \eta_2 - 2\eta_3 - 2\eta_4) n_i n_k n_l n_m v_{lm}. \end{aligned} \quad (42.4)</math>
+</div>
+<div data-bbox="119 756 886 791" data-label="Text">
+<p>The suitability of this definition of the various coefficients is seen from the following expression for the dissipative function when the z-axis is taken parallel to <math>\mathbf{n}</math>:</p>
+</div>
+<div data-bbox="304 797 886 854" data-label="Equation-Block">
+<math display="block">\begin{aligned} 2R = &amp; 2\eta_1 (v_{a\beta} - \frac{1}{2} \delta_{a\beta} v_{\gamma\gamma})^2 + \eta_2 v_{a\alpha}^2 + 2\eta_3 v_{az}^2 + \\ &amp; + 2\eta_4 v_{zz} v_{a\alpha} + \eta_5 v_{zz}^2 + \frac{1}{T} \{ \kappa_{\parallel} (\partial_z T)^2 + \kappa_{\perp} (\partial_\alpha T)^2 \} + h^2/\gamma, \end{aligned} \quad (42.5)</math>
+</div>
+<div data-bbox="137 871 884 888" data-label="Footnote">
+<p>† In the literature, the <math>\dot{x}_a</math> and <math>X_a</math> are often called <i>thermodynamic fluxes</i> and <i>thermodynamic forces</i> respectively.</p>
+</div>
+<div data-bbox="119 885 886 924" data-label="Footnote">
+<p>‡ The dissipative coefficients of nematics were introduced (in a different form) by F. M. Leslie (1966) and O. Parodi (1970). The choice of definitions of the viscosity coefficients of n

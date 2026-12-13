@@ -1,0 +1,51 @@
+<div data-bbox="117 69 144 85" data-label="Page-Header">70</div>
+<div data-bbox="339 67 656 85" data-label="Page-Header">The Equilibrium of Rods and Plates</div>
+<div data-bbox="842 67 882 84" data-label="Page-Header">§19</div>
+<div data-bbox="117 93 884 160" data-label="Text">
+<p>We take a coordinate system <math>x</math>, <math>y</math>, <math>z</math> fixed in space, with the <math>z</math>-axis along the axis of the undeformed rod (instead of the system <math>\xi</math>, <math>\eta</math>, <math>\zeta</math> for each point in the rod), and denote by <math>X</math>, <math>Y</math> the coordinates <math>x</math>, <math>y</math> for points on the elastic line; <math>X</math> and <math>Y</math> give the displacement of points on the line from their positions before the deformation.</p>
+</div>
+<div data-bbox="117 160 882 228" data-label="Text">
+<p>Since the bending is only slight, the tangent vector <math>\mathbf{t}</math> is almost parallel to the <math>z</math>-axis, and the difference in direction can be approximately neglected. The unit tangent vector is the derivative <math>\mathbf{t} = d\mathbf{r}/dl</math> of the position vector <math>\mathbf{r}</math> of a point on the curve with respect to its length. Hence</p>
+</div>
+<div data-bbox="378 227 618 245" data-label="Equation-Block">
+<math display="block">d\mathbf{t}/dl = d^2\mathbf{r}/dl^2 \cong d^2\mathbf{r}/dz^2;</math>
+</div>
+<div data-bbox="117 254 882 322" data-label="Text">
+<p>the derivative with respect to the length can be approximately replaced by the derivative with respect to <math>z</math>. In particular, the <math>x</math> and <math>y</math> components of this vector are respectively <math>d^2X/dz^2</math> and <math>d^2Y/dz^2</math>. The components <math>\Omega_\xi</math>, <math>\Omega_\eta</math> are, to the same accuracy, equal to <math>\Omega_x</math>, <math>\Omega_y</math>, and we have from (18.8)</p>
+</div>
+<div data-bbox="336 328 882 348" data-label="Equation-Block">
+<math display="block">\Omega_\xi = -d^2Y/dz^2, \quad \Omega_\eta = d^2X/dz^2. \quad (18.9)</math>
+</div>
+<div data-bbox="117 355 882 390" data-label="Text">
+<p>Substituting these expressions in (18.5), we obtain the elastic energy of a slightly bent rod in the form</p>
+</div>
+<div data-bbox="305 396 882 436" data-label="Equation-Block">
+<math display="block">F_{\text{rod}} = \frac{1}{2} E \iint \left\{ I_1 \left( \frac{d^2Y}{dz^2} \right)^2 + I_2 \left( \frac{d^2X}{dz^2} \right)^2 \right\} dz. \quad (18.10)</math>
+</div>
+<div data-bbox="117 443 882 479" data-label="Text">
+<p>Here <math>I_1</math> and <math>I_2</math> are the moments of inertia about the axes of <math>x</math> and <math>y</math> respectively, which are the principal axes of inertia.</p>
+</div>
+<div data-bbox="117 478 880 529" data-label="Text">
+<p>In particular, for a rod with circular cross-section, <math>I_1 = I_2 = I</math>, and the integrand is just the sum of the squared second derivatives, which in the approximation considered is the square of the curvature:</p>
+</div>
+<div data-bbox="379 536 618 574" data-label="Equation-Block">
+<math display="block">\left( \frac{d^2X}{dz^2} \right)^2 + \left( \frac{d^2Y}{dz^2} \right)^2 \cong \frac{1}{R^2}.</math>
+</div>
+<div data-bbox="117 582 884 634" data-label="Text">
+<p>Hence formula (18.10) can be plausibly generalized to the case of slight bending of a circular rod having any shape (not necessarily straight) in its undeformed state. To do so, we must write the bending energy as</p>
+</div>
+<div data-bbox="371 642 884 680" data-label="Equation-Block">
+<math display="block">F_{\text{rod}} = \frac{1}{2} EI \int \left( \frac{1}{R} - \frac{1}{R_0} \right)^2 dz, \quad (18.11)</math>
+</div>
+<div data-bbox="117 687 884 738" data-label="Text">
+<p>where <math>R_0</math> is the radius of curvature at any point of the undeformed rod. This expression has a minimum, as it should, in the undeformed state (<math>R = R_0</math>), and for <math>R_0 \rightarrow \infty</math> it becomes formula (18.10).</p>
+</div>
+<div data-bbox="119 775 496 793" data-label="Section-Header">
+<h3>§19. The equations of equilibrium of rods</h3>
+</div>
+<div data-bbox="117 801 884 852" data-label="Text">
+<p>We can now derive the equations of equilibrium for a bent rod. We again consider an infinitesimal element bounded by two adjoining cross-sections of the rod, and calculate the total force acting on it. We denote by <math>\mathbf{F}</math> the resultant internal stress on a cross-section. <math>\dagger</math></p>
+</div>
+<div data-bbox="136 895 870 911" data-label="Footnote">
+<p><math>\dagger</math> This notation will not lead to any confusion with the free energy, which does not appear in §§19–21.</p>
+</div>

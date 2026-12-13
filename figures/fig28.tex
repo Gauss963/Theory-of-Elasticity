@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small]
+\begin{scope}
+\clip (-2,-2.5) rectangle (1.5,2.5);
+\fill[pattern=vertical lines,pattern color=Guide!55] (-2,2.2) .. controls (2.1,1.4) and (2.1,-1.4) .. (-2,-2.2) -- (-2,-1.7)
+ .. controls (.12,-1.23) and (-.82,0) .. (.24,0)
+ .. controls (-.82,0) and (.12,1.23) .. (-2,1.7) -- cycle;
+\draw[profile] (-2,1.7) .. controls (1,1.06) and (1,-1.06) .. (-2,-1.7);
+\draw[ForceRed,line width=.95pt] (-2,-1.7) .. controls (.12,-1.23) and (-.82,0) .. (.24,0)
+ .. controls (-.82,0) and (.12,1.23) .. (-2,1.7);
+\end{scope}
+\draw[dashed,thin] (-2.35,0)--(2.58,0);
+\draw[thin] (-0.56, 1.16208)--(.22,2.36) node[right,BodyBlue] {$(L-x)^{1/2}$}
+ (-0.39584, -0.46304)--(1.15,-1.16) node[right,ForceRed] {$(L-x)^{3/2}$};
+\end{tikzpicture}

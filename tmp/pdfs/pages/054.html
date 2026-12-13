@@ -1,0 +1,42 @@
+<div data-bbox="124 67 160 84" data-label="Page-Header">§14</div>
+<div data-bbox="388 67 621 85" data-label="Page-Header">Large deflections of plates</div>
+<div data-bbox="862 69 890 85" data-label="Page-Header">51</div>
+<div data-bbox="120 94 890 197" data-label="Text">
+<p>two-dimensional displacement vector (with components <math>u_x</math>, <math>u_y</math>) for pure stretching; <math>\zeta</math>, as before, denotes the transverse displacement in bending. Then the element of length <math>dl = \sqrt{(dx^2 + dy^2)}</math> of the undeformed plate is transformed by the deformation into an element <math>dl'</math>, whose square is given by <math>dl'^2 = (dx + du_x)^2 + (dy + du_y)^2 + d\zeta^2</math>. Putting here <math>du_x = (\partial u_x / \partial x) dx + (\partial u_x / \partial y) dy</math>, and similarly for <math>du_y</math> and <math>d\zeta</math>, we obtain to within higher-order terms <math>dl'^2 = dl^2 + 2u_{\alpha\beta} dx_\alpha dx_\beta</math>, where the two-dimensional strain tensor is defined as</p>
+</div>
+<div data-bbox="355 204 890 242" data-label="Equation-Block">
+<math display="block">u_{\alpha\beta} = \frac{1}{2} \left( \frac{\partial u_\alpha}{\partial x_\beta} + \frac{\partial u_\beta}{\partial x_\alpha} \right) + \frac{1}{2} \frac{\partial \zeta}{\partial x_\alpha} \frac{\partial \zeta}{\partial x_\beta}. \quad (14.1)</math>
+</div>
+<div data-bbox="120 250 892 317" data-label="Text">
+<p>(In this and the following sections, Greek suffixes take the two values <math>x</math> and <math>y</math>; as usual, summation over repeated suffixes is understood). The terms quadratic in the derivatives of <math>u_\alpha</math> are here omitted; the same cannot, of course, be done with the derivatives of <math>\zeta</math>, since there is no corresponding first-order terms.</p>
+</div>
+<div data-bbox="120 317 892 421" data-label="Text">
+<p>The stress tensor <math>\sigma_{\alpha\beta}</math> due to the stretching of the plate is given by formula (13.2), in which <math>u_{\alpha\beta}</math> must be replaced by the total strain tensor given by formula (14.1). The pure bending energy is given by formula (11.6), and can be written <math>\int \Psi_1(\zeta) dx dy</math>, where <math>\Psi_1(\zeta)</math> denotes the integrand in (11.6). The stretching energy per unit volume of the plate is, by the general formulae, <math>\frac{1}{2} u_{\alpha\beta} \sigma_{\alpha\beta}</math>. The energy per unit surface area is obtained by multiplying by <math>h</math>, so that the total stretching energy can be written <math>\int \Psi_2(u_{\alpha\beta}) df</math>, where</p>
+</div>
+<div data-bbox="433 427 890 446" data-label="Equation-Block">
+<math display="block">\Psi_2 = \frac{1}{2} h u_{\alpha\beta} \sigma_{\alpha\beta}. \quad (14.2)</math>
+</div>
+<div data-bbox="120 454 720 472" data-label="Text">
+<p>Thus the total free energy of a plate undergoing large deflections is</p>
+</div>
+<div data-bbox="371 479 890 516" data-label="Equation-Block">
+<math display="block">F_{p1} = \int \{ \Psi_1(\zeta) + \Psi_2(u_{\alpha\beta}) \} df. \quad (14.3)</math>
+</div>
+<div data-bbox="120 524 892 627" data-label="Text">
+<p>Before deriving the equations of equilibrium, let us estimate the relative magnitude of the two parts of the energy. The first derivatives of <math>\zeta</math> are of the order of <math>\zeta/l</math>, where <math>l</math> is the dimension of the plate, and the second derivatives are of the order of <math>\zeta/l^2</math>. Hence we see from (11.6) that <math>\Psi_1 \sim Eh^3\zeta^2/l^4</math>. The order of magnitude of the tensor components <math>u_{\alpha\beta}</math> is <math>\zeta^2/l^2</math>, and so <math>\Psi_2 \sim Eh\zeta^4/l^4</math>. A comparison shows that the neglect of <math>\Psi_2</math> in the approximate theory of the bending of plates is valid only if <math>\zeta^2 \ll h^2</math>.</p>
+</div>
+<div data-bbox="120 626 892 745" data-label="Text">
+<p>The condition of minimum energy is <math>\delta F + \delta U = 0</math>, where <math>U</math> is the potential energy in the field of the external forces. We shall suppose that the external stretching forces, if any, can be neglected in comparison with the bending forces. (This is always valid unless the stretching forces are very large, since a thin plate is much more easily bent than stretched.) Then we have for <math>\delta U</math> the same expression as in §12: <math>\delta U = - \int P \delta \zeta df</math>, where <math>P</math> is the external force per unit area of the plate. The variation of the integral <math>\int \Psi_1 df</math> has already been calculated in §12, and is</p>
+</div>
+<div data-bbox="386 752 619 790" data-label="Equation-Block">
+<math display="block">\delta \int \Psi_1 df = D \int \Delta^2 \zeta \delta \zeta df.</math>
+</div>
+<div data-bbox="122 798 892 833" data-label="Text">
+<p>The contour integrals in (12.3) are omitted, since they give only the boundary conditions on the equation of equilibrium, and not that equation itself, which is of interest here.</p>
+</div>
+<div data-bbox="122 831 892 867" data-label="Text">
+<p>Finally, let us calculate the variation of the integral <math>\int \Psi_2 df</math>. The variation must be taken both with respect to the components of the vector <math>\mathbf{u}</math> and with respect to <math>\zeta</math>. We have</p>
+</div>
+<div data-bbox="384 872 623 911" data-label="Equation-Block">
+<math display="block">\delta \int \Psi_2 df = \int \frac{\partial \Psi_2}{\partial u_{\alpha\beta}} \delta u_{\alpha\beta} df.</math>
+</div>

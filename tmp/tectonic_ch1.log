@@ -1,0 +1,33 @@
+note: Running TeX ...
+warning: preface:22: Overfull \hbox (24.11778pt too wide) in paragraph at lines 21--22
+warning: chapter1:430: Overfull \hbox (269.97179pt too wide) detected at line 430
+warning: chapter1:649: Overfull \hbox (5.46211pt too wide) in paragraph at lines 648--649
+warning: chapter1:874: Overfull \hbox (73.00906pt too wide) detected at line 874
+warning: chapter1:965: Overfull \hbox (0.52397pt too wide) detected at line 965
+warning: chapter1:1033: Overfull \hbox (12.3456pt too wide) detected at line 1033
+warning: chapter1:1309: Overfull \hbox (414.58163pt too wide) detected at line 1309
+warning: chapter1:1323: Overfull \hbox (132.58646pt too wide) detected at line 1323
+warning: chapter1:1351: Overfull \hbox (66.46194pt too wide) detected at line 1351
+warning: chapter1:1373: Overfull \hbox (226.52617pt too wide) detected at line 1373
+warning: chapter1:1385: Overfull \hbox (61.05284pt too wide) detected at line 1385
+warning: chapter1:1481: Overfull \hbox (42.67554pt too wide) detected at line 1481
+note: Rerunning TeX because "main.aux" changed ...
+warning: preface:22: Overfull \hbox (24.11778pt too wide) in paragraph at lines 21--22
+warning: chapter1:430: Overfull \hbox (269.97179pt too wide) detected at line 430
+warning: chapter1:649: Overfull \hbox (5.46211pt too wide) in paragraph at lines 648--649
+warning: chapter1:874: Overfull \hbox (73.00906pt too wide) detected at line 874
+warning: chapter1:965: Overfull \hbox (0.52397pt too wide) detected at line 965
+warning: chapter1:1033: Overfull \hbox (12.3456pt too wide) detected at line 1033
+warning: chapter1:1309: Overfull \hbox (414.58163pt too wide) detected at line 1309
+warning: chapter1:1323: Overfull \hbox (132.58646pt too wide) detected at line 1323
+warning: chapter1:1351: Overfull \hbox (66.46194pt too wide) detected at line 1351
+warning: chapter1:1373: Overfull \hbox (226.52617pt too wide) detected at line 1373
+warning: chapter1:1385: Overfull \hbox (61.05284pt too wide) detected at line 1385
+warning: chapter1:1481: Overfull \hbox (42.67554pt too wide) detected at line 1481
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Running xdvipdfmx ...
+note: Writing `main.out` (2.52734375 KiB)
+note: Writing `main.pdf` (240.791015625 KiB)
+note: Writing `main.aux` (3.8056640625 KiB)
+note: Writing `main.toc` (1.0634765625 KiB)
+note: Writing `main.log` (40.466796875 KiB)

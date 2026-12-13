@@ -1,0 +1,57 @@
+<div data-bbox="118 68 144 84" data-label="Page-Header">10</div>
+<div data-bbox="394 66 600 83" data-label="Page-Header">Fundamental Equations</div>
+<div data-bbox="852 66 881 83" data-label="Page-Header">§4</div>
+<div data-bbox="118 93 883 160" data-label="Text">
+<p>The opposite case is that of a deformation which causes a change in the volume of the body but no change in its shape. Each volume element of the body retains its shape also. We have seen in §1 that the tensor of such a deformation is <math>u_{ik} = \text{constant} \times \delta_{ik}</math>. Such a deformation is called a <i>hydrostatic compression</i>.</p>
+</div>
+<div data-bbox="118 160 883 195" data-label="Text">
+<p>Any deformation can be represented as the sum of a pure shear and a hydrostatic compression. To do so, we need only use the identity</p>
+</div>
+<div data-bbox="376 202 883 220" data-label="Equation-Block">
+<math display="block">u_{ik} = (u_{ik} - \frac{1}{3}\delta_{ik}u_{ll}) + \frac{1}{3}\delta_{ik}u_{ll}. \quad (4.2)</math>
+</div>
+<div data-bbox="118 228 883 263" data-label="Text">
+<p>The first term on the right is evidently a pure shear, since the sum of its diagonal terms is zero (<math>\delta_{ii} = 3</math>). The second term is a hydrostatic compression.</p>
+</div>
+<div data-bbox="118 263 883 347" data-label="Text">
+<p>As a general expression for the free energy of a deformed isotropic body, it is convenient to replace (4.1) by another formula, using this decomposition of an arbitrary deformation into a pure shear and a hydrostatic compression. We take as the two independent scalars of the second degree the sums of the squared components of the two terms in (4.2). Then <math>F</math> becomes†</p>
+</div>
+<div data-bbox="371 346 883 364" data-label="Equation-Block">
+<math display="block">F = \mu(u_{ik} - \frac{1}{3}\delta_{ik}u_{ll})^2 + \frac{1}{2}Ku_{ll}^2. \quad (4.3)</math>
+</div>
+<div data-bbox="118 373 887 424" data-label="Text">
+<p>The quantities <math>K</math> and <math>\mu</math> are called respectively the <i>bulk modulus</i> or <i>modulus of hydrostatic compression</i> (or simply the <i>modulus of compression</i>) and the <i>shear modulus</i> or <i>modulus of rigidity</i>. <math>K</math> is related to the Lamé coefficients by</p>
+</div>
+<div data-bbox="446 431 883 449" data-label="Equation-Block">
+<math display="block">K = \lambda + \frac{2}{3}\mu. \quad (4.4)</math>
+</div>
+<div data-bbox="118 458 885 594" data-label="Text">
+<p>In a state of thermodynamic equilibrium, the free energy is a minimum. If no external forces act on the body, then <math>F</math> as a function of <math>u_{ik}</math> must have a minimum for <math>u_{ik} = 0</math>. This means that the quadratic form (4.3) must be positive. If the tensor <math>u_{ik}</math> is such that <math>u_{ll} = 0</math>, only the first term remains in (4.3); if, on the other hand, the tensor is of the form <math>u_{ik} = \text{constant} \times \delta_{ik}</math>, then only the second term remains. Hence it follows that a necessary (and evidently sufficient) condition for the form (4.3) to be positive is that each of the coefficients <math>K</math> and <math>\mu</math> be positive. Thus we conclude that the moduli of compression and rigidity are always positive:</p>
+</div>
+<div data-bbox="438 594 883 611" data-label="Equation-Block">
+<math display="block">K &gt; 0, \mu &gt; 0. \quad (4.5)</math>
+</div>
+<div data-bbox="118 619 885 670" data-label="Text">
+<p>We now use the general thermodynamic relation (3.6) to determine the stress tensor. To calculate the derivatives <math>\partial F / \partial u_{ik}</math>, we write the total differential <math>dF</math> (for constant temperature):</p>
+</div>
+<div data-bbox="295 669 706 687" data-label="Equation-Block">
+<math display="block">dF = Ku_{ll} du_{ll} + 2\mu(u_{ik} - \frac{1}{3}u_{ll}\delta_{ik}) d(u_{ik} - \frac{1}{3}u_{ll}\delta_{ik}).</math>
+</div>
+<div data-bbox="118 694 880 730" data-label="Text">
+<p>In the second term, multiplication of the first parenthesis by <math>\delta_{ik}</math> gives zero, leaving <math>dF = Ku_{ll} du_{ll} + 2\mu(u_{ik} - \frac{1}{3}u_{ll}\delta_{ik}) du_{ik}</math>, or writing <math>du_{ll} = \delta_{ik} du_{ik}</math>,</p>
+</div>
+<div data-bbox="333 736 667 754" data-label="Equation-Block">
+<math display="block">dF = [Ku_{ll} \delta_{ik} + 2\mu(u_{ik} - \frac{1}{3}u_{ll}\delta_{ik})] du_{ik}.</math>
+</div>
+<div data-bbox="118 762 348 778" data-label="Text">
+<p>Hence the stress tensor is</p>
+</div>
+<div data-bbox="363 778 883 797" data-label="Equation-Block">
+<math display="block">\sigma_{ik} = Ku_{ll} \delta_{ik} + 2\mu(u_{ik} - \frac{1}{3}\delta_{ik}u_{ll}). \quad (4.6)</math>
+</div>
+<div data-bbox="118 804 885 871" data-label="Text">
+<p>This expression determines the stress tensor in terms of the strain tensor for an isotropic body. It shows that, if the deformation is a pure shear or a pure hydrostatic compression, the relation between <math>\sigma_{ik}</math> and <math>u_{ik}</math> is determined only by the modulus of rigidity or of hydrostatic compression respectively.</p>
+</div>
+<div data-bbox="118 885 885 925" data-label="Footnote">
+<p>† The constant term <math>F_0</math> is the free energy of the undeformed body, and is of no further interest. We shall therefore omit it, for brevity, taking <math>F</math> to be only the free energy of the deformation (the elastic free energy, as it is called).</p>
+</div>

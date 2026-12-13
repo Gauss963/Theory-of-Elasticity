@@ -1,0 +1,56 @@
+<div data-bbox="425 151 574 166" data-label="Page-Header">CHAPTER V</div>
+<div data-bbox="117 189 886 210" data-label="Section-Header">
+<h1>THERMAL CONDUCTION AND VISCOSITY IN SOLIDS</h1>
+</div>
+<div data-bbox="118 245 570 262" data-label="Section-Header">
+<h2>§32. The equation of thermal conduction in solids</h2>
+</div>
+<div data-bbox="117 270 886 339" data-label="Text">
+<p>NON-UNIFORM heating of a solid does not cause convection as it generally does in fluids. Hence the transfer of heat is effected in solids by thermal conduction alone. The processes of thermal conduction in solids are therefore described by somewhat simpler equations than those for fluids, where they are complicated by convection.</p>
+</div>
+<div data-bbox="117 339 887 442" data-label="Text">
+<p>The equation of thermal conduction in a solid can be derived immediately from the law of conservation of energy in the form of an “equation of continuity for heat”. The amount of heat absorbed per unit time in unit volume of the body is <math>T\partial S/\partial t</math>, where <math>S</math> is the entropy per unit volume. This must be put equal to <math>-\text{div } \mathbf{q}</math>, where <math>\mathbf{q}</math> is the heat flux density. This flux can almost always be written as <math>-\kappa \mathbf{grad } T</math>, i.e. it is proportional to the temperature gradient (<math>\kappa</math> being the thermal conductivity). Thus</p>
+</div>
+<div data-bbox="391 450 887 467" data-label="Equation-Block">
+<math display="block">T\partial S/\partial t = \text{div}(\kappa \mathbf{grad } T). \quad (32.1)</math>
+</div>
+<div data-bbox="138 476 648 493" data-label="Text">
+<p>According to formula (6.4), the entropy can be written as</p>
+</div>
+<div data-bbox="414 501 586 518" data-label="Equation-Block">
+<math display="block">S = S_0(T) + K\alpha u_{ii},</math>
+</div>
+<div data-bbox="117 526 887 596" data-label="Text">
+<p>where <math>\alpha</math> is the thermal expansion coefficient and <math>S_0</math> the entropy in the undeformed state. We shall suppose that, as usually happens, the temperature differences in the body are so small that quantities such as <math>\kappa</math>, <math>\alpha</math>, etc. may be regarded as constants. Then equation (32.1), after substitution of the above expression for <math>S</math>, becomes</p>
+</div>
+<div data-bbox="380 604 620 638" data-label="Equation-Block">
+<math display="block">T \frac{\partial S_0}{\partial t} + \alpha K T \frac{\partial u_{ii}}{\partial t} = \kappa \Delta T.</math>
+</div>
+<div data-bbox="117 649 698 667" data-label="Text">
+<p>According to a well-known formula of thermodynamics, we have</p>
+</div>
+<div data-bbox="420 669 579 687" data-label="Equation-Block">
+<math display="block">C_p - C_v = K\alpha^2 T,</math>
+</div>
+<div data-bbox="117 687 187 703" data-label="Text">
+<p>whence</p>
+</div>
+<div data-bbox="410 704 589 722" data-label="Equation-Block">
+<math display="block">\alpha K T = (C_p - C_v)/\alpha.</math>
+</div>
+<div data-bbox="117 728 887 764" data-label="Text">
+<p>The time derivative of <math>S_0</math> can be written as <math>(\partial S_0/\partial T) \cdot (\partial T/\partial t)</math>, where the derivative <math>\partial S_0/\partial T</math> is taken for <math>u_{ii} \equiv \text{div } \mathbf{u} = 0</math>, i.e. at constant volume, and therefore is equal to <math>C_v/T</math>.</p>
+</div>
+<div data-bbox="138 764 567 780" data-label="Text">
+<p>The resulting equation of thermal conduction is</p>
+</div>
+<div data-bbox="349 788 887 822" data-label="Equation-Block">
+<math display="block">C_v \frac{\partial T}{\partial t} + \frac{C_p - C_v}{\alpha} \frac{\partial}{\partial t} \text{div } \mathbf{u} = \kappa \Delta T. \quad (32.2)</math>
+</div>
+<div data-bbox="117 833 887 884" data-label="Text">
+<p>In order to obtain a complete system of equations, it is necessary to add an equation describing the deformation of a non-uniformly heated body. This is the equilibrium equation (7.8):</p>
+</div>
+<div data-bbox="240 884 887 902" data-label="Equation-Block">
+<math display="block">2(1 - \sigma) \mathbf{grad } \text{div } \mathbf{u} - (1 - 2\sigma) \mathbf{curl } \mathbf{curl } \mathbf{u} = \frac{2}{3} \alpha (1 + \sigma) \mathbf{grad } T. \quad (32.3)</math>
+</div>
+<div data-bbox="484 910 514 924" data-label="Page-Footer">133</div>

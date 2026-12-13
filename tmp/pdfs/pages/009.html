@@ -1,0 +1,54 @@
+<div data-bbox="118 66 136 82" data-label="Page-Header">6</div>
+<div data-bbox="395 65 602 82" data-label="Page-Header">Fundamental Equations</div>
+<div data-bbox="853 66 883 83" data-label="Page-Header">§2</div>
+<div data-bbox="118 91 883 125" data-label="Text">
+<p>discussed at the end of the section. The moment of the forces on a portion of the body can then be written simply as</p>
+</div>
+<div data-bbox="294 131 884 170" data-label="Equation-Block">
+<math display="block">M_{ik} = \int (F_i x_k - F_k x_i) dV = \oint (\sigma_{il} x_k - \sigma_{kl} x_i) df_l. \quad (2.5)</math>
+</div>
+<div data-bbox="118 179 884 281" data-label="Text">
+<p>It is easy to find the stress tensor for a body undergoing uniform compression from all sides (<i>hydrostatic</i> compression). In this case a pressure of the same magnitude acts on every unit area on the surface of the body, and its direction is along the inward normal. If this pressure is denoted by <math>p</math>, a force <math>-p df_i</math> acts on the surface element <math>df_i</math>. This force, in terms of the stress tensor, must be <math>\sigma_{ik} df_k</math>. Writing <math>-p df_i = -p \delta_{ik} df_k</math>, we see that the stress tensor in hydrostatic compression is</p>
+</div>
+<div data-bbox="441 290 884 307" data-label="Equation-Block">
+<math display="block">\sigma_{ik} = -p \delta_{ik}. \quad (2.6)</math>
+</div>
+<div data-bbox="118 314 634 332" data-label="Text">
+<p>Its non-zero components are simply equal to the pressure.</p>
+</div>
+<div data-bbox="118 332 884 399" data-label="Text">
+<p>In the general case of an arbitrary deformation, the non-diagonal components of the stress tensor are also non-zero. This means that not only a normal force but also tangential (shearing) stresses act on each surface element. These latter stresses tend to move the surface elements relative to each other.</p>
+</div>
+<div data-bbox="118 400 884 435" data-label="Text">
+<p>In equilibrium the internal stresses in every volume element must balance, i.e. we must have <math>F_i = 0</math>. Thus the equations of equilibrium for a deformed body are</p>
+</div>
+<div data-bbox="438 443 884 460" data-label="Equation-Block">
+<math display="block">\partial \sigma_{ik} / \partial x_k = 0. \quad (2.7)</math>
+</div>
+<div data-bbox="118 468 884 536" data-label="Text">
+<p>If the body is in a gravitational field, the sum <math>\mathbf{F} + \rho \mathbf{g}</math> of the internal stresses and the force of gravity (<math>\rho \mathbf{g}</math> per unit volume) must vanish; <math>\rho</math> is the density† and <math>\mathbf{g}</math> the gravitational acceleration vector, directed vertically downwards. In this case the equations of equilibrium are</p>
+</div>
+<div data-bbox="414 537 884 554" data-label="Equation-Block">
+<math display="block">\partial \sigma_{ik} / \partial x_k + \rho g_i = 0. \quad (2.8)</math>
+</div>
+<div data-bbox="118 561 884 665" data-label="Text">
+<p>The external forces applied to the surface of the body (which are the usual cause of deformation) appear in the boundary conditions on the equations of equilibrium. Let <math>\mathbf{P}</math> be the external force on unit area of the surface of the body, so that a force <math>\mathbf{P} df</math> acts on a surface element <math>df</math>. In equilibrium, this must be balanced by the force <math>-\sigma_{ik} df_k</math> of the internal stresses acting on that element. Thus we must have <math>P_i df - \sigma_{ik} df_k = 0</math>. Writing <math>df_k = n_k df</math>, where <math>\mathbf{n}</math> is a unit vector along the outward normal to the surface, we find</p>
+</div>
+<div data-bbox="450 673 884 690" data-label="Equation-Block">
+<math display="block">\sigma_{ik} n_k = P_i. \quad (2.9)</math>
+</div>
+<div data-bbox="118 697 884 731" data-label="Text">
+<p>This is the condition which must be satisfied at every point on the surface of a body in equilibrium.</p>
+</div>
+<div data-bbox="118 731 884 766" data-label="Text">
+<p>We shall derive also a formula giving the mean value of the stress tensor in a deformed body. To do so, we multiply equation (2.7) by <math>x_k</math> and integrate over the whole volume:</p>
+</div>
+<div data-bbox="298 771 702 811" data-label="Equation-Block">
+<math display="block">\int \frac{\partial \sigma_{il}}{\partial x_l} x_k dV = \int \frac{\partial (\sigma_{il} x_k)}{\partial x_l} dV - \int \sigma_{il} \frac{\partial x_k}{\partial x_l} dV = 0.</math>
+</div>
+<div data-bbox="118 817 884 854" data-label="Text">
+<p>The first integral on the right is transformed into a surface integral; in the second integral we put <math>\partial x_k / \partial x_l = \delta_{kl}</math>. The result is <math>\oint \sigma_{il} x_k df_l - \int \sigma_{ik} dV = 0</math>. Substituting (2.9) in the first</p>
+</div>
+<div data-bbox="118 879 884 909" data-label="Footnote">
+<p>† Strictly speaking, the density of a body changes when it is deformed. An allowance for this change, however, involves higher-order quantities in the case of small deformations, and is therefore unimportant.</p>
+</div>

@@ -1,0 +1,145 @@
+% Source PDF 171
+Let us now turn to the second type of shear oscillations with the condition $\mu \ll 1$, the slow director oscillations that are specific to nematics. In these, the order of magnitude of the alternating part of the director is determined by the balance between the derivative $\partial \delta n / \partial t$ on the left of (43.6) and the term $\mathbf{h}/\gamma$ on the right: $\omega \delta n \sim h/\gamma$, and, since $h \sim K k^2 \delta n$, the dispersion relation for these oscillations is qualitatively
+\[i\omega \sim K k^2/\gamma.\tag{43.11}\]
+Evidently, the derivative $\rho \partial \mathbf{v} / \partial t \sim \rho v \omega$ on the left of (43.5) is then small compared with the terms $\partial_k \sigma_{ik}' \sim \eta v k^2$ on the right, and may therefore be omitted. The equation
+\[-\partial_i \delta p + \frac{1}{2} (n_{0i} \partial_k h_k - n_{0k} \partial_k h_i) - \frac{1}{2} \lambda (n_{0k} \partial_k h_k + n_{0k} \partial_k h_i) + \partial_k \sigma_{ik}' = 0\tag{43.12}\]
+gives the relation between the velocity and director oscillations, and the dispersion relation so then found from (43.6); see Problem 3.
+
+Note that the ratio of the frequencies (43.11) and (43.8) is $\omega_s/\omega_f \sim \mu$. Thus, for a given $k$, $\omega_s$ is much less than $\omega_f$, and this is the reason for calling the oscillations slow and fast respectively.
+
+Lastly, the temperature oscillations in a nematic medium at rest differ from the corresponding ones in an ordinary liquid only by the anisotropy in the dispersion relation, which is similar to (43.3); see Problem 4.
+
+\problems
+
+\problem Determine the absorption coefficient of sound in a nematic medium.
+
+\solution The absorption coefficient is calculated as the ratio
+\[\Gamma = \bar{R}/c\rho v^2\]
+(see \S{}35); the dissipative function is given by (42.5), in which the term $\mathbf{h}^2/\gamma$ may be omitted: as already mentioned, the molecular field $h \propto k^2$, and therefore $h^2/\gamma \propto k^4$, whereas the other terms in $R$ are proportional to $k^2$, a lower power of the wave number. A simple calculation gives\fn{Here we denote this quantity by $\Gamma$ to avoid confusion with the dissipative coefficient $\gamma$.}
+\[\Gamma = \frac{\omega^2}{2\rho c^3} \left\{ (\eta_1 + \eta_2) + 2(\eta_3 + \eta_4 - \eta_1 - \eta_2) \cos^2 \theta + (\eta_1 + \eta_2 + \eta_5 - 2\eta_3 - 2\eta_4) \cos^4 \theta + [\kappa_\perp + (\kappa_\parallel - \kappa_\perp) \cos^2 \theta] \left( \frac{1}{c_v} - \frac{1}{c_p} \right) \right\},\]
+where $\theta$ is the angle between $\mathbf{k}$ (and therefore $\mathbf{v}$) and $\mathbf{n}$. The calculation of the thermal-conduction part of the absorption is entirely analogous to the similar one for an ordinary liquid (FM, \S{}79); $c_p$ and $c_v$ are the specific heats per unit mass of material.
+
+\problem Find the dispersion relation for fast shear oscillations.
+
+\solution For a plane wave, with $\mathbf{v} \propto \exp(i\mathbf{k} \cdot \mathbf{r} - i\omega t)$, (43.9) becomes
+\[-i\rho\omega v_i = -i\kappa_\perp \delta p + i\kappa_k \sigma_{ik}'.\]
+For an incompressible nematic, the viscous stress tensor is given by (42.7), and a simple calculation (using the fact that $\mathbf{v}$ is transverse, $\mathbf{v} \cdot \mathbf{k} = 0$) brings the equation to the form \S{}
+\[i\rho\omega \mathbf{v} = i\mathbf{k}\delta p + a_1 k^2 \mathbf{v} + a_2 k^2 \mathbf{n}(\mathbf{n} \cdot \mathbf{v}) + a_3 k\mathbf{k}(\mathbf{n} \cdot \mathbf{v}),\tag{1}\]
+where
+\[\begin{aligned} a_1 &= \eta_1 + \frac{1}{2} (\eta_3 - 2\eta_1) \cos^2 \theta, \\
+a_2 &= \frac{1}{2} (\eta_3 - 2\eta_1) + (\eta_2 + \eta_1 - 2\eta_3) \cos^2 \theta, \\
+a_3 &= \frac{1}{2} (\eta_3 - 2\eta_1) \cos \theta, \end{aligned}\]\fn{In calculating the quadratic terms, all oscillatory quantities must of course be written as real, their dependence on $t$ and $\mathbf{r}$ being given by factors $\cos(\mathbf{k} \cdot \mathbf{r} - \omega t)$. \S{} To simplify the formulae, the suffix 0 is omitted from $\mathbf{n}$}
+
+% Source PDF 172
+with $\theta$ the angle between $\mathbf{k}$ and $\mathbf{n}$. Multiplying (1) by $\mathbf{k}$, we get an expression for the pressure oscillations in terms of the velocity oscillations:
+\[\delta p = ik(\mathbf{n} \cdot \mathbf{v})(a_3 + a_2 \cos \theta).\tag{2}\]
+The required dispersion relation is given by the transverse components of (1). Multiplying this by $\mathbf{n} \times \mathbf{k}$, we get
+\[\begin{aligned} i\omega_{\perp} &= k^2 a_1 (\theta) / \rho \\
+&= k^2 (\eta_1 \sin^2 \theta + \frac{1}{2} \eta_3 \cos^2 \theta) / \rho, \end{aligned}\]
+corresponding to oscillations of $\mathbf{v}$ at right angles to the plane through $\mathbf{k}$ and $\mathbf{n}$. The dispersion relation for oscillations polarized in this plane is found by multiplying (1) by $\mathbf{n}$ and eliminating $\delta p$ by means of (2):
+\[\begin{aligned} i\omega_{\parallel} &= k^2 \{ a_1 (\theta) + \sin^2 \theta a_2 (\theta) \} / \rho \\
+&= k^2 \{ \frac{1}{2} (\eta_1 + \eta_2) \sin^2 2\theta + \frac{1}{2} \eta_3 \cos^2 2\theta \} / \rho, \end{aligned}\]
+where $\tilde{\eta}_2$ is as in (42.7).
+
+Both dispersion relations agree, of course, with the qualitative estimate (43.8).
+
+\problem Find the dispersion relation for slow shear oscillations.
+
+\solution For a plane wave, $\delta \mathbf{n} \propto \exp(i\mathbf{k} \cdot \mathbf{r} - i\omega t)$, the linearized molecular field is
+\[\begin{aligned} \mathbf{h} &= \mathbf{H} - \mathbf{n}(\mathbf{n} \cdot \mathbf{H}) \\
+&= -K_1 \{ \mathbf{k} - \mathbf{n}(\mathbf{n} \cdot \mathbf{k}) \} \mathbf{k} \cdot \delta \mathbf{n} - K_2 \mathbf{v}(\mathbf{v} \cdot \delta \mathbf{n}) - K_3 (\mathbf{k} \cdot \mathbf{n})^2 \delta \mathbf{n}, \end{aligned}\]
+where $\mathbf{v} = \mathbf{n} \times \mathbf{k}$ and $\mathbf{v}^2 = k^2 \sin^2 \theta$. Equation (43.12), with $\sigma_{ik}'$ from (42.7), becomes
+\[\begin{aligned} -i\mathbf{k}\delta p - a_1 k^2 \mathbf{v} - a_2 k^2 \mathbf{n}(\mathbf{n} \cdot \mathbf{v}) - a_3 k \mathbf{k}(\mathbf{n} \cdot \mathbf{v}) + \\
++ \frac{1}{2} i(1 - \lambda) \mathbf{n}(\mathbf{h} \cdot \mathbf{k}) - \frac{1}{2} i(1 + \lambda) \mathbf{h}(\mathbf{n} \cdot \mathbf{k}) = 0; \end{aligned}\tag{1}\]
+the functions $a_1(\theta)$ and $a_2(\theta)$ have been found in Problem 2. Multiplying this by $\mathbf{v}$, we find the relation between the oscillations of $\mathbf{v}$ and $\delta \mathbf{n}$ polarized perpendicularly to the plane of $\mathbf{k}$ and $\mathbf{n}$:
+\[a_1(\mathbf{v} \cdot \mathbf{v}) = -i \frac{1 + \lambda}{2k^2} (\mathbf{n} \cdot \mathbf{k}) (\mathbf{h} \cdot \mathbf{v}) = \frac{1}{2} i(1 + \lambda) (\mathbf{n} \cdot \mathbf{k}) K_{\perp}(\mathbf{v} \cdot \delta \mathbf{n}),\tag{2}\]
+where
+\[K_{\perp} = K_2 \sin^2 \theta + K_3 \cos^2 \theta.\]
+Equation (43.6) multiplied by $\mathbf{v}$ is
+\[-i\omega(\mathbf{v} \cdot \delta \mathbf{n}) = \frac{1}{2} i(1 + \lambda) (\mathbf{n} \cdot \mathbf{k}) (\mathbf{v} \cdot \mathbf{v}) - k^2 K_{\perp}(\mathbf{v} \cdot \delta \mathbf{n}) / \gamma.\]
+Eliminating $(\mathbf{v} \cdot \mathbf{v})$ by means of (2), we find the dispersion relation for oscillations polarized perpendicularly to the plane of $\mathbf{k}$ and $\mathbf{n}$:
+\[\omega_{\perp} = k^2 K_{\perp} \left\{ \frac{1}{\gamma} + \frac{(1 + \lambda)^2 \cos^2 \theta}{4a_1} \right\}.\]
+To find the dispersion relation for oscillations polarized in the plane of $\mathbf{k}$ and $\mathbf{n}$, we take the component of (1) in the direction perpendicular to $\mathbf{k}$ in that plane, and multiply by $\mathbf{n}$, obtaining
+\[(\mathbf{n} \cdot \mathbf{v})(a_1 + a_2 \sin^2 \theta) = -\frac{1}{2} i(1 + \lambda \cos 2\theta) K_{\perp}(\mathbf{k} \cdot \delta \mathbf{n}),\]
+where
+\[K_{\perp} = K_1 \sin^2 \theta + K_3 \cos^2 \theta.\]
+Similar operations on (43.6) give
+\[i\omega(\mathbf{k} \cdot \delta \mathbf{n}) = \frac{1}{2} ik^2(1 + \lambda \cos 2\theta) (\mathbf{n} \cdot \mathbf{v}) + k^2 K_{\perp}(\mathbf{k} \cdot \delta \mathbf{n}) / \gamma.\]
+Elimination of $\mathbf{n} \cdot \mathbf{v}$ from these two equations gives the dispersion relation
+\[i\omega_{\parallel} = k^2 K_{\parallel} \left\{ \frac{1}{\gamma} + \frac{(1 + \lambda \cos 2\theta)^2}{4(a_1 + a_2 \sin^2 \theta)} \right\}.\]
+Both relations are in agreement with the qualitative estimate (43.11).\fn{When $k$ is real, the real quantity $i\omega$ must be positive, and the oscillations are damped in the course of time, not spontaneo}
+
+\problem Find the dispersion relation for temperature oscillations in a nematic at rest.
+
+% Source PDF 173
+\solution The transformation of (41.8) for an incompressible nematic is made in exactly the same way as for an ordinary liquid (see \emph{FM}, \S{}50), and the result is
+\[\partial T / \partial t = \chi_{ik} \partial_i \partial_k T,\]
+\[\chi_{ik} = \kappa_{ik} / \rho c_p = \chi_{\parallel} n_i n_k + \chi_{\perp} (\delta_{ik} - n_i n_k),\]
+with $\kappa_{ik}$ from (41.10). For oscillations with $\delta T \propto \exp(ik \cdot r - i\omega t)$, we find the dispersion relation
+\[i\omega = k^2 (\chi_{\parallel} \cos^2 \theta + \chi_{\perp} \sin^2 \theta).\]
+\section{Mechanics of cholesterics}
+
+\emph{Cholesteric liquid crystals or cholesterics} differ from nematics in that there is no centre of inversion among their symmetry elements. The directions $\mathbf{n}$ and $-\mathbf{n}$ of the director remain equivalent; see \emph{SP 1}, \S{}140.
+
+The absence of a centre of symmetry has the result that the free energy of a deformation may contain a term linear in the derivatives---the pseudoscalar $\mathbf{n} \cdot \curl  \mathbf{n}$. The general form of the free energy may be written as
+\[F_d = \frac{1}{2} K_1 (\text{div } \mathbf{n})^2 + \frac{1}{2} K_2 (\mathbf{n} \cdot \curl  \mathbf{n} + q)^2 + \frac{1}{2} K_3 (\mathbf{n} \times \curl  \mathbf{n})^2,\tag{44.1}\]
+where $q$ is a parameter having the dimensions of reciprocal length. This difference causes a fundamental change in the nature of the equilibrium state of the medium (in the absence of external interactions): it is no longer uniform in space ($\mathbf{n} = \text{constant}$) as in nematics.
+
+The equilibrium state of a cholesteric corresponds to a distribution of directions of $\mathbf{n}$ for which
+\[\text{div } \mathbf{n} = 0, \quad \mathbf{n} \cdot \curl  \mathbf{n} = -q, \quad \mathbf{n} \times \curl  \mathbf{n} = 0;\tag{44.2}\]
+the free energy (44.1) then has its minimum value of zero. The solution of these equations is
+\[n_x = \cos qz, \quad n_y = \sin qz, \quad n_z = 0.\tag{44.3}\]
+This \emph{helicoidal} structure can be regarded as the result of twisting about the z-axis a nematic medium originally oriented with $\mathbf{n} = \text{constant}$ in one direction in the xy-plane. The orientational symmetry of a cholesteric is periodic in one direction in space (the z-axis). The vector $\mathbf{n}$ returns to its previous value after every interval $2\pi/q$ in the z-direction; since $\mathbf{n}$ and $-\mathbf{n}$ have equivalent directions, however, the true period of repetition of the structure is half this, or $\pi/q$. Of course, the macroscopic description of the helicoidal structure of a cholesteric by the equations (44.3) is meaningful only if the pitch of the structure is much greater than molecular dimensions. In actual cholesterics this condition is satisfied ($\pi/q \sim 10^{-5}$ cm).
+
+In deriving the equations of equilibrium and motion of nematics, no use was made of their possession of a centre of inversion. The same general equations are therefore valid for cholesterics. There are, however, a number of differences. First, there is a change in the expression for $F_d$ with which the molecular field $\mathbf{h}$ is to be calculated from the definition (37.5). Next, the presence of a term in the free energy that is linear in the derivatives causes a difference between the isothermal and adiabatic values of $K_2$; cf.~the end of \S{}37. In the hydrodynamic equations as formulated in \S{}\S{}41 and 42, the basic thermodynamic variables are the density and entropy. Accordingly, the adiabatic elastic moduli (as functions of $\rho$ and $S$) are to be used.
+
+Lastly, there is a substantial change in the hydrodynamic equations of cholesterics, as compared with those for nematics, in that further terms appear in the dissipative parts of
+
+% Source PDF 174
+the equations, namely in the stress tensor $\sigma_{ik}'$, the heat flux $\mathbf{q}$, and the quantity $\mathbf{N}$ on the right of (41.3) (F. M. Leslie 1968):
+\[\left. \begin{aligned} \sigma_{ik}' &= (\sigma_{ik}')_{\text{nem}} + \mu(n_i e_{klm} + n_k e_{ilm}) n_m \partial_l T, \\
+N_i &= (N_i)_{\text{nem}} + \nu e_{ikl} n_k \partial_l T, \\
+q_l &= (q_l)_{\text{nem}} + \nu_l e_{lki} n_k h_i + \mu_1 (e_{lmi} n_k + e_{lmk} n_i) n_m v_{ik}; \end{aligned} \right\}\tag{44.4}\]
+the terms with the suffix \emph{nem} denote the expressions given by the hydrodynamics of nematics. The additional terms in these relations are a pseudotensor and pseudovectors, not a true tensor and vectors. This removes the symmetry under spatial inversion, and for that reason the terms do not appear in nematic hydrodynamics. Note that the construction of similar terms that are true tensors or vectors is not possible, owing to the requirement that the equations are invariant under a change in the sign of $\mathbf{n}$. For example, a term in $\sigma_{ik}$ having the form constant $\times (n_i \partial_k T + n_k \partial_i T)$ or a term in $\mathbf{q}$ having the form constant $\times \mathbf{h}$ would change sign with $\mathbf{n}$, whereas the stress tensor and the heat flux must be invariant under this transformation. Similarly, a term constant $\times \nabla T$ in $\mathbf{N}$ is impossible, since it is invariant under a change in the sign of $\mathbf{n}$, whereas $\mathbf{N}$ (which determines the derivative $d\mathbf{n}/dt$) would have to change sign.
+
+The coefficients in (44.4) are connected by relations which follow from Onsager's principle. In applying this principle (cf.~\S{}42), we choose as the $\dot{x}_a$ (the thermodynamic fluxes) the quantities $\sigma_{ik}'$, $q_i$ and $N_i$. The form of the dissipative function (41.21), or more precisely that of $2R/T$, which determines the increase of entropy, shows that the corresponding thermodynamic forces $X_a$ are the quantities $-v_{ik}/T$, $\partial_i T/T^2$ and $-h_i/T$. It must also be noted that the $\sigma_{ik}'$ are even and the $q_i$ and $N_i$ odd under time reversal, as is seen from their positions in (41.3), (41.7) and (41.8). If the $x_a$ and $x_b$ have the same parity under this transformation, then the corresponding kinetic coefficients are related by $\gamma_{ab} = \gamma_{ba}$; if they have opposite parities, then $\gamma_{ab} = -\gamma_{ba}$. Now, comparing the cross coefficients in (44.4),\fn{When comparing, note carefully the order of suffixes in the factor $e_{ik}$.} we find
+\[v_1 = vT, \quad \mu_1 = \mu T.\]
+We can thus write (44.4) in the final form
+\[\begin{aligned} \sigma_{ik}' &= (\sigma_{ik}')_{\text{nem}} - \mu[n_i(\mathbf{n} \times \nabla T)_k + n_k(\mathbf{n} \times \nabla T)_i], \\
+\mathbf{N} &= \mathbf{N}_{\text{nem}} + \nu \mathbf{n} \times \nabla T, \\
+\mathbf{q} &= \mathbf{q}_{\text{nem}} + \nu T \mathbf{n} \times \mathbf{h} + 2\mu T \mathbf{n} \times (v\mathbf{n}), \end{aligned}\tag{44.5}\]
+where $(v\mathbf{n})$ denotes the vector with components $v_{ik} n_k$.
+
+In the mechanics of cholesterics, there is thus a dependence of the stress tensor and the vector $\mathbf{N}$ on the temperature gradient.\fn{The presence of terms containing the gradient of a second independent thermodynamic quantity, such as the pressure, among the dissipative terms in the equations of motion is forbidden (F.M. \S{}49) by the law of increase of entropy. The presence of such terms would lead to terms in the dissipative function which contain the products $\nabla p \cdot \nabla T$} The form of this dependence (the vector product $\mathbf{n} \times \nabla T$) signifies that the temperature gradient gives rise to twisting moments acting on the director and on the mass of the liquid. The molecular field which accompanies a rotation of the director relative to the liquid, and the liquid velocity gradients, cause heat fluxes.
+
+% Source PDF 175
+One hydrodynamic effect peculiar to cholesterics may be illustratively described as the percolation of a liquid through a helicoidal structure at rest (W. Helfrich 1972). It is as follows.
+
+Let us imagine a cholesteric medium whose helicoidal structure is fixed in space, for example by some form of adhesion to the boundary walls of the medium. We shall show that there can then exist a uniform flow of the liquid along the axis of the structure (the z-axis).
+
+Since the structure (44.3) corresponds to the equilibrium state of the medium, it makes the molecular field zero: $\mathbf{h} = 0$. The presence of the percolating flux causes some distortion of the structure and accordingly a small molecular field (together with the flow velocity $v$). This field can be determined from the equation of motion (41.3) of the director. Since the field $\mathbf{n}(\mathbf{r})$ is at rest in the zero-order approximation with respect to the velocity, $\partial\mathbf{n}/\partial t = 0$, and, since the liquid flow is assumed uniform ($v_z = v = \text{constant}$), $v_{ik} = \Omega_{ik} = 0$. The equation thus becomes
+\[(\mathbf{v} \cdot \nabla)\mathbf{n} = v d\mathbf{n}/dz = \mathbf{h}/\gamma.\]
+With $\mathbf{n}(z)$ from (44.3), we then find
+\[\mathbf{h} = \gamma v \mathbf{q} \times \mathbf{n},\tag{44.6}\]
+where the vector $\mathbf{q}$, with magnitude $q$, is in the z-direction. Under the conditions considered, the expression (41.21) for the dissipative function becomes $2R = \mathbf{h}^2/\gamma$ and, with $\mathbf{h}$ from (44.6),
+\[2R = \gamma v^2 q^2.\tag{44.7}\]
+This gives the energy dissipated per unit time and per unit volume of the liquid. In steady motion, it is balanced by the work done by the external sources that maintain the pressure gradient $p' \equiv dp/dz$ acting along the z-axis. The body force density in the medium is given by just the gradient $-\nabla p$; the work done by these forces per unit time and per unit volume is $-p'v$, and on equating this to $2R$, we find the percolation velocity
+\[v = |p'|/\gamma q^2.\tag{44.8}\]
+The director $\mathbf{n}$ rotates with angular velocity $vq$ relative to a liquid particle percolating through the helicoidal structure. This rotation is accompanied by "friction" described by the coefficient $\gamma$, which determines the velocity of the flow.
+
+Under actual conditions, the velocity cannot be constant over the whole width of the flow: it must be zero at the walls of the containing tube. The velocity decreases in a layer having a thickness $\delta$. Now the only parameter of length for the motion in question is $1/q$. If we suppose that all the viscosity coefficients of a cholesteric are of the same order of magnitude, there are also no dimensionless parameters other than $\sim 1$. Under these conditions, evidently only $\delta \sim 1/q$ is possible. Thus, for flow in a tube whose radius is much greater than $1/q$, (44.8) is valid everywhere except in a very thin layer at the wall, with thickness of the order of the pitch of the helicoidal structure.
+
+\section{Elastic properties of smectics}
+
+According to the accepted terminology, \emph{smectic liquid crystals} or \emph{smectics} comprise anisotropic liquids with various layer structures. At least some of these have a microscopic molecular density function that depends on only one coordinate (z, say) and is periodic in
+
+% Source PDF 176
+that coordinate: $\rho = \rho(z)$. It may be recalled (see SP 1, \S{}128) that the density function determines the probability distribution of various positions of particles in the body; in this case, such positions can be treated as a whole, that is, $\rho dV$ is the probability for the centre of mass of an individual molecule to be in the volume $dV$. A body with density function $\rho(z)$ may be regarded as consisting of equidistant plane layers with free relative movement. In each layer, the molecular centres of mass are arranged randomly, and in this sense each is a two-dimensional liquid, but the liquid layers may be either isotropic or not. This difference may be due to the nature of the ordered orientation of molecules in the layers. In the simplest case, the anisotropy of the orientation distribution is specified only by the direction of $\mathbf{n}$, say the direction of the longest axis of the molecule. If this direction is at right angles to the plane of the layers, then the latter are isotropic, so that the $z$-axis is an axis of symmetry in the body; this appears to be the structure of what are called \emph{smectics A}. If the direction of $\mathbf{n}$ is oblique to the $xy$-plane, that plane contains a preferred direction, and there is no axial symmetry; this appears to be the structure of what are called \emph{smectics C}.
+
+In the following, we shall discuss only the simpler \emph{smectics A}, and call them just ``\emph{smectics}''. In all known \emph{smectics A}, as well as the axial symmetry about the $z$-axis, there is equivalence of the two directions of the $z$-axis. If the \emph{smectic} has also a centre of inversion, its macroscopic symmetry (the point symmetry group) is the same as in nematics; the microscopic symmetry, and therefore the mechanical properties, are of course quite different.
+
+There is a very important reservation concerning what has been said so far. The existence of a structure in which the density varies within the body presupposes that the displacements caused in small regions of the body by the thermal fluctuations are sufficiently small. However, for a structure with $\rho = \rho(z)$ these fluctuational displacements increase without limit as the body becomes larger; see SP 1, \S{}137. Strictly speaking, this means that there cannot exist a one-dimensional periodic structure in an infinite medium. In practice, however, this statement has only a highly conventional significance, because the fluctuations increase only slowly (logarithmically) as the body becomes larger. Estimates using typical values for the material constants show that the one-dimensional periodic structure could be lost only for enormous sizes impossible in practice, and so the $\rho(z)$ structure is feasible in any realistic problem.
+
+It should be emphasized, at the same time, that the medium does not become an ordinary liquid when the $\rho(z)$ structure is disturbed by fluctuations and $\rho = \text{constant}$. The fundamental difference from a liquid lies in the properties of the density fluctuation correlation function between different points, $\langle \delta\rho(\mathbf{r}_1) \delta\rho(\mathbf{r}_2) \rangle$. In an ordinary liquid, this function is isotropic, and decreases exponentially as $r = |\mathbf{r}_2 - \mathbf{r}_1| \rightarrow \infty$; see SP 1, \S{}116. In a system with $\rho = \rho(z)$, the correlation function remains anisotropic, and as $r \rightarrow \infty$ it decreases only slowly, as a power function, and more slowly as the temperature falls; see SP 1, \S{}138.
+
+In going on to construct a mechanics of \emph{smectics}, we have to begin by finding an expression for the deformation free energy density. Because of the microscopic homogeneit

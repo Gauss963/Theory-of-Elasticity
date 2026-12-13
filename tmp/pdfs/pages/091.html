@@ -1,0 +1,72 @@
+<div data-bbox="115 67 143 83" data-label="Page-Header">88</div>
+<div data-bbox="434 65 561 81" data-label="Page-Header">Elastic Waves</div>
+<div data-bbox="843 65 882 81" data-label="Page-Header">§22</div>
+<div data-bbox="115 92 587 109" data-label="Text">
+<p>(the equation for <math>u_z</math> is the same as that for <math>u_y</math>); here†</p>
+</div>
+<div data-bbox="287 114 882 154" data-label="Equation-Block">
+<math display="block">c_l = \sqrt{\frac{E(1-\sigma)}{\rho(1+\sigma)(1-2\sigma)}}, \quad c_l = \sqrt{\frac{E}{2\rho(1+\sigma)}}. \quad (22.4)</math>
+</div>
+<div data-bbox="115 162 882 214" data-label="Text">
+<p>Equations (22.3) are ordinary wave equations in one dimension, and the quantities <math>c_l</math> and <math>c_l</math> which appear in them are the velocities of propagation of the wave. We see that the velocity of propagation for the component <math>u_x</math> is different from that for <math>u_y</math> and <math>u_z</math>.</p>
+</div>
+<div data-bbox="115 213 882 316" data-label="Text">
+<p>Thus an elastic wave is essentially two waves propagated independently. In one (<math>u_x</math>) the displacement is in the direction of propagation; this is called the <i>longitudinal wave</i>, and is propagated with velocity <math>c_l</math>. In the other wave (<math>u_y</math>, <math>u_z</math>) the displacement is in a plane perpendicular to the direction of propagation; this is called the <i>transverse wave</i>, and is propagated with velocity <math>c_l</math>. It is seen from (22.4) that the velocity of longitudinal waves is always greater than that of transverse waves: we always have†</p>
+</div>
+<div data-bbox="431 321 882 342" data-label="Equation-Block">
+<math display="block">c_l &gt; \sqrt{(4/3)c_l}. \quad (22.5)</math>
+</div>
+<div data-bbox="115 350 882 367" data-label="Text">
+<p>The velocities <math>c_l</math> and <math>c_l</math> are often called the <i>longitudinal and transverse velocities of sound</i>.</p>
+</div>
+<div data-bbox="115 366 882 470" data-label="Text">
+<p>We know that the volume change in a deformation is given by the sum of the diagonal terms in the strain tensor, i.e. by <math>u_{ii} \equiv \text{div } \mathbf{u}</math>. In the transverse wave there is no component <math>u_x</math>, and, since the other components do not depend on <math>y</math> or <math>z</math>, <math>\text{div } \mathbf{u} = 0</math> for such a wave. Thus transverse waves do not involve any change in volume of the parts of the body. For longitudinal waves, however, <math>\text{div } \mathbf{u} \neq 0</math>, and these waves involve compressions and expansions in the body.</p>
+</div>
+<div data-bbox="115 469 882 521" data-label="Text">
+<p>The separation of the wave into two parts propagated independently with different velocities can also be effected in the general case of an arbitrary (not plane) elastic wave in an infinite medium. We rewrite equation (22.2) in terms of the velocities <math>c_l</math> and <math>c_l</math>:</p>
+</div>
+<div data-bbox="355 527 882 546" data-label="Equation-Block">
+<math display="block">\mathbf{u} = c_l^2 \Delta \mathbf{u} + (c_l^2 - c_l^2) \mathbf{grad } \text{div } \mathbf{u}. \quad (22.6)</math>
+</div>
+<div data-bbox="115 554 616 572" data-label="Text">
+<p>We then represent the vector <math>\mathbf{u}</math> as the sum of two parts:</p>
+</div>
+<div data-bbox="449 580 882 597" data-label="Equation-Block">
+<math display="block">\mathbf{u} = \mathbf{u}_l + \mathbf{u}_t, \quad (22.7)</math>
+</div>
+<div data-bbox="115 597 312 613" data-label="Text">
+<p>of which one satisfies</p>
+</div>
+<div data-bbox="455 613 882 631" data-label="Equation-Block">
+<math display="block">\text{div } \mathbf{u}_l = 0 \quad (22.8)</math>
+</div>
+<div data-bbox="115 631 316 647" data-label="Text">
+<p>and the other satisfies</p>
+</div>
+<div data-bbox="449 647 882 665" data-label="Equation-Block">
+<math display="block">\text{curl } \mathbf{u}_l = 0. \quad (22.9)</math>
+</div>
+<div data-bbox="115 673 882 708" data-label="Text">
+<p>We know from vector analysis that this representation (i.e. the expression of a vector as the sum of the curl of a vector and the gradient of a scalar) is always possible.</p>
+</div>
+<div data-bbox="138 707 523 725" data-label="Text">
+<p>Substituting <math>\mathbf{u} = \mathbf{u}_l + \mathbf{u}_t</math> in (22.6), we obtain</p>
+</div>
+<div data-bbox="301 731 882 750" data-label="Equation-Block">
+<math display="block">\mathbf{u}_l + \mathbf{u}_t = c_l^2 \Delta (\mathbf{u}_l + \mathbf{u}_t) + (c_l^2 - c_l^2) \mathbf{grad } \text{div } \mathbf{u}_l. \quad (22.10)</math>
+</div>
+<div data-bbox="115 757 710 775" data-label="Text">
+<p>We take the divergence of both sides. Since <math>\text{div } \mathbf{u}_l = 0</math>, the result is</p>
+</div>
+<div data-bbox="327 782 673 801" data-label="Equation-Block">
+<math display="block">\text{div } \mathbf{u}_l = c_l^2 \Delta \text{div } \mathbf{u}_l + (c_l^2 - c_l^2) \Delta \text{div } \mathbf{u}_l,</math>
+</div>
+<div data-bbox="115 808 884 827" data-label="Text">
+<p>or <math>\text{div}(\mathbf{u}_l - c_l^2 \Delta \mathbf{u}_l) = 0</math>. The curl of the expression in parentheses is also zero, by (22.9). If</p>
+</div>
+<div data-bbox="115 867 882 897" data-label="Footnote">
+<p>† We may give also expressions for <math>c_l</math> and <math>c_l</math> in terms of the moduli of compression and rigidity and the Lamé coefficients: <math>c_l = \sqrt{\{(3K + 4\mu)/3\rho\}} = \sqrt{\{(\lambda + 2\mu)/\rho\}}</math>, <math>c_l = \sqrt{(\mu/\rho)}</math>.</p>
+</div>
+<div data-bbox="135 892 882 910" data-label="Footnote">
+<p>‡ Since <math>\sigma</math> actually varies only between 0 and <math>\frac{1}{2}</math> (see the second footnote to §5), we always have <math>c_l &gt; \sqrt{2c_l}</math>.</p>
+</div>

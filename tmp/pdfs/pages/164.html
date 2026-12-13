@@ -1,0 +1,66 @@
+<div data-bbox="123 65 157 82" data-label="Page-Header">
+<p>§41</p>
+</div>
+<div data-bbox="362 65 647 82" data-label="Page-Header">
+<p><i>Equations of motion of nematics</i></p>
+</div>
+<div data-bbox="850 67 887 83" data-label="Page-Header">
+<p>161</p>
+</div>
+<div data-bbox="123 90 484 108" data-label="Text">
+<p>where <math>\mu</math> is the chemical potential.† Then</p>
+</div>
+<div data-bbox="242 114 889 154" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} (\frac{1}{2}\rho v^2 + E) = \frac{1}{2}v^2 \frac{\partial \rho}{\partial t} + \rho \mathbf{v} \cdot \frac{\partial \mathbf{v}}{\partial t} + \mu \frac{\partial \rho}{\partial t} + T \frac{\partial S}{\partial t} + \left( \frac{\partial E_d}{\partial t} \right)_{\rho, s} \quad (41.12)</math>
+</div>
+<div data-bbox="144 159 776 178" data-label="Text">
+<p>Let us consider separately the last term. With <math>\Pi_{ki}</math> from (37.6), we write</p>
+</div>
+<div data-bbox="312 185 713 294" data-label="Equation-Block">
+<math display="block">\begin{aligned} \left( \frac{\partial E_d}{\partial t} \right)_{\rho, s} &amp;= \left( \frac{\partial E_d}{\partial n_i} \right)_{\rho, s} \frac{\partial n_i}{\partial t} + \Pi_{ki} \partial_k \frac{\partial n_i}{\partial t} \\ &amp;= \left\{ \frac{\partial E_d}{\partial n_i} - \partial_k \Pi_{ki} \right\} \frac{\partial n_i}{\partial t} + \partial_k \left( \Pi_{ki} \frac{\partial n_i}{\partial t} \right) \\ &amp;= -\mathbf{h} \cdot \partial \mathbf{n} / \partial t + \partial_k (\Pi_{ki} \partial n_i / \partial t); \end{aligned}</math>
+</div>
+<div data-bbox="121 301 889 337" data-label="Text">
+<p>here we replace <math>\mathbf{H}</math> by <math>\mathbf{h}</math>, since the longitudinal part of <math>\mathbf{H}</math> disappears at once by virtue of the equation <math>\mathbf{n} \cdot \partial \mathbf{n} / \partial t = 0</math>. Substituting <math>\partial \mathbf{n} / \partial t</math> from (41.3), we write</p>
+</div>
+<div data-bbox="260 344 748 384" data-label="Equation-Block">
+<math display="block">\left( \frac{\partial E_d}{\partial t} \right)_{\rho, s} = (v_k \partial_k n_i + \Omega_{ik} n_k - \lambda v_{ik} n_k) h_i - \mathbf{N} \cdot \mathbf{h} + \operatorname{div}(\dots)</math>
+</div>
+<div data-bbox="121 392 483 409" data-label="Text">
+<p>and, separating another total divergence,</p>
+</div>
+<div data-bbox="338 416 889 455" data-label="Equation-Block">
+<math display="block">\left( \frac{\partial E_d}{\partial t} \right)_{\rho, s} = -\mathbf{G} \cdot \mathbf{v} - h^2 / \gamma + \operatorname{div}(\dots), \quad (41.13)</math>
+</div>
+<div data-bbox="121 454 179 470" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="278 471 889 490" data-label="Equation-Block">
+<math display="block">G_i = -h_k \partial_i n_k + \frac{1}{2} \partial_k (n_i h_k - n_k h_i) - \frac{1}{2} \lambda \partial_k (n_i h_k + n_k h_i). \quad (41.14)</math>
+</div>
+<div data-bbox="121 496 889 548" data-label="Text">
+<p>Here and henceforward, the total divergences are not written in full, so as to make the formulae less complicated; these terms are not important in solving the problem stated, though we shall return to them at the end of the section.</p>
+</div>
+<div data-bbox="142 548 500 565" data-label="Text">
+<p>The expression (41.14) can be written as</p>
+</div>
+<div data-bbox="398 573 889 593" data-label="Equation-Block">
+<math display="block">G_i = \partial_k \sigma_{ik}^{(r)} + (\partial_i E_d)_{\rho, s}, \quad (41.15)</math>
+</div>
+<div data-bbox="121 591 179 607" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="282 608 889 629" data-label="Equation-Block">
+<math display="block">\sigma_{ik}^{(r)} = -\Pi_{kl} \partial_i n_l - \frac{1}{2} \lambda (n_i h_k + n_k h_i) + \frac{1}{2} (n_i h_k - n_k h_i). \quad (41.16)</math>
+</div>
+<div data-bbox="121 636 534 653" data-label="Text">
+<p>The transformation makes use of the equation</p>
+</div>
+<div data-bbox="339 661 664 681" data-label="Equation-Block">
+<math display="block">(\partial_i E_d)_{\rho, s} = (\partial E_d / \partial n_k) \partial_i n_k + \Pi_{lk} \partial_i \partial_l n_k.</math>
+</div>
+<div data-bbox="121 687 889 806" data-label="Text">
+<p>The definition of the tensor <math>\sigma_{ik}^{(r)}</math> is not unique: the expression (41.15) is unchanged if we add to <math>\sigma_{ik}^{(r)}</math> any term <math>\partial_i \chi_{ilk}</math>, where <math>\chi_{ilk}</math> is any tensor antisymmetrical in the last pair of suffixes (<math>\chi_{ilk} = -\chi_{ikl}</math>). Although the tensor (41.16) is not symmetrical, it can be made so by adding a term of this form with an appropriate choice of the tensor <math>\chi_{ilk}</math>. The practical execution of this quite laborious operation will be left till the end of the section. Here, we will continue with the derivation of the equations of motion, assuming that <math>\sigma_{ik}^{(r)}</math> has already been symmetrized.</p>
+</div>
+<div data-bbox="121 827 888 907" data-label="Footnote">
+<p>† It should be emphasized that <math>E</math> relates to a specified (unit) volume; the number <math>N</math> of particles (molecules) in that volume is variable. In SP 1, the chemical potential is everywhere relative to one particle, i.e. is defined as <math>\mu = \partial E / \partial N</math>. Since <math>N = \rho/m</math>, where <math>m</math> is the mass of one molecule, the definition used here differs from that in SP 1 only by a factor <math>m</math>. To avoid misunderstanding when comparing with the thermodynamic identity (3.2a), note that <math>E</math> here is the internal energy per unit volume in the strict sense, whereas in § 3 <math>\mathcal{E}</math> was defined as the energy of the matter in unit volume of the undeformed body.</p>
+</div>

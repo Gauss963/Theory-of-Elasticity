@@ -1,0 +1,78 @@
+<div data-bbox="118 69 145 85" data-label="Page-Header">20</div>
+<div data-bbox="394 67 602 84" data-label="Page-Header">Fundamental Equations</div>
+<div data-bbox="855 66 883 83" data-label="Page-Header">§7</div>
+<div data-bbox="134 96 780 111" data-label="Text">
+<p>SOLUTION. In spherical polar coordinates, equation (7.8) for a purely radial deformation is</p>
+</div>
+<div data-bbox="385 113 612 145" data-label="Equation-Block">
+<math display="block">\frac{d}{dr} \left( \frac{1}{r^2} \frac{d(r^2 u)}{dr} \right) = \alpha \frac{1+\sigma}{3(1-\sigma)} \frac{dT}{dr}.</math>
+</div>
+<div data-bbox="118 151 713 167" data-label="Text">
+<p>The solution which is finite for <math>r = 0</math> and satisfies the condition <math>\sigma_{rr} = 0</math> for <math>r = R</math> is</p>
+</div>
+<div data-bbox="285 169 714 219" data-label="Equation-Block">
+<math display="block">u = \alpha \frac{1+\sigma}{3(1-\sigma)} \left\{ \frac{1}{r^2} \int_0^r T(r) r^2 dr + \frac{2(1-2\sigma)}{1+\sigma} \frac{r}{R^3} \int_0^R T(r) r^2 dr \right\}.</math>
+</div>
+<div data-bbox="118 223 886 265" data-label="Text">
+<p>The temperature <math>T(r)</math> is measured from the value for which the sphere, if uniformly heated, is regarded as undeformed. In the above formula the temperature in question is taken as that of the outer surface of the sphere, so that <math>T(R) = 0</math>.</p>
+</div>
+<div data-bbox="118 280 886 310" data-label="Text">
+<p>PROBLEM 7. The same as Problem 6, but for a non-uniformly heated cylinder with an axially symmetrical temperature distribution.</p>
+</div>
+<div data-bbox="137 317 574 333" data-label="Text">
+<p>SOLUTION. We similarly have in cylindrical polar coordinates</p>
+</div>
+<div data-bbox="315 335 687 385" data-label="Equation-Block">
+<math display="block">u = \alpha \frac{1+\sigma}{3(1-\sigma)} \left\{ \frac{1}{r} \int_0^r T(r) r dr + (1-2\sigma) \frac{r}{R^2} \int_0^R T(r) r dr \right\}.</math>
+</div>
+<div data-bbox="120 403 888 444" data-label="Text">
+<p>PROBLEM 8. Determine the deformation of an infinite elastic medium with a given temperature distribution <math>T(x, y, z)</math> which is such that the temperature tends to a constant value <math>T_0</math> at infinity, there being no deformation there.</p>
+</div>
+<div data-bbox="138 456 677 471" data-label="Text">
+<p>SOLUTION. Equation (7.8) has an obvious solution for which <math>\text{curl } u = 0</math> and</p>
+</div>
+<div data-bbox="358 475 647 490" data-label="Equation-Block">
+<math display="block">\text{div } u = \alpha(1+\sigma) [T(x, y, z) - T_0]/3(1-\sigma).</math>
+</div>
+<div data-bbox="122 494 889 522" data-label="Text">
+<p>The vector <math>u</math>, whose divergence is a given function defined in all space and vanishing at infinity, and whose curl is zero identically, can be written, as we know from vector analysis, in the form</p>
+</div>
+<div data-bbox="353 525 653 557" data-label="Equation-Block">
+<math display="block">u(x, y, z) = -\frac{1}{4\pi} \text{grad} \int \frac{\text{div}' u(x', y', z')}{r} dV',</math>
+</div>
+<div data-bbox="122 563 169 577" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="369 573 637 590" data-label="Equation-Block">
+<math display="block">r = \sqrt{\{(x-x')^2 + (y-y')^2 + (z-z')^2\}}.</math>
+</div>
+<div data-bbox="122 594 609 609" data-label="Text">
+<p>We therefore obtain the general solution of the problem in the form</p>
+</div>
+<div data-bbox="371 617 891 649" data-label="Equation-Block">
+<math display="block">u = -\frac{\alpha(1+\sigma)}{12\pi(1-\sigma)} \text{grad} \int \frac{T' - T_0}{r} dV', \quad (1)</math>
+</div>
+<div data-bbox="122 660 291 675" data-label="Text">
+<p>where <math>T' \equiv T(x', y', z')</math>.</p>
+</div>
+<div data-bbox="122 673 889 713" data-label="Text">
+<p>If a finite quantity of heat <math>q</math> is evolved in a very small volume at the origin, the temperature distribution can be written <math>T - T_0 = (q/C)\delta(x)\delta(y)\delta(z)</math>, where <math>C</math> is the specific heat of the medium. The integral in (1) is then <math>q/Cr</math>, and the deformation is given by</p>
+</div>
+<div data-bbox="428 718 579 747" data-label="Equation-Block">
+<math display="block">u = \frac{\alpha(1+\sigma)q}{12\pi(1-\sigma)C} \frac{r}{r^3}.</math>
+</div>
+<div data-bbox="122 759 890 787" data-label="Text">
+<p>PROBLEM 9. Derive the equations of equilibrium for an isotropic body (in the absence of body forces) in terms of the components of the stress tensor.</p>
+</div>
+<div data-bbox="140 798 668 813" data-label="Text">
+<p>SOLUTION. The required system of equations contains the three equations</p>
+</div>
+<div data-bbox="460 816 891 832" data-label="Equation-Block">
+<math display="block">\partial\sigma_{ik}/\partial x_k = 0 \quad (1)</math>
+</div>
+<div data-bbox="122 836 890 877" data-label="Text">
+<p>and also the equations resulting from the fact that the six different components of <math>u_{ik}</math> are not independent quantities. To derive these equations, we first write down the system of differential relations satisfied by the components of the tensor <math>u_{ik}</math>. It is easy to see that the quantities</p>
+</div>
+<div data-bbox="432 880 577 910" data-label="Equation-Block">
+<math display="block">u_{ik} = \frac{1}{2} \left( \frac{\partial u_i}{\partial x_k} + \frac{\partial u_k}{\partial x_i} \right)</math>
+</div>

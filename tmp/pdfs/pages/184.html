@@ -1,0 +1,66 @@
+<div data-bbox="124 67 159 84" data-label="Page-Header">
+<p>§47</p>
+</div>
+<div data-bbox="362 67 645 84" data-label="Page-Header">
+<p><i>Equations of motion of smectics</i></p>
+</div>
+<div data-bbox="853 67 890 83" data-label="Page-Header">
+<p>181</p>
+</div>
+<div data-bbox="121 93 890 126" data-label="Text">
+<p>one-dimensional lattice; it is a transport quantity, and an expression for it will be derived later.</p>
+</div>
+<div data-bbox="121 127 887 161" data-label="Text">
+<p>Lastly, the entropy equation, taking account of dissipative processes in the medium, has the form (41.8):</p>
+</div>
+<div data-bbox="378 170 890 204" data-label="Equation-Block">
+<math display="block">\frac{\partial S}{\partial t} + \operatorname{div}(S\mathbf{v} + \mathbf{q}/T) = 2R/T. \quad (47.6)</math>
+</div>
+<div data-bbox="121 207 890 258" data-label="Text">
+<p>As in §41, we calculate the time derivative of the total energy per unit volume of the medium, which appears in the energy conservation equation (41.11). The only difference is in the form of the last term in (41.12): we now have†</p>
+</div>
+<div data-bbox="278 266 890 346" data-label="Equation-Block">
+<math display="block">\begin{aligned} \left( \frac{\partial E_d}{\partial t} \right)_{\rho, s} &amp;= \left( \frac{\partial E_d}{\partial(\partial_z u)} \right)_{\rho, s} \frac{\partial}{\partial z} \frac{\partial u}{\partial t} + K_1(\Delta_{\perp} u) \left( \Delta_{\perp} \frac{\partial u}{\partial t} \right) \\ &amp;= -h \frac{\partial u}{\partial t} + \operatorname{div} \{ \dots \}; \end{aligned} \quad (47.7)</math>
+</div>
+<div data-bbox="121 357 809 375" data-label="Text">
+<p>as in §41, the total divergence terms are not written out. The notation here is</p>
+</div>
+<div data-bbox="339 382 890 461" data-label="Equation-Block">
+<math display="block">\begin{aligned} h &amp;= \frac{\partial}{\partial z} \left( \frac{\partial E_d}{\partial(\partial_z u)} \right)_{\rho, s} - K_1 \Delta_{\perp}^2 u \\ &amp;= \rho_0 B \frac{\partial^2 \mathbf{n}}{\partial z^2} + C \frac{\partial(\rho - \rho_0)}{\partial z} - K_1 \Delta_{\perp}^2 u. \end{aligned} \quad (47.8)</math>
+</div>
+<div data-bbox="121 472 890 507" data-label="Text">
+<p>If <math>h</math> is regarded as the <math>z</math>-component of a vector <math>\mathbf{h} = \mathbf{n}h</math> (where <math>\mathbf{n}</math> is a unit vector in the <math>z</math>-direction), we can easily see that this vector may be written as a divergence:</p>
+</div>
+<div data-bbox="448 515 890 533" data-label="Equation-Block">
+<math display="block">h_i = \partial_k \sigma_{ik}^{(r)}, \quad (47.9)</math>
+</div>
+<div data-bbox="121 540 609 559" data-label="Text">
+<p>where the symmetrical tensor <math>\sigma_{ik}^{(r)}</math> has the components</p>
+</div>
+<div data-bbox="237 559 890 612" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \sigma_{xx}^{(r)} = \sigma_{yy}^{(r)} &amp;= K_1 \Delta_{\perp} \partial u / \partial z, &amp; \sigma_{zz}^{(r)} = \rho_0 B \partial u / \partial z + C(\rho - \rho_0), \\ \sigma_{xz}^{(r)} = -K_1 \Delta_{\perp} \partial u / \partial x, &amp; \sigma_{yz}^{(r)} = -K_1 \Delta_{\perp} \partial u / \partial y, &amp; \sigma_{xy}^{(r)} = 0. \end{aligned} \right\} \quad (47.10)</math>
+</div>
+<div data-bbox="121 616 890 651" data-label="Text">
+<p>Substituting in (47.7) <math>\partial u / \partial t</math> from (47.5) and again separating a total divergence in one term, we can write</p>
+</div>
+<div data-bbox="317 659 687 703" data-label="Equation-Block">
+<math display="block">\begin{aligned} (\partial E_d / \partial t)_{\rho, s} &amp;= -h N - v_i \partial_k \sigma_{ik}^{(r)} + \operatorname{div} \{ \dots \} \\ &amp;= -h N + v_{ik} \sigma_{ik}^{(r)} + \operatorname{div} \{ \dots \}. \end{aligned}</math>
+</div>
+<div data-bbox="121 711 890 745" data-label="Text">
+<p>This expression differs from (41.17) only in the significance of <math>h</math> and <math>N</math>.† Proceeding as in §41, we obtain the same expression (41.21) for the dissipative function:</p>
+</div>
+<div data-bbox="364 753 890 770" data-label="Equation-Block">
+<math display="block">2R = \sigma_{ik}' v_{ik} + Nh - (1/T) \mathbf{q} \cdot \nabla T, \quad (47.11)</math>
+</div>
+<div data-bbox="121 778 556 797" data-label="Text">
+<p>where <math>\sigma_{ik}'</math> is the viscous part of the stress tensor:</p>
+</div>
+<div data-bbox="392 803 890 821" data-label="Equation-Block">
+<math display="block">\sigma_{ik} = -p \partial_{ik} + \sigma_{ik}' + \sigma_{ik}'. \quad (47.12)</math>
+</div>
+<div data-bbox="140 871 780 887" data-label="Footnote">
+<p>† Here and henceforward, we neglect the change in the elastic moduli within the medium.</p>
+</div>
+<div data-bbox="124 883 890 912" data-label="Footnote">
+<p>‡ And in the absence of the term <math>v_i(\partial_i E)_{\rho, s}</math>. Such a term would, however, occur in this case also as a third-order small quantity, negligible in comparison with the second-order ones.</p>
+</div>

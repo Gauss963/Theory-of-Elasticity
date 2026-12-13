@@ -1,0 +1,64 @@
+<div data-bbox="121 66 158 83" data-label="Page-Header">§19</div>
+<div data-bbox="344 65 663 83" data-label="Page-Header">The equations of equilibrium of rods</div>
+<div data-bbox="858 66 889 82" data-label="Page-Header">73</div>
+<div data-bbox="121 92 709 109" data-label="Text">
+<p>Multiplying by <math>dt/dl</math>, we have zero on the right-hand side, so that</p>
+</div>
+<div data-bbox="450 117 555 135" data-label="Equation-Block">
+<math display="block">d\Omega_\zeta/dl = 0,</math>
+</div>
+<div data-bbox="121 135 190 149" data-label="Text">
+<p>whence</p>
+</div>
+<div data-bbox="436 151 889 168" data-label="Equation-Block">
+<math display="block">\Omega_\zeta = \text{constant}, \quad (19.8)</math>
+</div>
+<div data-bbox="119 177 889 211" data-label="Text">
+<p>i.e. the torsion angle is constant along the rod. If no twisting moments are applied to the ends of the rod, then <math>\Omega_\zeta</math> is zero at the ends, and there is no torsion anywhere in the rod.</p>
+</div>
+<div data-bbox="142 211 818 228" data-label="Text">
+<p>For a rod with circular cross-section, we can therefore put for pure bending</p>
+</div>
+<div data-bbox="363 236 889 270" data-label="Equation-Block">
+<math display="block">M = EIt \times dt/dl = EI \frac{dr}{dl} \times \frac{d^2r}{dl^2}. \quad (19.9)</math>
+</div>
+<div data-bbox="119 281 876 299" data-label="Text">
+<p>Substituting this in (19.3), we obtain the equation for pure bending of a circular rod:</p>
+</div>
+<div data-bbox="405 306 889 340" data-label="Equation-Block">
+<math display="block">EI \frac{dr}{dl} \times \frac{d^3r}{dl^3} = F \times \frac{dr}{dl}. \quad (19.10)</math>
+</div>
+<div data-bbox="453 371 553 385" data-label="Section-Header">
+<h3>PROBLEMS</h3>
+</div>
+<div data-bbox="119 391 889 418" data-label="Text">
+<p><b>PROBLEM 1.</b> Reduce to quadratures the problem of determining the shape of a rod with circular cross-section bent in one plane by concentrated forces.</p>
+</div>
+<div data-bbox="119 422 889 500" data-label="Text">
+<p><b>SOLUTION.</b> Let us consider a portion of the rod lying between points where the forces are applied; on such a portion <math>F</math> is constant. We take the plane of the bent rod as the <math>xy</math>-plane, with the <math>y</math>-axis parallel to the force <math>F</math>, and introduce the angle <math>\theta</math> between the tangent to the rod and the <math>y</math>-axis. Then <math>dx/dl = \sin \theta</math>, <math>dy/dl = \cos \theta</math>, where <math>x, y</math> are the coordinates of a point on the rod. Expanding the vector products in (19.10), we obtain the following equation for <math>\theta</math> as a function of the arc length <math>l</math>: <math>EId^2\theta/dl^2 - F \sin \theta = 0</math>. A first integration gives <math>\frac{1}{2} EI (d\theta/dl)^2 + F \cos \theta = c_1</math>, and</p>
+</div>
+<div data-bbox="363 505 889 536" data-label="Equation-Block">
+<math display="block">l = \pm \sqrt{(\frac{1}{2} EI) \int \frac{d\theta}{\sqrt{(c_1 - F \cos \theta)}}} + c_2. \quad (1)</math>
+</div>
+<div data-bbox="119 541 691 556" data-label="Text">
+<p>The function <math>\theta(l)</math> can be obtained in terms of elliptic functions. The coordinates</p>
+</div>
+<div data-bbox="389 560 617 590" data-label="Equation-Block">
+<math display="block">x = \int \sin \theta dl, \quad y = \int \cos \theta dl</math>
+</div>
+<div data-bbox="119 591 148 604" data-label="Text">
+<p>are</p>
+</div>
+<div data-bbox="344 601 889 652" data-label="Equation-Block">
+<math display="block">\begin{aligned} x &amp;= \pm \sqrt{[2EI(c_1 - F \cos \theta)/F^2]} + \text{constant}, \\ y &amp;= \pm \sqrt{(\frac{1}{2} EI) \int \frac{\cos \theta d\theta}{\sqrt{(c_1 - F \cos \theta)}}} + \text{constant}. \end{aligned} \quad (2)</math>
+</div>
+<div data-bbox="119 657 701 673" data-label="Text">
+<p>The moment <math>M</math> (19.9) is parallel to the <math>z</math>-axis, and its magnitude is <math>M = EId\theta/dl</math>.</p>
+</div>
+<div data-bbox="119 683 889 711" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the shape of a bent rod with one end clamped and the other under a force <math>f</math> perpendicular to the original direction of the rod (Fig. 15).</p>
+</div>
+<div data-bbox="414 740 594 883" data-label="Image"><img/></div>
+<div data-bbox="474 894 534 908" data-label="Caption">
+<p>FIG. 15</p>
+</div>

@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small]
+\def\R{3.25}
+\draw[profile] (\R,0) arc(0:180:\R);
+\draw[construction] (-\R,0)--(\R,0);
+\foreach \x in {-\R,\R}{
+ \begin{scope}[shift={(\x,0)}]
+  \draw[fill=white] (-.26,-.10)--(-.26,.22)--(.26,.22)--(.26,-.1);
+  \foreach \a in {-.26,.26}\draw[fill=white,thin] (\a,-.10) circle(.073);
+  \draw[section hatch] (-.42,-.17) rectangle (.42,-.39);
+ \end{scope}}
+% Orthogonal projection of the weight onto the radius and tangent.
+\coordinate (O) at (0,0);
+\coordinate (N) at (0,\R);
+\coordinate (T) at (58:\R);
+\coordinate (P) at ($(T)+(0,-2.04)$);
+\coordinate (R) at ($(O)!(P)!(T)$);
+\coordinate (S) at ($(P)+(T)-(R)$);
+\draw[construction] (N)--(O)--(T) (R)--(P)--(S);
+\draw[load arrow] (T)--(P) node[below] {$P$};
+\draw[direction] (T)--(R) node[pos=.55,above left=1pt] {$P_r$};
+\draw[direction] (T)--(S) node[above right=1pt] {$P_\theta$};
+\draw[angle arc] (58:.63) arc(58:90:.63);
+\node[AngleInk] at (74:.97) {$\theta$};
+\end{tikzpicture}

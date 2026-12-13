@@ -1,0 +1,63 @@
+<div data-bbox="124 67 149 84" data-label="Page-Header">§9</div>
+<div data-bbox="402 67 604 84" data-label="Page-Header">Solid bodies in contact</div>
+<div data-bbox="864 69 892 84" data-label="Page-Header">31</div>
+<div data-bbox="121 93 892 127" data-label="Text">
+<p><math>h</math> is in this case the difference between the sum <math>R + R'</math> and the distance between the centres of the spheres. From (9.10) we obtain the following relation between <math>F</math> and <math>h</math>:</p>
+</div>
+<div data-bbox="374 135 892 173" data-label="Equation-Block">
+<math display="block">h = F^{2/3} \left[ D^2 \left( \frac{1}{R} + \frac{1}{R'} \right) \right]^{1/3}. \quad (9.14)</math>
+</div>
+<div data-bbox="121 181 892 233" data-label="Text">
+<p>It should be noticed that <math>h</math> is proportional to <math>F^{2/3}</math>; conversely, the force <math>F</math> varies as <math>h^{3/2}</math>. We can write down also the potential energy <math>U</math> of the spheres in contact. Since <math>-F = -\partial U / \partial h</math>, we have</p>
+</div>
+<div data-bbox="398 230 892 269" data-label="Equation-Block">
+<math display="block">U = h^{5/2} \frac{2}{5D} \sqrt{\frac{RR'}{R + R'}}. \quad (9.15)</math>
+</div>
+<div data-bbox="121 277 892 329" data-label="Text">
+<p>Finally, it may be mentioned that a relation of the form <math>h = \text{constant} \times F^{2/3}</math>, or <math>F = \text{constant} \times h^{3/2}</math>, holds not only for spheres but also for other finite bodies in contact. This is easily seen from similarity arguments. If we make the substitution</p>
+</div>
+<div data-bbox="330 335 672 353" data-label="Equation-Block">
+<math display="block">a^2 \rightarrow \alpha a^2, \quad b^2 \rightarrow \alpha b^2, \quad F \rightarrow \alpha^{3/2} F,</math>
+</div>
+<div data-bbox="121 363 892 414" data-label="Text">
+<p>where <math>\alpha</math> is an arbitrary constant, equations (9.12) remain unchanged. In equation (9.11), the right-hand side is multiplied by <math>\alpha</math>, and so <math>h</math> must be replaced by <math>\alpha h</math> if this equation is to remain unchanged. Hence it follows that <math>F</math> must be proportional to <math>h^{3/2}</math>.</p>
+</div>
+<div data-bbox="452 442 551 456" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="137 461 780 476" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the time for which two colliding elastic spheres remain in contact.</p>
+</div>
+<div data-bbox="121 480 892 546" data-label="Text">
+<p><b>SOLUTION.</b> In a system of coordinates in which the centre of mass of the two spheres is at rest, the energy before the collision is equal to the kinetic energy of the relative motion <math>\frac{1}{2}\mu v^2</math>, where <math>v</math> is the relative velocity of the colliding spheres and <math>\mu = m_1 m_2 / (m_1 + m_2)</math> their reduced mass. During the collision, the total energy is the sum of the kinetic energy, which may be written <math>\frac{1}{2}\mu h^2</math>, and the potential energy (9.15). By the law of conservation of energy we have</p>
+</div>
+<div data-bbox="342 549 660 583" data-label="Equation-Block">
+<math display="block">\mu \left( \frac{dh}{dt} \right)^2 + kh^{5/2} = \mu v^2, \quad k = \frac{4}{5D} \sqrt{\frac{RR'}{R + R'}}.</math>
+</div>
+<div data-bbox="121 589 889 617" data-label="Text">
+<p>The maximum approach <math>h_0</math> of the spheres corresponds to the time when their relative velocity <math>\dot{h} = 0</math>, and is <math>h_0 = (\mu/k)^{2/5} v^{4/5}</math>.</p>
+</div>
+<div data-bbox="137 614 761 630" data-label="Text">
+<p>The time <math>\tau</math> during which the collision takes place (i.e. <math>h</math> varies from 0 to <math>h_0</math> and back) is</p>
+</div>
+<div data-bbox="310 632 693 683" data-label="Equation-Block">
+<math display="block">\tau = 2 \int_0^{h_0} \frac{dh}{\sqrt{(v^2 - kh^{5/2}/\mu)}} = 2 \left( \frac{\mu^2}{k^2 v} \right)^{1/5} \int_0^1 \frac{dx}{\sqrt{(1 - x^{2/5})}},</math>
+</div>
+<div data-bbox="121 684 142 695" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="311 692 613 725" data-label="Equation-Block">
+<math display="block">\tau = \frac{4\sqrt{\pi}\Gamma(2/5)}{5\Gamma(9/10)} \left( \frac{\mu^2}{k^2 v} \right)^{1/5} = 2.94 \left( \frac{\mu^2}{k^2 v} \right)^{1/5}.</math>
+</div>
+<div data-bbox="121 730 892 783" data-label="Text">
+<p>By using the statical formulae obtained in the text to solve this problem, we have neglected elastic oscillations of the spheres resulting from the collision. If this is legitimate, the velocity <math>v</math> must be small compared with the velocity of sound. In practice, however, the validity of the theory is limited by the still more stringent requirement that the resulting deformations should not exceed the elastic limit of the substance.</p>
+</div>
+<div data-bbox="121 794 892 821" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the dimensions of the region of contact and the pressure distribution when two cylinders are pressed together along a generator.</p>
+</div>
+<div data-bbox="121 824 892 878" data-label="Text">
+<p><b>SOLUTION.</b> In this case the region of contact is a narrow strip along the length of the cylinders. Its width <math>2a</math> and the pressure distribution across it can be found from the formulae in the text by going to the limit <math>b/a \rightarrow \infty</math>. The pressure distribution will be of the form <math>P_x(x) = \text{constant} \times \sqrt{(1 - x^2/a^2)}</math>, where <math>x</math> is the coordinate across the strip; normalizing the pressure to give a force <math>F</math> per unit length, we obtain</p>
+</div>
+<div data-bbox="414 881 591 912" data-label="Equation-Block">
+<math display="block">P_x(x) = \frac{2F}{\pi a} \sqrt{\left(1 - \frac{x^2}{a^2}\right)}.</math>
+</div>

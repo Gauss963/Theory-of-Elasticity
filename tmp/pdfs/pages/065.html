@@ -1,0 +1,51 @@
+<div data-bbox="118 66 146 82" data-label="Page-Header">62</div>
+<div data-bbox="342 65 658 82" data-label="Page-Header">The Equilibrium of Rods and Plates</div>
+<div data-bbox="846 66 884 83" data-label="Page-Header">§16</div>
+<div data-bbox="429 94 579 203" data-label="Image"><img/></div>
+<div data-bbox="470 214 530 228" data-label="Caption">FIG. 13</div>
+<div data-bbox="118 245 884 297" data-label="Text">
+<p>one-valuedness of the displacement <math>u_z = \tau\psi(x, y)</math> as a function of the coordinates. For, since the torsion function <math>\psi(x, y)</math> is one-valued, the integral of its differential <math>d\psi</math> round a closed contour must be zero. Using the relations (16.10), we therefore have</p>
+</div>
+<div data-bbox="276 303 694 412" data-label="Equation-Block">
+<math display="block">\begin{aligned} \oint d\psi &amp;= \oint \left( \frac{\partial \psi}{\partial x} dx + \frac{\partial \psi}{\partial y} dy \right) \\ &amp;= -2 \oint \left( \frac{\partial \chi}{\partial x} dy - \frac{\partial \chi}{\partial y} dx \right) - \oint (x dy - y dx) \\ &amp;= 0, \end{aligned}</math>
+</div>
+<div data-bbox="118 415 143 429" data-label="Text">or</div>
+<div data-bbox="432 424 884 462" data-label="Equation-Block">
+<math display="block">\oint \frac{\partial \chi}{\partial n} dl = -S, \quad (16.13)</math>
+</div>
+<div data-bbox="118 470 884 521" data-label="Text">
+<p>where <math>\partial \chi / \partial n</math> is the derivative of the function <math>\chi</math> along the outward normal to the curve, and <math>S</math> the area enclosed by the curve. Applying (16.13) to each of the closed curves <math>C_1, C_2, \dots</math>, we obtain the required conditions.</p>
+</div>
+<div data-bbox="139 521 884 540" data-label="Text">
+<p>Let us determine the free energy of a rod under torsion. The energy per unit volume is</p>
+</div>
+<div data-bbox="288 546 711 566" data-label="Equation-Block">
+<math display="block">F = \frac{1}{2} \sigma_{ik} u_{ik} = \sigma_{xz} u_{xz} + \sigma_{yz} u_{yz} = (\sigma_{xz}^2 + \sigma_{yz}^2)/2\mu</math>
+</div>
+<div data-bbox="118 572 313 590" data-label="Text">
+<p>or, substituting (16.9),</p>
+</div>
+<div data-bbox="292 597 693 636" data-label="Equation-Block">
+<math display="block">F = 2\mu\tau^2 \left[ \left( \frac{\partial \chi}{\partial x} \right)^2 + \left( \frac{\partial \chi}{\partial y} \right)^2 \right] \equiv 2\mu\tau^2 (\text{grad } \chi)^2,</math>
+</div>
+<div data-bbox="118 644 884 712" data-label="Text">
+<p>where <b>grad</b> denotes the two-dimensional gradient. The torsional energy per unit length of the rod is obtained by integrating over the cross-section of the rod, i.e. it is <math>\frac{1}{2} C\tau^2</math>, where the constant <math>C = 4\mu \int (\text{grad } \chi)^2 df</math>, and is called the <i>torsional rigidity</i> of the rod. The total elastic energy of the rod is equal to the integral</p>
+</div>
+<div data-bbox="416 720 884 757" data-label="Equation-Block">
+<math display="block">F_{\text{rod}} = \frac{1}{2} \int C\tau^2 dz, \quad (16.14)</math>
+</div>
+<div data-bbox="118 765 317 782" data-label="Text">
+<p>taken along its length.</p>
+</div>
+<div data-bbox="139 782 209 798" data-label="Text">
+<p>Putting</p>
+</div>
+<div data-bbox="270 801 729 821" data-label="Equation-Block">
+<math display="block">(\text{grad } \chi)^2 = \text{div}(\chi \text{grad } \chi) - \chi \Delta \chi = \text{div}(\chi \text{grad } \chi) + \chi</math>
+</div>
+<div data-bbox="118 827 882 859" data-label="Text">
+<p>and transforming the integral of the first term into one along the circumference of the rod, we obtain</p>
+</div>
+<div data-bbox="372 868 882 906" data-label="Equation-Block">
+<math display="block">C = 4\mu \oint \chi \frac{\partial \dot{\chi}}{\partial n} dl + 4\mu \int \chi df. \quad (16.15)</math>
+</div>

@@ -1,0 +1,60 @@
+<div data-bbox="118 68 145 84" data-label="Page-Header">24</div>
+<div data-bbox="394 66 601 83" data-label="Page-Header">Fundamental Equations</div>
+<div data-bbox="856 66 886 84" data-label="Page-Header">§8</div>
+<div data-bbox="118 92 886 126" data-label="Text">
+<p>these quantities, and it is convenient to make the quantity in the braces in equations (8.9) vanish:†</p>
+</div>
+<div data-bbox="308 125 886 162" data-label="Equation-Block">
+<math display="block">(1 - 2\sigma)f_z - \left(\frac{\partial g_x}{\partial x} + \frac{\partial g_y}{\partial y}\right) + 4(1 - \sigma)\frac{\partial \psi}{\partial z} = 0. \quad (8.11)</math>
+</div>
+<div data-bbox="118 172 478 189" data-label="Text">
+<p>Then the conditions (8.9) become simply</p>
+</div>
+<div data-bbox="240 196 886 234" data-label="Equation-Block">
+<math display="block">\left[\frac{\partial^2 g_x}{\partial z^2}\right]_{z=0} = -\frac{2(1+\sigma)}{E}P_x, \quad \left[\frac{\partial^2 g_y}{\partial z^2}\right]_{z=0} = -\frac{2(1+\sigma)}{E}P_y. \quad (8.12)</math>
+</div>
+<div data-bbox="118 242 886 276" data-label="Text">
+<p>Equations (8.10)–(8.12) suffice to determine completely the harmonic functions <math>g_x, g_y, f_z</math> and <math>\psi</math>.</p>
+</div>
+<div data-bbox="118 276 886 379" data-label="Text">
+<p>For simplicity, we shall consider the case where the free surface of an elastic half-space is subjected to a concentrated force <math>\mathbf{F}</math>, i.e. one which is applied to an area so small that it can be regarded as a point. The effect of this force is the same as that of surface forces given by <math>\mathbf{P} = \mathbf{F}\delta(x)\delta(y)</math>, the origin being at the point of application of the force. If we know the solution for a concentrated force, we can immediately find the solution for any force distribution <math>\mathbf{P}(x, y)</math>. For, if</p>
+</div>
+<div data-bbox="418 379 886 396" data-label="Equation-Block">
+<math display="block">u_i = G_{ik}(x, y, z)F_k \quad (8.13)</math>
+</div>
+<div data-bbox="118 403 886 439" data-label="Text">
+<p>is the displacement due to the action of a concentrated force <math>\mathbf{F}</math> applied at the origin, then the displacement caused by forces <math>\mathbf{P}(x, y)</math> is given by the integral‡</p>
+</div>
+<div data-bbox="304 445 886 483" data-label="Equation-Block">
+<math display="block">u_i = \iint G_{ik}(x - x', y - y', z) P_k(x', y') dx' dy'. \quad (8.14)</math>
+</div>
+<div data-bbox="118 491 883 527" data-label="Text">
+<p>We know from potential theory that a harmonic function <math>f</math> which is zero at infinity and has a given normal derivative <math>\partial f / \partial z</math> on the plane <math>z = 0</math> is given by the formula</p>
+</div>
+<div data-bbox="288 533 706 572" data-label="Equation-Block">
+<math display="block">f(x, y, z) = -\frac{1}{2\pi} \iint \left[ \frac{\partial f(x', y', z)}{\partial z} \right]_{z=0} \frac{dx' dy'}{r},</math>
+</div>
+<div data-bbox="118 571 176 587" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="356 586 651 606" data-label="Equation-Block">
+<math display="block">r = \sqrt{\{(x - x')^2 + (y - y')^2 + z^2\}}.</math>
+</div>
+<div data-bbox="118 612 886 664" data-label="Text">
+<p>Since the quantities <math>\partial g_x / \partial z, \partial g_y / \partial z</math> and that in the braces in equation (8.10) satisfy Laplace's equation, while equations (8.10) and (8.12) determine the values of their normal derivatives on the plane <math>z = 0</math>, we have</p>
+</div>
+<div data-bbox="269 671 886 752" data-label="Equation-Block">
+<math display="block">\begin{aligned} f_z - \left(\frac{\partial g_x}{\partial x} + \frac{\partial g_y}{\partial y}\right) + 2\frac{\partial \psi}{\partial z} &amp;= \frac{1+\sigma}{\pi E} \iint \frac{P_z(x', y')}{r} dx' dy' \\ &amp;= \frac{1+\sigma}{\pi E} \cdot \frac{F_z}{r}, \end{aligned} \quad (8.15)</math>
+</div>
+<div data-bbox="335 762 886 797" data-label="Equation-Block">
+<math display="block">\frac{\partial g_x}{\partial z} = \frac{1+\sigma}{\pi E} \cdot \frac{F_x}{r}, \quad \frac{\partial g_y}{\partial z} = \frac{1+\sigma}{\pi E} \cdot \frac{F_y}{r}, \quad (8.16)</math>
+</div>
+<div data-bbox="118 804 398 825" data-label="Text">
+<p>where now <math>r = \sqrt{(x^2 + y^2 + z^2)}</math>.</p>
+</div>
+<div data-bbox="118 868 886 896" data-label="Footnote">
+<p>† We shall not prove here that this condition can in fact be imposed; this follows from the absence of contradiction in the result.</p>
+</div>
+<div data-bbox="134 894 886 910" data-label="Footnote">
+<p>‡ In mathematical terms, <math>G_{ik}</math> is the Green's tensor for the equations of equilibrium of a semi-infinite medium.</p>
+</div>

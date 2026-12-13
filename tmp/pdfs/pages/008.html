@@ -1,0 +1,36 @@
+<div data-bbox="121 67 147 84" data-label="Page-Header">§2</div>
+<div data-bbox="425 67 577 83" data-label="Page-Header">The stress tensor</div>
+<div data-bbox="869 68 889 84" data-label="Page-Header">5</div>
+<div data-bbox="361 93 888 134" data-label="Equation-Block">
+<math display="block">\int F_i \, dV = \int \frac{\partial \sigma_{ik}}{\partial x_k} \, dV = \oint \sigma_{ik} \, df_k. \quad (2.2)</math>
+</div>
+<div data-bbox="119 152 889 256" data-label="Text">
+<p>The tensor <math>\sigma_{ik}</math> is called the <i>stress tensor</i>. As we see from (2.2), <math>\sigma_{ik} df_k</math> is the <math>i</math>th component of the force on the surface element <math>df</math>. By taking elements of area in the planes of <math>xy</math>, <math>yz</math>, <math>zx</math>, we find that the component <math>\sigma_{ik}</math> of the stress tensor is the <math>i</math>th component of the force on unit area perpendicular to the <math>x_k</math>-axis. For instance, the force on unit area perpendicular to the <math>x</math>-axis, normal to the area (i.e. along the <math>x</math>-axis), is <math>\sigma_{xx}</math>, and the tangential forces (along the <math>y</math> and <math>z</math> axes) are <math>\sigma_{yx}</math> and <math>\sigma_{zx}</math>.</p>
+</div>
+<div data-bbox="119 255 889 357" data-label="Text">
+<p>The following remark should be made concerning the sign of the force <math>\sigma_{ik} df_k</math>. The surface integral in (2.2) is the force exerted on the volume enclosed by the surface by the surrounding parts of the body. The force which this volume exerts on the surface surrounding it is the same with the opposite sign. Hence, for example, the force exerted by the internal stresses on the surface of the body itself is <math>-\oint \sigma_{ik} df_k</math>, where the integral is taken over the surface of the body and <math>df</math> is along the outward normal.</p>
+</div>
+<div data-bbox="119 356 890 477" data-label="Text">
+<p>Let us determine the moment of the forces on a portion of the body. The moment of the force <math>F</math> can be written as an antisymmetrical tensor of rank two, whose components are <math>F_i x_k - F_k x_i</math>, where <math>x_i</math> are the coordinates of the point where the force is applied. † Hence the moment of the forces on the volume element <math>dV</math> is <math>(F_i x_k - F_k x_i) dV</math>, and the moment of the forces on the whole volume is <math>M_{ik} = \int (F_i x_k - F_k x_i) dV</math>. Like the total force on any volume, this moment can be expressed as an integral over the surface bounding the volume. Substituting the expression (2.1) for <math>F_i</math>, we find</p>
+</div>
+<div data-bbox="317 492 789 577" data-label="Equation-Block">
+<math display="block">\begin{aligned} M_{ik} &amp;= \int \left( \frac{\partial \sigma_{il}}{\partial x_l} x_k - \frac{\partial \sigma_{kl}}{\partial x_l} x_i \right) dV \\ &amp;= \int \frac{\partial (\sigma_{il} x_k - \sigma_{kl} x_i)}{\partial x_l} dV - \int \left( \sigma_{il} \frac{\partial x_k}{\partial x_l} - \sigma_{kl} \frac{\partial x_i}{\partial x_l} \right) dV. \end{aligned}</math>
+</div>
+<div data-bbox="117 596 889 681" data-label="Text">
+<p>In the second term we use the fact that the derivative of a coordinate with respect to itself is unity, and with respect to another coordinate is zero (since the three coordinates are independent variables); thus <math>\partial x_k / \partial x_l = \delta_{kl}</math>, where <math>\delta_{kl}</math> is the unit tensor. In the first term, the integrand is the divergence of a tensor; the integral can be transformed into one over the surface. The result is</p>
+</div>
+<div data-bbox="312 688 889 728" data-label="Equation-Block">
+<math display="block">M_{ik} = \oint (\sigma_{il} x_k - \sigma_{kl} x_i) df_l + \int (\sigma_{ki} - \sigma_{ik}) dV. \quad (2.3)</math>
+</div>
+<div data-bbox="117 749 883 782" data-label="Text">
+<p>The tensor <math>M_{ik}</math> will be an integral over the surface alone if the stress tensor is symmetrical:</p>
+</div>
+<div data-bbox="455 793 888 810" data-label="Equation-Block">
+<math display="block">\sigma_{ik} = \sigma_{ki}, \quad (2.4)</math>
+</div>
+<div data-bbox="119 824 889 842" data-label="Text">
+<p>so that the volume integral vanishes; the basis for this important statement will be further</p>
+</div>
+<div data-bbox="117 881 886 910" data-label="Footnote">
+<p>† The moment of the force <math>F</math> is defined as the vector product <math>F \times r</math>, and we know from vector analysis that the components of a vector product form an antisymmetrical tensor of rank two as written here.</p>
+</div>

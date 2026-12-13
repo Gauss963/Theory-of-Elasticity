@@ -1,0 +1,59 @@
+<div data-bbox="118 67 153 83" data-label="Page-Header">142</div>
+<div data-bbox="304 66 687 83" data-label="Page-Header">Thermal Conduction and Viscosity in Solids</div>
+<div data-bbox="840 66 879 83" data-label="Page-Header">§36</div>
+<div data-bbox="118 94 881 136" data-label="Text">
+<p>The moment <math>M_y</math> of the internal stress forces in a rod bent in the <math>xz</math>-plane is composed of the isothermal part <math>M_{y, \text{iso}}</math> (i.e. the value for isothermal bending) and the part due to the non-uniform heating of the rod. If <math>M_{y, \text{ad}}</math> is the moment in adiabatic bending, the second part of the moment is reduced from <math>M_{y, \text{ad}} - M_{y, \text{iso}}</math> in the ratio</p>
+</div>
+<div data-bbox="371 136 622 188" data-label="Equation-Block">
+<math display="block">1 + f(\omega) = \int_{-\frac{1}{2}h}^{\frac{1}{2}h} z\tau \, dz \Big/ \int_{-\frac{1}{2}h}^{\frac{1}{2}h} z\tau_{\text{ad}} \, dz.</math>
+</div>
+<div data-bbox="118 192 882 233" data-label="Text">
+<p>Defining the Young's modulus <math>E_w</math> for any frequency <math>\omega</math> as the coefficient of proportionality between <math>M_y</math> and <math>I_y/R</math> (see (17.8)), and noticing that <math>E_{\text{ad}} - E = E^2 T \alpha^2 / 9C_p</math> (see (6.8); <math>E</math> is the isothermal Young's modulus), we can put</p>
+</div>
+<div data-bbox="380 236 611 252" data-label="Equation-Block">
+<math display="block">E_w = E + [1 + f(\omega)] E^2 T \alpha^2 / 9C_p.</math>
+</div>
+<div data-bbox="118 256 883 284" data-label="Text">
+<p>A calculation shows that <math>f(\omega) = (24/k^3 h^3) (\frac{1}{2}kh - \tan \frac{1}{2}kh)</math>. For <math>\omega \rightarrow \infty</math> we obtain <math>f = 1</math>, which is correct, since <math>E_w = E_{\text{ad}}</math>, and for <math>\omega \rightarrow 0</math>, <math>f = 0</math> and <math>E_0 = E</math>.</p>
+</div>
+<div data-bbox="118 281 883 309" data-label="Text">
+<p>The frequencies of the characteristic vibrations are proportional to the square root of the Young's modulus (see §25, Problems 4-6). Hence</p>
+</div>
+<div data-bbox="400 306 596 338" data-label="Equation-Block">
+<math display="block">\omega = \omega_0 \left[ 1 + f(\omega_0) \frac{ET\alpha^2}{18C_p} \right],</math>
+</div>
+<div data-bbox="118 342 883 371" data-label="Text">
+<p>where <math>\omega_0</math> are the characteristic frequencies for adiabatic vibrations. This value of <math>\omega</math> is complex. Separating the real and imaginary parts (<math>\omega = \omega' + i\beta</math>), we find the characteristic frequencies</p>
+</div>
+<div data-bbox="359 374 639 406" data-label="Equation-Block">
+<math display="block">\omega' = \omega_0 \left[ 1 - \frac{ET\alpha^2}{3C_p} \cdot \frac{1}{\xi^3} \cdot \frac{\sinh \xi - \sin \xi}{\cosh \xi + \cos \xi} \right]</math>
+</div>
+<div data-bbox="118 411 317 426" data-label="Text">
+<p>and the damping coefficient</p>
+</div>
+<div data-bbox="367 429 629 461" data-label="Equation-Block">
+<math display="block">\beta = \frac{2ET\alpha^2 \chi}{3C_p h^2} \left[ 1 - \frac{1}{\xi} \cdot \frac{\sinh \xi + \sin \xi}{\cosh \xi + \cos \xi} \right],</math>
+</div>
+<div data-bbox="118 465 283 482" data-label="Text">
+<p>where <math>\xi = h\sqrt{(\omega_0/2\chi)}</math>.</p>
+</div>
+<div data-bbox="118 478 883 506" data-label="Text">
+<p>For large <math>\xi</math> the frequency <math>\omega</math> tends to <math>\omega_0</math>, as it should, and the damping coefficient to <math>2ET\alpha^2 \chi / 3C_p h^2</math>, in accordance with the result of Problem 3.</p>
+</div>
+<div data-bbox="136 504 658 519" data-label="Text">
+<p>Small values of <math>\xi</math> correspond to almost isothermal conditions; in this case</p>
+</div>
+<div data-bbox="368 522 629 554" data-label="Equation-Block">
+<math display="block">\omega \cong \omega_0 \left( 1 - \frac{ET\alpha^2}{18C_p} \right) \cong \omega_0 \sqrt{(E/E_{\text{ad}})},</math>
+</div>
+<div data-bbox="118 559 497 575" data-label="Text">
+<p>and the damping coefficient <math>\beta = ET\alpha^2 h^2 \omega_0^2 / 180C_p \chi</math>.</p>
+</div>
+<div data-bbox="122 596 357 612" data-label="Section-Header">
+<h3>§36. Highly viscous fluids</h3>
+</div>
+<div data-bbox="120 621 886 739" data-label="Text">
+<p>For typical fluids, the Navier–Stokes equations are valid if the periods of the motion are large compared with times characterizing the molecules. This, however, is not true for very viscous fluids. In such fluids, the usual equations of fluid mechanics become invalid for much larger periods of the motion. There are viscous fluids which, during short intervals of time (though these are long compared with molecular times), behave as solids (for instance, glycerine and resin). Amorphous solids (for instance, glass) may be regarded as a limiting case of such fluids having a very large viscosity.</p>
+</div>
+<div data-bbox="120 739 886 907" data-label="Text">
+<p>The properties of these fluids can be described by the following method, due to Maxwell. They are elastically deformed during short intervals of time. When the deformation ceases, shear stresses remain in them, although these are damped in the course of time, so that after a sufficiently long time almost no internal stress remains in the fluid. Let <math>\tau</math> be of the order of the time during which the stresses are damped (sometimes called the <i>Maxwellian relaxation time</i>). Let us suppose that the fluid is subjected to some variable external forces, which vary periodically in time with frequency <math>\omega</math>. If the period <math>1/\omega</math> is large compared with the relaxation time <math>\tau</math>, i.e. <math>\omega\tau \ll 1</math>, the fluid under consideration will behave as an ordinary viscous fluid. If, however, the frequency <math>\omega</math> is sufficiently large (

@@ -1,0 +1,66 @@
+<div data-bbox="119 66 155 83" data-label="Page-Header">§13</div>
+<div data-bbox="344 66 657 85" data-label="Page-Header">Longitudinal deformations of plates</div>
+<div data-bbox="857 68 887 84" data-label="Page-Header">47</div>
+<div data-bbox="247 90 889 185" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} Eh \left\{ \frac{1}{1-\sigma^2} \frac{\partial^2 u_x}{\partial x^2} + \frac{1}{2(1+\sigma)} \frac{\partial^2 u_x}{\partial y^2} + \frac{1}{2(1-\sigma)} \frac{\partial^2 u_y}{\partial x \partial y} \right\} + P_x = 0, \\ Eh \left\{ \frac{1}{1-\sigma^2} \frac{\partial^2 u_y}{\partial y^2} + \frac{1}{2(1+\sigma)} \frac{\partial^2 u_y}{\partial x^2} + \frac{1}{2(1-\sigma)} \frac{\partial^2 u_x}{\partial x \partial y} \right\} + P_y = 0. \end{aligned} \right\} \quad (13.4)</math>
+</div>
+<div data-bbox="119 192 719 210" data-label="Text">
+<p>These equations can be written in the two-dimensional vector form</p>
+</div>
+<div data-bbox="277 217 889 236" data-label="Equation-Block">
+<math display="block">\mathbf{grad} \operatorname{div} \mathbf{u} - \frac{1}{2}(1-\sigma) \mathbf{curl} \mathbf{curl} \mathbf{u} = -(1-\sigma^2) \mathbf{P} / Eh, \quad (13.5)</math>
+</div>
+<div data-bbox="119 244 578 261" data-label="Text">
+<p>where all the vector operators are two-dimensional.</p>
+</div>
+<div data-bbox="141 261 797 278" data-label="Text">
+<p>In particular, the equation of equilibrium in the absence of body forces is</p>
+</div>
+<div data-bbox="343 285 889 304" data-label="Equation-Block">
+<math display="block">\mathbf{grad} \operatorname{div} \mathbf{u} - \frac{1}{2}(1-\sigma) \mathbf{curl} \mathbf{curl} \mathbf{u} = 0. \quad (13.6)</math>
+</div>
+<div data-bbox="119 311 889 363" data-label="Text">
+<p>It differs from the equation of equilibrium for a plane deformation of a body infinite in the <math>z</math>-direction (§7) only by the sign of the coefficient (in accordance with (13.3)).† As for a plane deformation, we can introduce the <i>stress function</i> defined by</p>
+</div>
+<div data-bbox="247 370 889 389" data-label="Equation-Block">
+<math display="block">\sigma_{xx} = \partial^2 \chi / \partial y^2, \quad \sigma_{xy} = -\partial^2 \chi / \partial x \partial y, \quad \sigma_{yy} = \partial^2 \chi / \partial x^2, \quad (13.7)</math>
+</div>
+<div data-bbox="119 397 780 415" data-label="Text">
+<p>whereby we automatically satisfy the equations of equilibrium in the form</p>
+</div>
+<div data-bbox="335 423 668 459" data-label="Equation-Block">
+<math display="block">\frac{\partial \sigma_{xx}}{\partial x} + \frac{\partial \sigma_{xy}}{\partial y} = 0, \quad \frac{\partial \sigma_{yx}}{\partial x} + \frac{\partial \sigma_{yy}}{\partial y} = 0.</math>
+</div>
+<div data-bbox="119 468 889 486" data-label="Text">
+<p>The stress function, as before, satisfies the biharmonic equation, since for <math>\triangle \chi</math> we have</p>
+</div>
+<div data-bbox="246 493 762 512" data-label="Equation-Block">
+<math display="block">\triangle \chi = \sigma_{xx} + \sigma_{yy} = E(u_{xx} + u_{yy})/(1-\sigma) = \{E/(1-\sigma)\} \operatorname{div} \mathbf{u};</math>
+</div>
+<div data-bbox="119 519 727 536" data-label="Text">
+<p>this differs only by a factor from the result for a plane deformation.</p>
+</div>
+<div data-bbox="119 536 889 621" data-label="Text">
+<p>It may be pointed out that the stress distribution in a plate deformed by given forces applied to its edges is independent of the elastic constants of the material. For these constants appear neither in the biharmonic equation satisfied by the stress function, nor in the formulae (13.7) which determine the components <math>\sigma_{ik}</math> from that function (nor, therefore, in the boundary conditions at the edges of the plate).</p>
+</div>
+<div data-bbox="453 659 553 673" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="119 679 889 707" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the deformation of a plane disc rotating uniformly about an axis through its centre perpendicular to its plane.</p>
+</div>
+<div data-bbox="119 710 889 750" data-label="Text">
+<p><b>SOLUTION.</b> The required solution differs only in the constant coefficients from the solution obtained in §7. Problem 5, for the plane deformation of a rotating cylinder. The radial displacement <math>u_r = u(r)</math> is given by the formula</p>
+</div>
+<div data-bbox="374 754 632 784" data-label="Equation-Block">
+<math display="block">u = \frac{\rho \Omega^2 (1-\sigma^2)}{8E} r \left( \frac{3+\sigma}{1+\sigma} R^2 - r^2 \right).</math>
+</div>
+<div data-bbox="119 790 764 806" data-label="Text">
+<p>This is the expression which gives that of §7, Problem 5, if the substitution (13.3) is made.</p>
+</div>
+<div data-bbox="119 814 889 843" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the deformation of a semi-infinite plate (with a straight edge) under the action of a concentrated force in its plane, applied to a point on the edge.</p>
+</div>
+<div data-bbox="119 882 889 911" data-label="Footnote">
+<p>† A deformation homogeneous in the <math>z</math>-direction for which <math>\sigma_{ix} = \sigma_{iy} = \sigma_{iz} = 0</math> everywhere is sometimes called a state of <i>plane stress</i>, as distinct from a plane deformation, for which <math>u_{ix} = u_{iy} = u_{iz} = 0</math> everywhere.</p>
+</div>

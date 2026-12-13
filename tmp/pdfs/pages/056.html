@@ -1,0 +1,51 @@
+<div data-bbox="121 67 157 84" data-label="Page-Header">§14</div>
+<div data-bbox="385 67 620 85" data-label="Page-Header">Large deflections of plates</div>
+<div data-bbox="861 68 890 84" data-label="Page-Header">53</div>
+<div data-bbox="119 92 889 111" data-label="Text">
+<p>Substituting here the expression (14.1) for <math>u_{\alpha\beta}</math>, and (13.7) for <math>\sigma_{\alpha\beta}</math>, we find the equations</p>
+</div>
+<div data-bbox="316 117 661 246" data-label="Equation-Block">
+<math display="block">\begin{aligned}\frac{\partial u_x}{\partial x} + \frac{1}{2} \left( \frac{\partial \zeta}{\partial x} \right)^2 &amp;= \frac{1}{E} \left( \frac{\partial^2 \chi}{\partial y^2} - \sigma \frac{\partial^2 \chi}{\partial x^2} \right), \\ \frac{\partial u_y}{\partial y} + \frac{1}{2} \left( \frac{\partial \zeta}{\partial y} \right)^2 &amp;= \frac{1}{E} \left( \frac{\partial^2 \chi}{\partial x^2} - \sigma \frac{\partial^2 \chi}{\partial y^2} \right), \\ \frac{\partial u_x}{\partial y} + \frac{\partial u_y}{\partial x} + \frac{\partial \zeta}{\partial x} \frac{\partial \zeta}{\partial y} &amp;= -\frac{2(1+\sigma)}{E} \frac{\partial^2 \chi}{\partial x \partial y}.\end{aligned}</math>
+</div>
+<div data-bbox="119 254 889 290" data-label="Text">
+<p>We take <math>\partial^2/\partial y^2</math> of the first, <math>\partial^2/\partial x^2</math> of the second, <math>-\partial^2/\partial x \partial y</math> of the third, and add. The terms in <math>u_x</math> and <math>u_y</math> then cancel, and we have the equation</p>
+</div>
+<div data-bbox="343 296 889 334" data-label="Equation-Block">
+<math display="block">\Delta^2 \chi + E \left\{ \frac{\partial^2 \zeta}{\partial x^2} \frac{\partial^2 \zeta}{\partial y^2} - \left( \frac{\partial^2 \zeta}{\partial x \partial y} \right)^2 \right\} = 0. \quad (14.7)</math>
+</div>
+<div data-bbox="119 344 890 396" data-label="Text">
+<p>Equations (14.6) and (14.7) form a complete system of equations for large deflections of thin plates (A. Föppl 1907). These equations are very complicated, and cannot be solved exactly, even in very simple cases. It should be noticed that they are non-linear.</p>
+</div>
+<div data-bbox="119 396 890 515" data-label="Text">
+<p>We may mention briefly a particular case of deformations of thin plates, that of membranes. A <i>membrane</i> is a thin plate subject to large external stretching forces applied at its circumference. In this case we can neglect the additional longitudinal stresses caused by bending of the plate, and therefore suppose that the components of the tensor <math>\sigma_{\alpha\beta}</math> are simply equal to the constant external stretching forces. In equation (14.4) we can then neglect the first term in comparison with the second, and we obtain the equation of equilibrium</p>
+</div>
+<div data-bbox="407 515 890 552" data-label="Equation-Block">
+<math display="block">h\sigma_{\alpha\beta} \frac{\partial^2 \zeta}{\partial x_\alpha \partial x_\beta} + P = 0, \quad (14.8)</math>
+</div>
+<div data-bbox="119 561 890 645" data-label="Text">
+<p>with the boundary condition that <math>\zeta = 0</math> at the edge of the membrane. This is a linear equation. The case of isotropic stretching, when the extension of the membrane is the same in all directions, is particularly simple. Let <math>T</math> be the absolute magnitude of the stretching force per unit length of the edge of the membrane. Then <math>h\sigma_{\alpha\beta} = T\delta_{\alpha\beta}</math>, and we obtain the equation of equilibrium in the form</p>
+</div>
+<div data-bbox="436 654 890 671" data-label="Equation-Block">
+<math display="block">T \Delta \zeta + P = 0. \quad (14.9)</math>
+</div>
+<div data-bbox="453 707 553 721" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="138 727 794 741" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the deflection of a plate as a function of the force on it when <math>\zeta \gg h</math>.</p>
+</div>
+<div data-bbox="119 745 890 798" data-label="Text">
+<p><b>SOLUTION.</b> An estimate of the terms in equation (14.7) shows that <math>\chi \sim E\zeta^2</math>. For <math>\zeta \gg h</math>, the first term in (14.6) is small compared with the second, which is of the order of magnitude <math>h\zeta\chi/l^4 \sim Eh\zeta^3/l^4</math> (<math>l</math> being the dimension of the plate). If this is comparable with the external force <math>P</math>, we have <math>\zeta \sim (l^4 P/Eh)^{1/4}</math>. Hence, in particular, we see that <math>\zeta</math> is proportional to the cube root of the force.</p>
+</div>
+<div data-bbox="119 808 890 836" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the deformation of a circular membrane (with radius <math>R</math>) placed horizontally in a gravitational field.</p>
+</div>
+<div data-bbox="138 840 611 855" data-label="Text">
+<p><b>SOLUTION.</b> We have <math>P = \rho gh</math>; in polar coordinates, (14.9) becomes</p>
+</div>
+<div data-bbox="423 858 583 889" data-label="Equation-Block">
+<math display="block">\frac{1}{r} \frac{d}{dr} \left( r \frac{d\zeta}{dr} \right) = -\frac{\rho gh}{T}.</math>
+</div>
+<div data-bbox="119 894 632 910" data-label="Text">
+<p>The solution finite for <math>r = 0</math> and zero for <math>r = R</math> is <math>\zeta = \rho gh(R^2 - r^2)/4T</math>.</p>
+</div>

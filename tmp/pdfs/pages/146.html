@@ -1,0 +1,36 @@
+<div data-bbox="122 66 158 83" data-label="Page-Header">§36</div>
+<div data-bbox="411 66 594 83" data-label="Page-Header">Highly viscous fluids</div>
+<div data-bbox="849 66 887 83" data-label="Page-Header">143</div>
+<div data-bbox="119 91 887 177" data-label="Text">
+<p>In accordance with these “intermediate” properties, the fluids in question can be characterized by both a viscosity coefficient <math>\eta</math> and a modulus of rigidity <math>\mu</math>. It is easy to obtain a relation between the orders of magnitude of <math>\eta</math>, <math>\mu</math> and the relaxation time <math>\tau</math>. When periodic forces of sufficiently small frequency act, and so the fluid behaves like an ordinary fluid, the stress tensor is given by the usual expression for viscosity stresses in a fluid, i.e.</p>
+</div>
+<div data-bbox="390 186 613 202" data-label="Equation-Block">
+<math display="block">\sigma_{ik} = 2\eta\dot{u}_{ik} = -2i\omega\eta u_{ik}.</math>
+</div>
+<div data-bbox="119 210 887 296" data-label="Text">
+<p>In the opposite limit of large frequencies, the fluid behaves like a solid, and the internal stresses must be given by the formulae of the theory of elasticity, i.e. <math>\sigma_{ik} = 2\mu u_{ik}</math>; we are speaking of pure shear deformations, i.e. we assume that <math>u_{ii} = \sigma_{ii} = 0</math>. For frequencies <math>\omega \sim 1/\tau</math>, the stresses given by these two expressions must be of the same order of magnitude. Thus <math>\eta u/\lambda\tau \sim \mu u/\lambda</math>, whence</p>
+</div>
+<div data-bbox="466 305 887 321" data-label="Equation-Block">
+<math display="block">\eta \sim \tau\mu. \quad (36.1)</math>
+</div>
+<div data-bbox="121 329 376 346" data-label="Text">
+<p>This is the required relation.</p>
+</div>
+<div data-bbox="119 346 887 432" data-label="Text">
+<p>Finally, let us derive the equation of motion which qualitatively describes the behaviour of these fluids. To do so, we make a very simple assumption concerning the damping of the internal stresses (when motion ceases): namely, that they are damped exponentially, i.e. <math>d\sigma_{ik}/dt = -\sigma_{ik}/\tau</math>. In a solid, however, we have <math>\sigma_{ik} = 2\mu u_{ik}</math>, and so <math>d\sigma_{ik}/dt = 2\mu du_{ik}/dt</math>. It is easy to see that the equation</p>
+</div>
+<div data-bbox="411 440 887 475" data-label="Equation-Block">
+<math display="block">\frac{d\sigma_{ik}}{dt} + \frac{\sigma_{ik}}{\tau} = 2\mu \frac{du_{ik}}{dt} \quad (36.2)</math>
+</div>
+<div data-bbox="119 485 890 520" data-label="Text">
+<p>gives the correct result in both limiting cases of slow and rapid motions, and may therefore serve as an interpolatory equation for intermediate cases.</p>
+</div>
+<div data-bbox="119 519 887 555" data-label="Text">
+<p>For example, in periodic motion, where <math>u_{ik}</math> and <math>\sigma_{ik}</math> depend on the time through a factor <math>e^{-i\omega t}</math>, we have from (36.2) <math>-i\omega\sigma_{ik} + \sigma_{ik}/\tau = -2i\omega\mu u_{ik}</math>, whence</p>
+</div>
+<div data-bbox="431 563 887 597" data-label="Equation-Block">
+<math display="block">\sigma_{ik} = \frac{2\mu u_{ik}}{1 + i/\omega\tau}. \quad (36.3)</math>
+</div>
+<div data-bbox="119 608 887 660" data-label="Text">
+<p>For <math>\omega\tau \gg 1</math>, this formula gives <math>\sigma_{ik} = 2\mu u_{ik}</math>, i.e. the usual expression for solid bodies, while for <math>\omega\tau \ll 1</math> we have <math>\sigma_{ik} = -2i\omega\mu u_{ik} = 2\mu \dot{u}_{ik}</math>, the usual expression for a fluid of viscosity <math>\mu\tau</math>.</p>
+</div>

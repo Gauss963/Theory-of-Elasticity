@@ -1,0 +1,38 @@
+<div data-bbox="118 67 154 83" data-label="Page-Header">176</div>
+<div data-bbox="368 65 629 83" data-label="Page-Header">Mechanics of Liquid Crystals</div>
+<div data-bbox="845 65 884 82" data-label="Page-Header">§45</div>
+<div data-bbox="118 89 886 177" data-label="Text">
+<p>The ratio <math>\sqrt{(K_1/\rho_0 B')}</math> has the dimensions of length, and a rough estimate of it is <math>\sqrt{(K_1/\rho_0 B')} \sim a</math>, where <math>a</math> is the period of the one-dimensional structure, i.e. the distance between layers. If the smectic is subjected to a deformation that varies considerably in the <math>xy</math>-plane over distances <math>\sim l_\perp \gg a</math>, then it follows from (45.10) that in the <math>z</math>-direction the deformation varies considerably only over distances <math>l_\parallel \sim l_\perp^2/a \gg l_\perp</math>.</p>
+</div>
+<div data-bbox="118 176 886 228" data-label="Text">
+<p>As an example, let us find the Green's function for (45.10), i.e. the displacement <math>u = G_{zz}(\mathbf{r}) \equiv G(\mathbf{r})</math> at a variable point <math>\mathbf{r}</math> due to a single concentrated force applied at <math>\mathbf{r} = 0</math> and acting in the <math>z</math>-direction; cf. §8, Problem. This function satisfies the equation</p>
+</div>
+<div data-bbox="344 234 886 253" data-label="Equation-Block">
+<math display="block">\rho_0 B \partial^2 G / \partial z^2 - K_1 \Delta_\perp^2 G + \delta(\mathbf{r}) = 0. \quad (45.11)</math>
+</div>
+<div data-bbox="118 260 886 296" data-label="Text">
+<p>Taking the Fourier transform of this equation (i.e. multiplying it by <math>e^{-i\mathbf{k}\cdot\mathbf{r}}</math> and integrating over <math>d^3x</math>), we find for the Fourier components of <math>G(\mathbf{r})</math></p>
+</div>
+<div data-bbox="373 302 627 321" data-label="Equation-Block">
+<math display="block">G_{\mathbf{k}} = [\rho_0 B' k_z^2 + K_1 k_\perp^4]^{-1},</math>
+</div>
+<div data-bbox="118 327 886 363" data-label="Text">
+<p>where <math>k_\perp^2 = k_x^2 + k_y^2</math>. The inverse Fourier transformation gives the function sought, as the integral</p>
+</div>
+<div data-bbox="356 369 886 409" data-label="Equation-Block">
+<math display="block">G(\mathbf{r}) = \int \frac{e^{-i\mathbf{k}\cdot\mathbf{r}}}{\rho_0 B' k_z^2 + K_1 k_\perp^4} \frac{d^3k}{(2\pi)^3}. \quad (45.12)</math>
+</div>
+<div data-bbox="118 417 886 486" data-label="Text">
+<p>This integral is logarithmically divergent as <math>\mathbf{k} \rightarrow 0</math>. To give it a definite significance, we have to eliminate the motion of the body as a whole, assuming some arbitrarily chosen point <math>\mathbf{r} = \mathbf{r}_0</math> in the body to be fixed; the numerator of the integrand then becomes <math>e^{i\mathbf{k}\cdot\mathbf{r}} - e^{i\mathbf{k}\cdot\mathbf{r}_0}</math>, and the divergence is eliminated.</p>
+</div>
+<div data-bbox="118 485 889 674" data-label="Text">
+<p>Let us now return to the influence of thermal fluctuations on the properties of smectics, and consider their elastic properties. The problem can be formulated most definitely as follows: how do the fluctuations affect the deformation due to a concentrated force applied to the body, i.e., how does the Green's function <math>G(\mathbf{r})</math> vary? It is found that the change is given by replacing <math>k_z^2</math> and <math>k_\perp^4</math> in (45.12) by <math>k_z^2 [\log(1/ak_z)]^{-4/5}</math> and <math>k_\perp^4 [\log(1/ak_\perp)]^{2/5}</math> respectively, <math>a</math> being of the order of the structure period.† In turn, this change can be intuitively interpreted as a change in the effective values of the elastic moduli <math>B'</math> and <math>K_1</math> when the characteristic wave number of the deformation decreases, and so its extent (<math>\sim 1/k</math>) increases. We see that <math>B'_{\text{eff}}</math> decreases as <math>[\log(1/ak_z)]^{-4/5}</math> when <math>k_z \rightarrow 0</math>, and <math>K_{\text{eff}}</math> increases as <math>[\log(1/ak_\perp)]^{2/5}</math> when <math>k_\perp \rightarrow 0</math>. In practice, however, such effects could become significant only for unrealistically large dimensions.</p>
+</div>
+<div data-bbox="118 672 886 723" data-label="Text">
+<p>To conclude this section, we shall show that the expression (45.6) for the elastic energy of a smectic can be somewhat generalized by including some higher-order terms, though without bringing in further coefficients.</p>
+</div>
+<div data-bbox="118 723 886 843" data-label="Text">
+<p>To do so, we note that the energy contribution given by the first term in (45.6) is physically due to the change in the distance <math>a</math> between the layers; the derivative <math>\partial u / \partial z</math> is equal to the relative change in this distance under a displacement <math>u_z = u</math>, and the term may therefore be written as <math>\frac{1}{2} \rho_0 B'(\delta a/a)^2</math>. The distance between the layers may, however, change because of the dependence of <math>u</math> on <math>x</math> and <math>y</math> as well as that of <math>z</math>. This is easily seen by imagining all the layers to be simultaneously rotated through an angle <math>\theta</math> about the <math>y</math>-axis, say, in such a way that the period of the structure in the <math>z</math>-direction remains equal to <math>a</math>; the</p>
+</div>
+<div data-bbox="118 867 884 908" data-label="Footnote">
+<p>† See G

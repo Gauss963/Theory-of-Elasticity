@@ -1,0 +1,45 @@
+<div data-bbox="118 67 144 83" data-label="Page-Header">76</div>
+<div data-bbox="340 66 657 83" data-label="Page-Header">The Equilibrium of Rods and Plates</div>
+<div data-bbox="845 67 884 83" data-label="Page-Header">§20</div>
+<div data-bbox="118 93 764 108" data-label="Text">
+<p>where <math>A</math> is a constant. Combining (2) and (3) with the identity <math>r'^2 + r^2\phi'^2 + z'^2 = 1</math>, we find</p>
+</div>
+<div data-bbox="343 112 656 147" data-label="Equation-Block">
+<math display="block">dl = \frac{r dr}{\sqrt{[r^2 - (r^2 + c^2)(A - r^2)^2 F^2 / 4E^2 I^2]}},</math>
+</div>
+<div data-bbox="118 152 296 166" data-label="Text">
+<p>and then (2) and (3) give</p>
+</div>
+<div data-bbox="300 170 686 244" data-label="Equation-Block">
+<math display="block">z = \frac{F}{2EI} \int \frac{(A - r^2)r dr}{\sqrt{[r^2 - F^2(r^2 + c^2)(A - r^2)^2 / 4E^2 I^2]}},</math>
+<math display="block">\phi = -\frac{cF}{2EI} \int \frac{(A - r^2)dr}{r\sqrt{[r^2 - F^2(r^2 + c^2)(A - r^2)^2 / 4E^2 I^2]}},</math>
+</div>
+<div data-bbox="118 249 391 263" data-label="Text">
+<p>which gives the shape of the bent rod.</p>
+</div>
+<div data-bbox="118 274 886 302" data-label="Text">
+<p><b>PROBLEM 6.</b> A rod with circular cross-section is subjected to torsion (with torsion angle <math>\tau</math>) and twisted into a spiral. Determine the force and moment which must be applied to the ends of the rod to keep it in this state.</p>
+</div>
+<div data-bbox="118 306 887 411" data-label="Text">
+<p><b>SOLUTION.</b> Let <math>R</math> be the radius of the cylinder on whose surface the spiral lies (and along whose axis we take the <math>z</math>-direction) and <math>\alpha</math> the angle between the tangent to the spiral and a plane perpendicular to the <math>z</math>-axis; <math>t</math>: e pitch <math>h</math> of the spiral is related to <math>\alpha</math> and <math>R</math> by <math>h = 2\pi R \tan \alpha</math>. The equation of the spiral is <math>x = R \cos \phi</math>, <math>y = R \sin \phi</math>, <math>z = \phi R \tan \alpha</math>, where <math>\phi</math> is the angle of rotation about the <math>z</math>-axis. The element of length is <math>dl = (R/\cos \alpha)d\phi</math>. Substituting these expressions in (19.7), we calculate the components of the vector <math>\mathbf{M}</math>, and then the force <math>\mathbf{F}</math> from formula (19.3); <math>\mathbf{F}</math> is constant everywhere on the rod. The result is that the force <math>\mathbf{F}</math> is parallel to the <math>z</math>-axis and its magnitude is <math>F = F_z = (C\tau/R)\sin \alpha - (EI/R^2)\cos^2 \alpha \sin \alpha</math>. The moment <math>\mathbf{M}</math> has a <math>z</math>-component <math>M_z = C\tau \sin \alpha + (EI/R)\cos^3 \alpha</math> and a <math>\phi</math>-component, along the tangent to the cross-section of the cylinder, <math>M_\phi = FR</math>.</p>
+</div>
+<div data-bbox="118 421 887 449" data-label="Text">
+<p><b>PROBLEM 7.</b> Determine the form of a flexible wire (whose resistance to bending can be neglected in comparison with its resistance to stretching) suspended at two points and in a gravitation field.</p>
+</div>
+<div data-bbox="118 453 887 494" data-label="Text">
+<p><b>SOLUTION.</b> We take the plane of the wire as the <math>xy</math>-plane, with the <math>y</math>-axis vertically downwards. In equation (19.3) we can neglect the term <math>d\mathbf{M}/dl</math>, since <math>\mathbf{M}</math> is proportional to <math>EI</math>. Then <math>\mathbf{F} \times \mathbf{t} = 0</math>, i.e. <math>\mathbf{F}</math> is parallel to <math>\mathbf{t}</math> at every point, and we can put <math>\mathbf{F} = F\mathbf{t}</math>. Equation (19.2) then gives</p>
+</div>
+<div data-bbox="371 498 627 530" data-label="Equation-Block">
+<math display="block">\frac{d}{dl} \left( F \frac{dx}{dl} \right) = 0, \quad \frac{d}{dl} \left( F \frac{dy}{dl} \right) = q,</math>
+</div>
+<div data-bbox="118 536 887 602" data-label="Text">
+<p>where <math>q</math> is the weight of the wire per unit length; hence <math>F dx/dl = c</math>, <math>F dy/dl = ql</math>, and so <math>F = \sqrt{(c^2 + q^2 l^2)}</math>, so that <math>dx/dl = A/\sqrt{(A^2 + l^2)}</math>, <math>dy/dl = l/\sqrt{(A^2 + l^2)}</math>, where <math>A = c/q</math>. Integration gives <math>x = A \sinh^{-1}(l/A)</math>, <math>y = \sqrt{(A^2 + l^2)}</math>, whence <math>y = A \cosh(x/A)</math>, i.e. the wire takes the form of a catenary. The choice of origin and the constant <math>A</math> are determined by the fact that the curve must pass through the two given points and have a given length.</p>
+</div>
+<div data-bbox="118 628 392 644" data-label="Section-Header">
+<h2>§20. Small deflections of rods</h2>
+</div>
+<div data-bbox="118 653 887 789" data-label="Text">
+<p>The equations of equilibrium are considerably simplified in the important case of small deflections of rods. This case holds if the direction of the vector <math>\mathbf{t}</math> tangential to the rod varies only slowly along its length, i.e. the derivative <math>d\mathbf{t}/dl</math> is small. In other words, the radius of curvature of the bent rod is everywhere large compared with the length of the rod. In practice, this condition amounts to requiring that the transverse deflection of the rod be small compared with its length. It should be emphasized that the deflection need not be small compared with the thickness of the rod, as it had to be in the approximate theory of small deflections of plates given in §§11–12.†</p>
+</div>
+<div data-bbox="138 789 639 807" data-label="Text">
+<p>Differentiating (19.3) with respect to the length, w

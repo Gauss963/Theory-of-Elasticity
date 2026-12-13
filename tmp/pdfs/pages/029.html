@@ -1,0 +1,63 @@
+<div data-bbox="117 67 144 83" data-label="Page-Header">26</div>
+<div data-bbox="394 65 601 82" data-label="Page-Header">Fundamental Equations</div>
+<div data-bbox="853 66 882 83" data-label="Page-Header">§9</div>
+<div data-bbox="117 94 883 134" data-label="Text">
+<p><b>SOLUTION.</b> If we consider the deformation at distances <math>r</math> which are large compared with the dimension of the region where the force is applied, we can suppose that the force is applied at a point. The equation of equilibrium is (cf. (7.2)).</p>
+</div>
+<div data-bbox="348 139 884 171" data-label="Equation-Block">
+<math display="block">\Delta \mathbf{u} + \frac{1}{1-2\alpha} \operatorname{grad} \operatorname{div} \mathbf{u} = -\frac{2(1+\sigma)}{E} \operatorname{F} \delta(\mathbf{r}), \quad (1)</math>
+</div>
+<div data-bbox="117 178 884 206" data-label="Text">
+<p>where <math>\delta(\mathbf{r}) \equiv \delta(x)\delta(y)\delta(z)</math>, the origin being at the point where the force is applied. We seek the solution in the form <math>\mathbf{u} = \mathbf{u}_0 + \mathbf{u}_1</math>, where <math>\mathbf{u}_0</math> satisfies the Poisson-type equation</p>
+</div>
+<div data-bbox="412 210 884 241" data-label="Equation-Block">
+<math display="block">\Delta \mathbf{u}_0 = -\frac{2(1+\sigma)}{E} \operatorname{F} \delta(\mathbf{r}). \quad (2)</math>
+</div>
+<div data-bbox="117 249 360 263" data-label="Text">
+<p>We then have for <math>\mathbf{u}_1</math> the equation</p>
+</div>
+<div data-bbox="347 268 884 282" data-label="Equation-Block">
+<math display="block">\operatorname{grad} \operatorname{div} \mathbf{u}_1 + (1-2\sigma) \Delta \mathbf{u}_1 = -\operatorname{grad} \operatorname{div} \mathbf{u}_0. \quad (3)</math>
+</div>
+<div data-bbox="117 287 884 352" data-label="Text">
+<p>The solution of equation (2) which vanishes at infinity is <math>\mathbf{u}_0 = (1+\sigma) \operatorname{F} / 2\pi E r</math>. Taking the curl of equation (3), we have <math>\Delta \operatorname{curl} \mathbf{u}_1 = 0</math>. At infinity we must have <math>\operatorname{curl} \mathbf{u}_1 = 0</math>. But a function harmonic in all space and zero at infinity must be zero identically. Thus <math>\operatorname{curl} \mathbf{u}_1 = 0</math>, and we can therefore write <math>\mathbf{u}_1 = \operatorname{grad} \phi</math>. From (3) we obtain <math>\operatorname{grad} \{2(1-\sigma) \Delta \phi + \operatorname{div} \mathbf{u}_0\} = 0</math>. Hence it follows that the quantity in braces is a constant, and it must be zero at infinity; we therefore have in all space</p>
+</div>
+<div data-bbox="333 357 666 391" data-label="Equation-Block">
+<math display="block">\Delta \phi = -\frac{\operatorname{div} \mathbf{u}_0}{2(1-\sigma)} = -\frac{1+\sigma}{4\pi E(1-\sigma)} \operatorname{F} \cdot \operatorname{grad} \left( \frac{1}{r} \right).</math>
+</div>
+<div data-bbox="117 396 468 411" data-label="Text">
+<p>If <math>\psi</math> is a solution of the equation <math>\Delta \psi = 1/r</math>, then</p>
+</div>
+<div data-bbox="396 416 601 449" data-label="Equation-Block">
+<math display="block">\phi = -\frac{1+\sigma}{4\pi E(1-\sigma)} \operatorname{F} \cdot \operatorname{grad} \psi.</math>
+</div>
+<div data-bbox="117 454 581 470" data-label="Text">
+<p>Taking the solution <math>\psi = \frac{1}{2}r</math>, which has no singularities, we obtain</p>
+</div>
+<div data-bbox="362 475 636 506" data-label="Equation-Block">
+<math display="block">\mathbf{u}_1 = \operatorname{grad} \phi = \frac{1+\sigma}{8\pi E(1-\sigma)} \frac{(\operatorname{F} \cdot \mathbf{n}) \mathbf{n} - \operatorname{F}}{r},</math>
+</div>
+<div data-bbox="117 513 647 527" data-label="Text">
+<p>where <math>\mathbf{n}</math> is a unit vector parallel to the position vector <math>\mathbf{r}</math>. The final result is</p>
+</div>
+<div data-bbox="369 532 629 564" data-label="Equation-Block">
+<math display="block">\mathbf{u} = \frac{1+\sigma}{8\pi E(1-\sigma)} \frac{(3-4\sigma) \operatorname{F} + \mathbf{n}(\mathbf{n} \cdot \mathbf{F})}{r}.</math>
+</div>
+<div data-bbox="117 570 884 598" data-label="Text">
+<p>On putting this formula into the form (8.13) we obtain the Green's tensor for the equations of equilibrium of an infinite isotropic medium:†</p>
+</div>
+<div data-bbox="363 603 634 675" data-label="Equation-Block">
+<math display="block">\begin{aligned} G_{ik} &amp;= \frac{1+\sigma}{8\pi E(1-\sigma)} [(3-4\sigma)\delta_{ik} + n_i n_k] \frac{1}{r} \\ &amp;= \frac{1}{4\pi\mu} \left[ \frac{\delta_{ik}}{r} - \frac{1}{4(1-\sigma)} \frac{\partial^2 r}{\partial x_i \partial x_k} \right]. \end{aligned}</math>
+</div>
+<div data-bbox="119 701 361 717" data-label="Section-Header">
+<h2>§9. Solid bodies in contact</h2>
+</div>
+<div data-bbox="117 727 884 811" data-label="Text">
+<p>Let two solid bodies be in contact at a point which is not a singular point on either surface. Fig. 1a shows a cross-section of the two surfaces near the point of contact <math>O</math>. The surfaces have a common tangent plane at <math>O</math>, which we take as the <math>xy</math>-plane. We regard the positive <math>z</math>-direction as being into either body (i.e. in opposite directions for the two bodies) and denote the corresponding coordinates by <math>z</math> and <math>z'</math>.</p>
+</div>
+<div data-bbox="117 842 882 895" data-label="Footnote">
+<p>† The fact that the components of the tensor <math>G_{ik}</math> are first-order homogeneous functions of the coordinates <math>x, y, z</math> is evident from arguments of homogeneity applied to the form of equation (1), where the left-hand side is a linear combination of the second derivatives of the components of the vector <math>\mathbf{u}</math>, and the right-hand side is a third-order homogeneous function (<math>\delta(ar) = a^{-3}\delta(r)</math>).</p>
+</div>
+<div data-bbox="135 893 724 908" data-label="Footnote">
+<p>This property remains valid in the general case of an arbitrary anisotropic medium.</p>
+</div>

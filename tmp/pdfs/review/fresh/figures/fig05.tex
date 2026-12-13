@@ -1,0 +1,12 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small]
+\draw (0,0)--(0,-.85);
+\draw[decorate,decoration={random steps,segment length=5pt,amplitude=1pt}] (0,-.85)--(5,-.92);
+\draw (5,-.92)--(5,0)--(2.25,0);
+\draw[profile,fill=BodyBlue!7] (0,0)--(2.25,0) .. controls (3.35,0) and (4.12,.28) .. (4.94,.84)
+--(4.81,1.03) .. controls (4.01,.49) and (3.35,.23) .. (2.25,.23)--(0,.23)--cycle;
+\draw[thin,dashed,Guide] (0,0)--(2.25,0) (5,0)--(6.25,0) node[right] {$x$};
+\draw[thin,FieldTeal,->] (4.55,1.41)--(4.81,1.03);
+\draw[thin,FieldTeal,->] (5.2,.46)--(4.94,.84) node[above right] {$h$};
+\draw[thin,FieldTeal,{Latex[length=1mm]}-{Latex[length=1mm]}] (4.3,0)--(4.3,.476);
+\node[FieldTeal] at (4.58,.24) {$\zeta$};
+\end{tikzpicture}

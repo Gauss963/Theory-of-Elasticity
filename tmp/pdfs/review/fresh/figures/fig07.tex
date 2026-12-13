@@ -1,0 +1,9 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small]
+\draw[profile] (-.97,-2.94)--(0,0)--(.97,-2.94);
+\draw[profile,decorate,decoration={random steps,segment length=5pt,amplitude=1pt}] (-.97,-2.94)--(.97,-2.94);
+\draw[construction] (-1,0)--(0,0)--(0,-3.66);
+\draw[load arrow] (0,1.18)--node[left] {$F_1$} (0,0);
+\draw[load arrow] (0,0)--(1.12,0) node[right] {$F_2$};
+\draw[angle arc] (270:1.14) arc(270:288.26:1.14);
+\node[AngleInk] at (279.13:1.52) {$\alpha$};
+\end{tikzpicture}

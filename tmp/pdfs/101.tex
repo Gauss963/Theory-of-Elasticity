@@ -1,0 +1,81 @@
+% Source PDF 101
+(we shall see below that $\kappa_1^2 > 0$), whence $f(z) = B \sin \kappa_1 z + C \cos \kappa_1 z$. At the free surface of the slab ($z = h$) we must have $\sigma_{xy} = 0$, i.e.~$\partial u_{y1}/\partial z = 0$. At the bourdary between the two media ($z = 0$) the conditions are $u_{y1} = u_{y2}$, $\mu_1 \partial u_{y1}/\partial z = \mu_2 \partial u_{y2}/\partial z$, $\mu_1$ and $\mu_2$ being the moduli of rigidity for the two media. From these conditions we find three equations for $A$, $B$, $C$, and the compatibility condition is $\tan \kappa_1 h = \mu_2 \kappa_2 / \mu_1 \kappa_1$. This equation gives $\omega$ as an implicit function of $k$; it has solutions only for real $\kappa_1$ and $\kappa_2$, and so $c_{i2} > \omega/k > c_{i1}$. Hence we see that such waves can be propagated only if $c_{i2} > c_{i1}$.
+
+\problem Determine the depth of penetration and the velocity of surface waves propagated in the crystal direction [100] (cube edge) on the plane surface (001) (cube face) of a cubic crystal. The crystal is assumed to have highly anisotropic elastic properties, in the sense that, if $\eta = (\lambda_1 - \lambda_2)/2\lambda_3$, either (a) $\eta \gg 1$ or (b) $\eta \ll 1$. The elastic moduli are denoted as in \S{}23, Problem 1.†
+
+\solution We take the crystal surface as the $xy$-plane, with the medium in the half-space $z < 0$, and the wave propagated in the $x$-direction. As in the text, it can be shown that $u_y = 0$, i.e.~the displacement vector $\mathbf{u}$ is in the $xz$-plane. We seek it in the form
+\[u_z = ae^{\kappa z} e^{i(kx - \omega t)}, \quad u_x = ibe^{\kappa z} e^{i(kx - \omega t)}\tag{1}\]
+and use the ratios $\gamma = \kappa/k$ and $\Gamma = b/a = -i(u_x/u_z)_z = 0$; $\gamma$ measures the depth of penetration of the surface wave in units of the wavelength $1/k$, and $\Gamma$ gives the axis ratio of the wave polarization ellipse at the surface. The stress tensor components are
+\[\begin{aligned} \sigma_{xx} &= \lambda_1 u_{xx} + \lambda_2 u_{zz}, \\
+\sigma_{zz} &= \lambda_1 u_{zz} + \lambda_2 u_{xx}, \\
+\sigma_{xz} &= 2\lambda_3 u_{xz}. \end{aligned}\]
+The volume equations of motion (22.1) with $\mathbf{u}$ from (1) give the two algebraic equations
+\[\left. \begin{aligned} a(\lambda_2 + \lambda_3)\gamma + b(\lambda_3\gamma^2 - \lambda_1 + \rho U^2) &= 0, \\
+a(\lambda_1\gamma^2 - \lambda_3 + \rho U^2) - b(\lambda_2 + \lambda_3)\gamma &= 0, \end{aligned} \right\}\tag{2}\]
+where $U = \omega/k$ is the velocity of propagation.† Hence
+\[\Gamma = \frac{(\lambda_1 + \lambda_3)\gamma}{\lambda_1 - \lambda_3\gamma^2 - \rho U^2},\tag{3}\]
+and the compatibility condition for the two equations (2) gives
+\[\lambda_1 \lambda_3 \gamma^4 - \gamma^2 [\lambda_1 (\lambda_1 - \rho U^2) + \lambda_3 (\lambda_3 - \rho U^2) - (\lambda_2 + \lambda_3)^2] + (\lambda_1 - \rho U^2)(\lambda_3 - \rho U^2) = 0.\tag{4}\]
+This equation determines two values $\gamma_1$ and $\gamma_2$ for given values of $\omega$ and $k$.
+
+Accordingly, we now seek the displacement vector in the form
+\[\left. \begin{aligned} u_z &= (a_1 e^{\gamma_1 kz} + a_2 e^{\gamma_2 kz}) e^{i(kx - \omega t)}, \\
+u_x &= i(a_1 \Gamma_1 e^{\gamma_1 kz} + a_2 \Gamma_2 e^{\gamma_2 kz}) e^{i(kx - \omega t)}. \end{aligned} \right\}\tag{5}\]
+Substituting these expressions in the boundary conditions $\sigma_{xz} = \sigma_{zz} = 0$ for $z = 0$, we find the two equations
+\[\left. \begin{aligned} a_1 (1 + \Gamma_1 \gamma_1) + a_1 (1 + \Gamma_2 \gamma_2) &= 0, \\
+a_1 (\lambda_1 \gamma_1 - \lambda_2 \Gamma_1) + a_2 (\lambda_1 \gamma_2 - \lambda_2 \Gamma_2) &= 0. \end{aligned} \right\}\tag{6}\]
+The compatibility condition for these equations can be put, by means of (3), in the form
+\[\left. \begin{aligned} &(\lambda_2 + \rho U^2)(\lambda_3 - \rho U^2)\lambda_2 + \lambda_1^2 \lambda_3 \gamma_1^2 \gamma_2^2 + \\
+&+ \lambda_1 \lambda_2 (\gamma_1^2 + \gamma_2^2 + \gamma_1 \gamma_2)(\lambda_3 - \rho U^2) - \lambda_1 \lambda_3 (\lambda_2 + \rho U^2)\gamma_1 \gamma_2 \right\} (\gamma_4 - \gamma_2) = 0. \end{aligned}\tag{7}\]
+When $\gamma_1 \neq \gamma_2$, the factor $\gamma_1 - \gamma_2$ may be omitted. The sum $\gamma_1^2 + \gamma_2^2$ and the product $\gamma_1^2 \gamma_2^2$ are given by
+
+% Source PDF 102
+(a) When $\eta \gg 1$, $\lambda_3$ may be regarded as a small quantity. We then find from (7)
+\[\rho U^2 = \lambda_3 \left[ 1 - \frac{\lambda_1^2}{4\eta^2(\lambda_1 + \lambda_2)^2} \right].\]
+This velocity $U$ is much less than the velocity $\sqrt{(\lambda_1/\rho)}$ (see \S{}23, Problem 1(a)) of a longitudinal volume wave in the same direction, and in that sense the surface wave is slow, like the transverse volume waves. From (4), we then find the two values of $\gamma$:
+\[\gamma_1 = \left[ \frac{\lambda_1}{2\eta(\lambda_1 + \lambda_3)} \right]^{3/2} \ll 1, \quad \gamma_2 = \left[ \frac{2\eta(\lambda_1 + \lambda_3)}{\lambda_1} \right]^{1/2} \gg 1,\]
+and from (3)
+\[\Gamma_1 = \lambda_2 \gamma_1 / \lambda_1 \sim \eta^{-3/2} \ll 1, \quad \Gamma_2 = \lambda_1 \gamma_2 / \lambda_2 \sim \eta^{1/2} \gg 1.\]
+Lastly, from (6),
+\[a_1/a_2 = \Gamma_2 \gamma_2 = \lambda_1 \gamma_2^2 / \lambda_2 \sim \eta \gg 1.\]
+Thus, since $\gamma_1 \gg 1$ and $a_1 \gg a_2$, the depth of penetration of the surface wave is (on account of the first terms in (5)) much greater than the wavelength. \fn{The possibility of deeply penetrating slow surface waves in a crystal was first noted by S. V. Gerus and V. V. Tarasenko (1975).} Its polarization ellipse in the $xz$-plane is elongated in the direction of the $z$-axis normal to the surface ($\Gamma_1 \ll 1$).
+
+(b) When $\eta \ll 1$, $\lambda_1 - \lambda_2$ is small. Then, from (4),
+\[\rho U^2 = (\lambda_1 - \lambda_2) \left[ 1 - \frac{\eta(\lambda_1 + \lambda_3)}{2\lambda_1} \right].\]
+The values of $\gamma$ from (4) are now complex: $\gamma_{1,2} = \gamma' \pm i\gamma''$, where
+\[\gamma' = \frac{1}{2}\eta(1 + \lambda_3/\lambda_1), \quad \gamma'' = 1 - \frac{1}{2}\eta(1 + \lambda_3/\lambda_1).\]
+In consequence, $\Gamma_{1,2} = \pm i, a_1/a_2 = i$. In this case too, therefore, the wave is slow and deeply penetrating ($\gamma' \ll 1$). Since $\gamma$ is complex, the wave damping into the medium is here not monotonic but oscillatory; the oscillation period (in the $z$-direction) is $\sim 1/\gamma'' k$, about the same as the wavelength and therefore much less than the penetration depth.
+
+\section{Vibration of rods and plates}
+
+Waves propagated in thin rods and plates are fundamentally different from those propagated in a medium infinite in all directions. Here we are speaking of waves of length large compared with the thickness of the rod or plate. If the wavelength is small compared with this thickness, the rod or plate is effectively infinite in all directions as regards the propagation of the wave, and we return to the results obtained for infinite media.
+
+Waves in which the oscillations are parallel to the axis of the rod or the plane of the plate must be distinguished from those in which they are perpendicular to it. We shall begin by studying longitudinal waves in rods.
+
+A longitudinal deformation of the rod (uniform over any cross-section), with no external force on the sides of the rod, is a simple extension or compression. Thus longitudinal waves in a rod are simple extensions or compressions propagated along its length. In a simple extension, however, only the component $\sigma_{zz}$ of the stress tensor (the $z$-axis being along the rod) is different from zero; it is related to the strain tensor by $\sigma_{zz} = E u_{zz} = E \partial u_z / \partial z$ (see \S{}5). Substituting this in the general equation of motion $\rho u_z = \partial \sigma_{zk} / \partial x_k$, we find
+\[\frac{\partial^2 u_z}{\partial z^2} - \frac{\rho}{E} \frac{\partial^2 u_z}{\partial t^2} = 0. \tag{25.1}\]
+
+% Source PDF 103
+This is the equation of longitudinal vibrations in rods. We see that it is an ordinary wave equation. The velocity of propagation of longitudinal waves in rods is
+\[\sqrt{(E/\rho)}.\tag{25.2}\]
+Comparing this with the expression (22.4) for $c_l$, we see that it is less than the velocity of propagation of longitudinal waves in an infinite medium.
+
+Let us now consider longitudinal waves in thin plates. The equations of motion for such vibrations can be written down at once by substituting $-\rho h \partial^2 u_x / \partial t^2$ and $-\rho h \partial^2 u_y / \partial t^2$ for $P_x$ and $P_y$ in the equilibrium equations (13.4):
+\[\left. \begin{aligned} \frac{\rho}{E} \frac{\partial^2 u_x}{\partial t^2} &= \frac{1}{1-\sigma^2} \frac{\partial^2 u_x}{\partial x^2} + \frac{1}{2(1+\sigma)} \frac{\partial^2 u_x}{\partial y^2} + \frac{1}{2(1-\sigma)} \frac{\partial^2 u_y}{\partial x \partial y}, \\
+\frac{\rho}{E} \frac{\partial^2 u_y}{\partial t^2} &= \frac{1}{1-\sigma^2} \frac{\partial^2 u_y}{\partial y^2} + \frac{1}{2(1+\sigma)} \frac{\partial^2 u_y}{\partial x^2} + \frac{1}{2(1-\sigma)} \frac{\partial^2 u_x}{\partial x \partial y}. \end{aligned} \right\}\tag{25.3}\]
+We take the case of a plane wave propagated along the $x$-axis, i.e.~a wave in which the deformation depends only on the coordinate $x$, and not on $y$. Then equations (25.3) are much simplified, becoming
+\[\frac{\partial^2 u_x}{\partial t^2} - \frac{E}{\rho(1-\sigma^2)} \frac{\partial^2 u_x}{\partial x^2} = 0, \quad \frac{\partial^2 u_y}{\partial t^2} - \frac{E}{2\rho(1+\sigma)} \frac{\partial^2 u_y}{\partial x^2} = 0.\tag{25.4}\]
+We thus again obtain wave equations. The coefficients are different for $u_x$ and $u_y$. The velocity of propagation of a wave with oscillations parallel to the direction of propagation ($u_x$) is
+\[\sqrt{[E/\rho(1-\sigma^2)]}.\tag{25.5}\]
+The velocity for a wave ($u_y$) with oscillations perpendicular to the direction of propagation (but still in the plane of the plate) is equal to the velocity $c_l$ of transverse waves in an infinite medium.
+
+Thus we see that longitudinal waves in rods and plates are of the same nature as in an infinite medium, only the velocity being different; as before, it is independent of the frequency. Entirely different results are obtained for \emph{bending waves} in rods and plates, for which the oscillations are in a direction perpendicular to the axis of the rod or the plane of the plate, i.e.~involve bending.
+
+The equations for free oscillations of a plate can be written down at once from the equilibrium equation (12.5). To do so, we must replace $-P$ by the acceleration $\zeta$ multiplied by the mass $\rho h$ per unit area of the plate. This gives
+\[\rho \pdd{\zeta}{t} + (D/h) \Delta^2 \zeta = 0,\tag{25.6}\]
+where $\Delta$ is the two-dimensional Laplacian.
+
+Let us consider a monochromatic elastic wave, and accordingly seek a solution of equation (25.6) in the form
+\[\zeta = \text{constant} \times e^{i(\mathbf{k} \cdot \mathbf{r} - \omega t)},\tag{25.7}\]
+where the wave vector $\mathbf{k}$ has, of course, only two components, $k_x$ and $k_y$. Substituting in (25.6), we obtain the equation
+\[-\rho \omega^2 + D k^4 / h = 0.\]

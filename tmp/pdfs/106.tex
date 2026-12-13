@@ -1,0 +1,52 @@
+% Source PDF 106
+\problem Determine the characteristic vibrations of a rectangular plate with sides $a$ and $b$, with its edges supported.
+
+\solution Equation (25.6), on substituting $\zeta = \zeta_0(x, y) \cos(\omega t + \alpha)$, becomes
+\[\Delta^2 \zeta_0 - \kappa^4 \zeta_0 = 0,\]
+where $\kappa^4 = 12\rho(1 - \sigma^2)\omega^2/Eh^2$. We take the coordinate axes along the sides of the plate. The boundary conditions (12.11) become $\zeta = \partial^2 \zeta / \partial x^2 = 0$ for $x \neq 0$ and $a$,
+\[\zeta = \partial^2 \zeta / \partial y^2 = 0\]
+for $y = 0$ and $b$. The solution which satisfies these conditions is
+\[\zeta_0 = A \sin(m\pi x/a) \sin(n\pi y/b),\]
+where $m$ and $n$ are integers. The frequencies are given by
+\[\omega = h \sqrt{\frac{E}{12\rho(1 - \sigma^2)}} \pi^2 \left[ \frac{m^2}{a^2} + \frac{n^2}{b^2} \right].\]
+\problem Determine the characteristic frequencies for the vibration of a rectangular membrane with sides $a$ and $b$.
+
+\solution The equation for the vibration of a membrane is $T \Delta \zeta = \rho h \zeta$; cf.~the equilibrium equation (14.9). The edges of the membrane must be fixed, so that $\zeta = 0$. The corresponding solution for a rectangular membrane is
+\[\zeta = A \sin(m\pi x/a) \sin(n\pi y/b) \cos \omega t,\]
+where the characteristic frequencies are given by
+\[\omega^2 = \frac{T\pi^2}{\rho h} \left( \frac{m^2}{a^2} + \frac{n^2}{b^2} \right),\]
+$m$ and $n$ being integers.
+
+\problem Determine the velocity of propagation of torsional vibrations in a rod whose cross-section is a circle, an ellipse, or an equilateral triangle, and in a rod in the form of a long thin rectangular plate.
+
+\solution For a circular cross-section with radius $R$, the moment of inertia is $I = \frac{1}{2} \pi R^4$; $C$ is given in \S{}16, Problem 1, and we find the velocity to be $\sqrt{(\mu/\rho)}$, which is the same as the velocity $c_r$.
+
+Similarly (using the results of \S{}16, Problems 2 to 4), we find for a rod with an elliptical cross-section the velocity $[2ab/(a^2 + b^2)]c_r$, for one with an equilateral triangular cross-section $\sqrt{(3/5)}c_r$, and for one which is a long rectangular plate $(2h/d)c_r$. All these are less than $c_r$.
+
+\problem The surface of an incompressible fluid of infinite depth is covered by a thin elastic plate. Determine the relation between the wave number and the frequency for waves which are simultaneously propagated in the plate and near the surface of the fluid.
+
+\solution We take the plane of the plate as $z = 0$, and the $x$-axis in the direction of propagation of the wave; let the fluid be in $z < 0$. The equation of motion of the plate alone would be
+\[\rho_0 h \pdd{\zeta}{t} = -D \frac{\partial^4 \zeta}{\partial x^4},\]
+where $\rho_0$ is the volume density of the plate. When the fluid is present, the right-hand side of this equation must also include the force exerted by the fluid on unit area of the plate, i.e.~the pressure $p$ of the fluid. The pressure in the wave, however, can be expressed in terms of the velocity potential by $p = -\rho \partial \phi / \partial t$ (we neglect gravity). Hence we obtain
+\[\rho_0 h \pdd{\zeta}{t} = -D \frac{\partial^4 \zeta}{\partial x^4} - \left[ \rho \pd{\phi}{t} \right]_{z=0}.\tag{1}\]
+Next, the normal component of the fluid velocity at the surface must be equal to that of the plate, whence
+\[\partial \zeta / \partial t = [\partial \phi / \partial z]_{z=0}.\tag{2}\]
+The potential $\phi$ must satisfy everywhere in the fluid the equation
+\[\pdd{\phi}{x} + \pdd{\phi}{z} = 0.\tag{3}\]
+We seek $\zeta$ in the form of a trave
+
+% Source PDF 107
+surface wave $\phi = \phi_0 e^{i(k_x - \omega t)} e^{k_z x}$, which is damped in the interior of the fluid. Substituting these expressions in (1) and (2), we obtain two equations for $\phi_0$ and $\zeta_0$, and the compatibility condition is
+\[\omega^2 = \frac{Dk^5}{\rho + h\rho_0 k}.\]
+\section{Anharmonic vibrations}
+
+The whole of the theory of elastic vibrations given above is approximate to the extent that any theory of elasticity is so which is based on Hooke's law. It should be recalled that the theory begins from an expansion of the elastic energy as a power series with respect to the strain tensor, which includes terms up to and including the second order. The components of the stress tensor are then linear functions of those of the strain tensor, and the equations of motion are linear.
+
+The most characteristic property of elastic waves in this approximation is that any wave can be obtained by simple superposition (i.e.~as a linear combination) of separate monochromatic waves. Each of these is propagated independently, and could exist by itself without involving any other motion. We may say that the various monochromatic waves which are simultaneously propagated in a single medium do not interact with one another.
+
+These properties, however, no longer hold in subsequent approximations. The effects which appear in these approximations, though small, may be of importance as regards certain phenomena. They are usually called \emph{anharmonic effects}, since the corresponding equations of motion are non-linear and do not admit simple periodic (harmonic) solutions.
+
+We shall consider here anharmonic effects of the third order, arising from terms in the elastic energy which are cubic in the strains. It would be too cumbersome to write out the corresponding equations of motion in their general form. However, the nature of the resulting effects can be ascertained as follows. The cubic terms in the elastic energy give quadratic terms in the stress tensor, and therefore in the equations of motion. Let us suppose that all the linear terms in these equations are on the left-hand side, and all the quadratic terms on the right-hand side. Solving these equations by the method of successive approximations, we omit the quadratic terms in the first approximation. This leaves the ordinary linear equations, whose solution $\mathbf{u}_0$ can be put in the form of a superposition of monochromatic travelling waves: $\text{constant} \times e^{i(\mathbf{k} \cdot \mathbf{r} - \omega t)}$, with definite relations between $\omega$ and $\mathbf{k}$. On going to the second approximation, we must put $\mathbf{u} = \mathbf{u}_0 + \mathbf{u}_1$ and retain only the terms in $\mathbf{u}_0$ on the right-hand sides of the equations (the quadratic terms). Since $\mathbf{u}_0$, by definition, satisfies the homogeneous linear equations obtained by putting the right-hand sides equal to zero, the terms in $\mathbf{u}_0$ on the left-hand sides will cancel. The result is a set of inhomogeneous linear equations for the components of the vector $\mathbf{u}_1$, where the right-hand sides contain only known functions of the coordinates and time. These functions, which are obtained by substituting $\mathbf{u}_0$ for $\mathbf{u}$ in the right-hand sides of the original equations, are sums of terms each of which is proportional to
+\[e^{i[(\mathbf{k}_1 - \mathbf{k}_2) \cdot \mathbf{r} - (\omega_1 - \omega_2)t]}\]
+or
+\[e^{i[(\mathbf{k}_1 + \mathbf{k}_2) \cdot \mathbf{r} - (\omega_1 + \omega_2)t]},\]

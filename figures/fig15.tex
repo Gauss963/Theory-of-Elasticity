@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small]
+\draw[section hatch] (-.32,-.29) rectangle (0,.29);
+\draw[thin,dash dot,->] (0,1.57)--(0,-3.18) node[left] {$y$};
+\draw[thin,dash dot,->] (0,0)--(4.6,0) node[below] {$x$};
+% At T both control handles are collinear with the y-intercept I.
+\coordinate (I) at (0,1.085);
+\coordinate (T) at (2.54,-.82);
+\draw[profile] (0,0) .. controls (1.05,0) and ($(T)!.32!(I)$) .. (T)
+  .. controls ($(T)!-.21!(I)$) and (3.51,-1.65) .. (3.88,-2);
+\draw[FieldTeal,dash dot,semithick] (I)--(T);
+\fill[FieldTeal] (T) circle (1.25pt);
+\draw[angle arc] (I) ++(-90:.43) arc (-90:-36.8699:.43);
+\node[AngleInk] at ($(I)+(-63.435:.73)$) {$\theta$};
+\node[BodyBlue] at (1,-.49) {$l$};
+\draw[load arrow] (3.88,-2)--++(0,-1.06) node[right] {$f$};
+\end{tikzpicture}

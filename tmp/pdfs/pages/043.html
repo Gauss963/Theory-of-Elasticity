@@ -1,0 +1,42 @@
+<div data-bbox="120 67 147 83" data-label="Page-Header">40</div>
+<div data-bbox="343 66 660 84" data-label="Page-Header">The Equilibrium of Rods and Plates</div>
+<div data-bbox="849 66 889 83" data-label="Page-Header">§12</div>
+<div data-bbox="119 92 886 126" data-label="Text">
+<p>deformations inside it. The quantity <math>\zeta</math> is then the displacement of points on the plate, regarded as a surface, when it is bent.</p>
+</div>
+<div data-bbox="120 151 520 169" data-label="Section-Header">
+<h3>§12. The equation of equilibrium for a plate</h3>
+</div>
+<div data-bbox="119 177 886 212" data-label="Text">
+<p>The equation of equilibrium for a plate can be derived from the condition that its free energy be a minimum. To do so, we must calculate the variation of the expression (11.6).</p>
+</div>
+<div data-bbox="119 211 886 279" data-label="Text">
+<p>We divide the integral in (11.6) into two, and vary the two parts separately. The first integral can be written in the form <math>\int (\Delta\zeta)^2 df</math>, where <math>df = dx dy</math> is a surface element and <math>\Delta \equiv \partial^2/\partial x^2 + \partial^2/\partial y^2</math> is here (and in §§13, 14) the two-dimensional Laplacian. Varying this integral, we have</p>
+</div>
+<div data-bbox="214 286 785 415" data-label="Equation-Block">
+<math display="block">\begin{aligned} \delta \frac{1}{2} \int (\Delta\zeta)^2 df &amp;= \int \Delta\zeta \Delta \delta\zeta df \\ &amp;= \int \Delta\zeta \operatorname{div} \mathbf{grad} \delta\zeta df \\ &amp;= \int \operatorname{div} (\Delta\zeta \mathbf{grad} \delta\zeta) df - \int \mathbf{grad} \delta\zeta \cdot \mathbf{grad} \Delta\zeta df. \end{aligned}</math>
+</div>
+<div data-bbox="118 423 886 475" data-label="Text">
+<p>All the vector operators, of course, relate to the two-dimensional coordinate system <math>(x, y)</math>. The first integral on the right can be transformed into an integral along a closed contour enclosing the plate: <math>\dagger</math></p>
+</div>
+<div data-bbox="302 481 694 566" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int \operatorname{div} (\Delta\zeta \mathbf{grad} \delta\zeta) df &amp;= \oint \Delta\zeta (\mathbf{n} \cdot \mathbf{grad} \delta\zeta) dl \\ &amp;= \oint \Delta\zeta \frac{\partial \delta\zeta}{\partial n} dl, \end{aligned}</math>
+</div>
+<div data-bbox="118 574 803 592" data-label="Text">
+<p>where <math>\partial/\partial n</math> denotes differentiation along the outward normal to the contour.</p>
+</div>
+<div data-bbox="138 592 708 609" data-label="Text">
+<p>In the second integral we use the same transformation to obtain</p>
+</div>
+<div data-bbox="228 615 772 745" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int \mathbf{grad} \delta\zeta \cdot \mathbf{grad} \Delta\zeta df &amp;= \int \operatorname{div} (\delta\zeta \mathbf{grad} \Delta\zeta) df - \int \delta\zeta \Delta^2 \zeta df \\ &amp;= \oint \delta\zeta (\mathbf{n} \cdot \mathbf{grad} \Delta\zeta) dl - \int \delta\zeta \Delta^2 \zeta df \\ &amp;= \oint \delta\zeta \frac{\partial \Delta\zeta}{\partial n} dl - \int \delta\zeta \Delta^2 \zeta df. \end{aligned}</math>
+</div>
+<div data-bbox="118 752 458 769" data-label="Text">
+<p>Substituting these results, we find that</p>
+</div>
+<div data-bbox="236 775 886 814" data-label="Equation-Block">
+<math display="block">\delta \frac{1}{2} \int (\Delta\zeta)^2 df = \int \delta\zeta \Delta^2 \zeta df - \oint \delta\zeta \frac{\partial \Delta\zeta}{\partial n} dl + \oint \Delta\zeta \frac{\partial \delta\zeta}{\partial n} dl. \quad (12.1)</math>
+</div>
+<div data-bbox="118 843 886 910" data-label="Footnote">
+<p><math>\dagger</math> The transformation formula for two-dimensional integrals is exactly analogous to the one for three dimensions. The volume element <math>dV</math> is replaced by the surface element <math>df</math> (a scalar), and the surface element <math>df</math> is replaced by a contour element <math>dl</math> multiplied by the vector <math>\mathbf{n}</math> along the outward normal to the contour. The integral over <math>df</math> is converted into one over <math>dl</math> by replacing <math>df \partial/\partial x_i</math> by <math>n_i dl</math>. For instance, if <math>\phi</math> is a scalar, we have <math>\int \mathbf{grad} \phi df = \oint \phi \mathbf{n} dl</math>.</p>
+</div>

@@ -1,0 +1,11 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small]
+\begin{scope}[scale=.48]
+\foreach \j in {0,...,3}{
+  \draw[profile] plot[smooth,domain=-5:5,samples=33] ({\x*(1-.028*\j)}, {\j*.84+.32*(sqrt(2+\x*\x)-1.42)});}
+\foreach \side in {-1,1}{
+\foreach \i in {1,...,5}{
+  \pgfmathsetmacro{\top}{\i-.5*exp(-(\i-1))}
+  \draw[profile] (\side*\i,{.32*(sqrt(2+\i*\i)-1.42)}) -- ({\side*.916*\top},{2.52+.32*(sqrt(2+\top*\top)-1.42)});}}
+\draw[ForceRed,line width=1.2pt] (0,0)--(0,1.32);
+\end{scope}
+\end{tikzpicture}

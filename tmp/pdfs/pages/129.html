@@ -1,0 +1,45 @@
+<div data-bbox="121 69 157 85" data-label="Page-Header">126</div>
+<div data-bbox="444 67 554 83" data-label="Page-Header">Dislocations</div>
+<div data-bbox="845 66 884 83" data-label="Page-Header">§30</div>
+<div data-bbox="119 93 884 128" data-label="Text">
+<p>stress outside the segment <math>(a_1, a_2)</math> increases in the same manner as the ends of the segment are approached, e.g. for <math>x &gt; a_2</math></p>
+</div>
+<div data-bbox="374 136 625 173" data-label="Equation-Block">
+<math display="block">\sigma_{xy} \cong \frac{BD}{\sqrt{[(x-a_2)(a_2-a_1)]}}.</math>
+</div>
+<div data-bbox="119 182 884 215" data-label="Text">
+<p>In other words, the concentration of dislocations at the boundary leads to a stress concentration beyond the boundary.</p>
+</div>
+<div data-bbox="119 215 884 267" data-label="Text">
+<p>Let us now suppose that under the same conditions (obstacles at the fixed ends of the segment) there is also an external stress field <math>p(x)</math>. Let <math>\Omega_0(z)</math> denote a function of the form (30.7), and let us rewrite equation (30.5) divided by <math>\Omega_0^+ = -\Omega_0^-</math> as</p>
+</div>
+<div data-bbox="374 274 625 311" data-label="Equation-Block">
+<math display="block">\frac{\Omega^+(x)}{\Omega_0^+(x)} - \frac{\Omega^-(x)}{\Omega_0^-(x)} = \frac{2\omega(x)}{\Omega_0^+(x)}.</math>
+</div>
+<div data-bbox="119 320 510 338" data-label="Text">
+<p>A comparison of this with (30.6) shows that</p>
+</div>
+<div data-bbox="343 346 886 405" data-label="Equation-Block">
+<math display="block">\frac{\Omega(z)}{\Omega_0(z)} = \frac{1}{i\pi} \int_{a_1}^{a_2} \frac{\omega(\xi)}{\Omega_0^+(\xi)} \frac{d\xi}{\xi-z} + i\pi P(z), \quad (30.11)</math>
+</div>
+<div data-bbox="119 411 886 464" data-label="Text">
+<p>where <math>P(z)</math> is a polynomial. A solution which satisfies the condition <math>\Omega(\infty) = 0</math> is obtained by taking as <math>\Omega_0(z)</math> the function (30.8) and putting <math>P(z) = C</math>, a constant. The required function <math>\rho(x)</math> is hence found by means of (30.6), and the result is</p>
+</div>
+<div data-bbox="209 473 886 575" data-label="Equation-Block">
+<math display="block">\begin{aligned} \rho(x) = &amp; -\frac{1}{\pi^2 \sqrt{[(a_2-x)(x-a_1)]}} P \int_{a_1}^{a_2} \omega(\xi) \sqrt{[(a_2-\xi)(\xi-a_1)]} \frac{d\xi}{\xi-x} + \\ &amp; + \frac{C}{\sqrt{[(a_2-x)(x-a_1)]}}. \end{aligned} \quad (30.12)</math>
+</div>
+<div data-bbox="121 586 889 638" data-label="Text">
+<p>The constant <math>C</math> is determined by the condition (30.9). Here also <math>\rho(x)</math> increases as <math>(a_2-x)^{-1/2}</math> when <math>x \rightarrow a_2</math> (and similarly when <math>x \rightarrow a_1</math>), and a similar concentration of stresses occurs on the other side of the boundary.</p>
+</div>
+<div data-bbox="121 638 889 756" data-label="Text">
+<p>If there is an obstacle only on one side (at <math>a_2</math>, say) the required solution must satisfy the condition of finite stress for all <math>x &lt; a_2</math>, including the point <math>x = a_1</math>; the position of the latter point is not known beforehand and must be determined by solving the problem. With respect to <math>\Omega(z)</math> this means that <math>\Omega(a_1)</math> must be finite. Such a function (satisfying also the condition <math>\Omega(\infty) = 0</math>) is obtained from the same formula (30.11) by taking for <math>\Omega_0(z)</math> the function <math>\sqrt{[(z-a_1)/(a_2-z)]}</math>, which is also of the form (30.7), and putting <math>P(z) = 0</math> in (30.11). The result is</p>
+</div>
+<div data-bbox="308 757 888 814" data-label="Equation-Block">
+<math display="block">\rho(x) = -\frac{1}{\pi^2} \sqrt{\frac{x-a_1}{a_2-x}} P \int_{a_1}^{a_2} \sqrt{\frac{a_2-\xi}{\xi-a_1}} \frac{\omega(\xi) d\xi}{\xi-x}. \quad (30.13)</math>
+</div>
+<div data-bbox="123 824 888 861" data-label="Text">
+<p>When <math>x \rightarrow a_1</math>, <math>\rho(x)</math> tends to zero as <math>\sqrt{(x-a_1)}</math>. The total stress <math>\sigma_{xy}(x) + p(x)</math> tends to zero according to a similar law on the other side of the point <math>a_1</math>.</p>
+</div>
+<div data-bbox="123 859 889 912" data-label="Text">
+<p>Finally, let there be no obstacle at either end of the segment, and let the dislocations be constrained only by external stresses <math>p(x)</math>. The corresponding <math>\Omega(z)</math> is obtained by putting in (30.11) <math>\Omega_0(z) = \sqrt{[(a_2-z)(z-a_1)]}</math>, <math>P(z) = 0</math>. The condition <math>\Omega(\infty) = 0</math>, however, here</p>
+</div>

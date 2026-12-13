@@ -1,0 +1,42 @@
+<div data-bbox="121 66 147 82" data-label="Page-Header">58</div>
+<div data-bbox="344 66 659 84" data-label="Page-Header">The Equilibrium of Rods and Plates</div>
+<div data-bbox="848 68 887 85" data-label="Page-Header">§15</div>
+<div data-bbox="121 94 887 123" data-label="Text">
+<p><b>PROBLEM 3.</b> Determine the deformation of a hemispherical shell with clamped edges, convex downwards and filled with liquid (Fig. 11); the weight of the shell itself can be neglected in comparison with that of the liquid.</p>
+</div>
+<div data-bbox="368 142 627 262" data-label="Image"><img/></div>
+<div data-bbox="467 271 524 285" data-label="Caption">FIG. 11</div>
+<div data-bbox="137 306 284 320" data-label="Text">
+<p><b>SOLUTION.</b> We have</p>
+</div>
+<div data-bbox="311 325 689 395" data-label="Equation-Block">
+<math display="block">P_r = \rho_0 g R \cos \theta, \quad P_\theta = 0,</math>
+<math display="block">Q_z = 2\pi R^2 \int_0^\theta P_r \cos \theta \sin \theta \, d\theta = \frac{2}{3} \pi R^3 \rho_0 g (1 - \cos^3 \theta),</math>
+</div>
+<div data-bbox="120 403 658 420" data-label="Text">
+<p>where <math>\rho_0</math> is the density of the liquid. We find from (1) and (2) of Problem 1</p>
+</div>
+<div data-bbox="263 422 736 457" data-label="Equation-Block">
+<math display="block">\sigma_{\theta\theta} = \frac{R^2 \rho_0 g}{3h} \cdot \frac{1 - \cos^3 \theta}{\sin^2 \theta}, \quad \sigma_{\phi\phi} = \frac{R^2 \rho_0 g}{3h} \cdot \frac{-1 + 3 \cos \theta - 2 \cos^3 \theta}{\sin^2 \theta}.</math>
+</div>
+<div data-bbox="120 461 280 476" data-label="Text">
+<p>The displacements are</p>
+</div>
+<div data-bbox="308 480 691 555" data-label="Equation-Block">
+<math display="block">u_\theta = -\frac{R^3 \rho_0 g (1 + \sigma)}{3 E h} \sin \theta \left[ \frac{\cos \theta}{1 + \cos \theta} + \log(1 + \cos \theta) \right],</math>
+<math display="block">u_r = \frac{R^3 \rho_0 g (1 + \sigma)}{3 E h} \left[ \cos \theta \log(1 + \cos \theta) - 1 + \frac{3 \cos \theta}{1 + \sigma} \right].</math>
+</div>
+<div data-bbox="118 558 885 587" data-label="Text">
+<p>For <math>\theta = \frac{1}{2}\pi</math>, <math>u_r</math> is not zero as it should be. This means that the shell is actually so severely bent near the clamped edge that the above solution is invalid.</p>
+</div>
+<div data-bbox="118 596 886 625" data-label="Text">
+<p><b>PROBLEM 4.</b> A shell in the form of a spherical cap rests on a fixed support (Fig. 12). Determine the bending resulting from the weight <math>Q</math> of the shell.</p>
+</div>
+<div data-bbox="381 646 618 745" data-label="Image"><img/></div>
+<div data-bbox="465 757 525 771" data-label="Caption">FIG. 12</div>
+<div data-bbox="117 790 885 873" data-label="Text">
+<p><b>SOLUTION.</b> The main deformation occurs near the edge, which is bent as shown by the dashed line in Fig. 12. The displacement <math>u_\theta</math> is small compared with the radial displacement <math>u_r \equiv \zeta</math>. Since <math>\zeta</math> decreases rapidly as we move away from the supported edge, the deformation can be regarded as that of a long flat plate (with length <math>2\pi R \sin \alpha</math>). This deformation is composed of a bending and a stretching of the plate. The relative extension at each point is <math>\zeta/R</math> (<math>R</math> being the radius of the shell), and therefore the stretching energy is <math>E\zeta^2/2R^2</math> per unit volume. Using as the independent variable the distance <math>x</math> from the line of support, we have for the total stretching energy</p>
+</div>
+<div data-bbox="388 874 605 906" data-label="Equation-Block">
+<math display="block">F_{1,p1} = 2\pi R \sin \alpha \frac{Eh}{2R^2} \int \zeta^2 \, dx.</math>
+</div>

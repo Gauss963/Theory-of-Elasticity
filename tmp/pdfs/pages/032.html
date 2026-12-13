@@ -1,0 +1,69 @@
+<div data-bbox="117 66 143 83" data-label="Page-Header">
+<p>§9</p>
+</div>
+<div data-bbox="398 65 600 81" data-label="Page-Header">
+<p>Solid bodies in contact</p>
+</div>
+<div data-bbox="855 66 884 81" data-label="Page-Header">
+<p>29</p>
+</div>
+<div data-bbox="117 93 197 110" data-label="Text">
+<p><math>\phi(x, y, z)</math></p>
+</div>
+<div data-bbox="157 109 779 166" data-label="Equation-Block">
+<math display="block">= \pi \rho abc \int_0^\infty \left\{ 1 - \frac{x^2}{a^2 + \xi} - \frac{y^2}{b^2 + \xi} - \frac{z^2}{c^2 + \xi} \right\} \sqrt{\{(a^2 + \xi)(b^2 + \xi)(c^2 + \xi)\}} d\xi</math>
+</div>
+<div data-bbox="117 175 884 208" data-label="Text">
+<p>In the limiting case of an ellipsoid which is very much flattened in the z-direction (<math>c \rightarrow 0</math>), we have</p>
+</div>
+<div data-bbox="219 218 779 274" data-label="Equation-Block">
+<math display="block">\phi(x, y) = \pi \rho abc \int_0^\infty \left\{ 1 - \frac{x^2}{a^2 + \xi} - \frac{y^2}{b^2 + \xi} \right\} \sqrt{\{(a^2 + \xi)(b^2 + \xi)\xi\}} d\xi</math>
+</div>
+<div data-bbox="117 283 884 318" data-label="Text">
+<p>in passing to the limit <math>c \rightarrow 0</math> we must, of course, put <math>z = 0</math> for points inside the ellipsoid. The potential <math>\phi(x, y, z)</math> can also be written as</p>
+</div>
+<div data-bbox="269 328 723 368" data-label="Equation-Block">
+<math display="block">\phi(x, y, z) = \iiint \frac{\rho dx' dy' dz'}{\sqrt{\{(x - x')^2 + (y - y')^2 + (z - z')^2\}}} d\xi</math>
+</div>
+<div data-bbox="117 380 887 416" data-label="Text">
+<p>where the integration is over the volume of the ellipsoid. In passing to the limit <math>c \rightarrow 0</math>, we must put <math>z = z' = 0</math> in the radicand; integrating over <math>z'</math> between the limits</p>
+</div>
+<div data-bbox="371 421 634 441" data-label="Equation-Block">
+<math display="block">\pm c \sqrt{\{1 - (x'^2/a^2) - (y'^2/b^2)\}},</math>
+</div>
+<div data-bbox="117 442 210 458" data-label="Text">
+<p>we obtain</p>
+</div>
+<div data-bbox="314 455 690 495" data-label="Equation-Block">
+<math display="block">\phi(x, y) = 2\rho c \int \frac{dx' dy'}{r} \sqrt{\left(1 - \frac{x'^2}{a^2} - \frac{y'^2}{b^2}\right)} d\xi</math>
+</div>
+<div data-bbox="117 496 177 512" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="375 509 628 529" data-label="Equation-Block">
+<math display="block">r = \sqrt{\{(x - x')^2 + (y - y')^2\}},</math>
+</div>
+<div data-bbox="117 538 588 556" data-label="Text">
+<p>and the integration is over the area inside the ellipse</p>
+</div>
+<div data-bbox="417 561 588 579" data-label="Equation-Block">
+<math display="block">x'^2/a^2 + y'^2/b^2 = 1.</math>
+</div>
+<div data-bbox="117 588 687 607" data-label="Text">
+<p>Equating the two expressions for <math>\phi(x, y)</math>, we obtain the identity</p>
+</div>
+<div data-bbox="261 611 891 717" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp; \iint \frac{dx' dy'}{r} \sqrt{\left(1 - \frac{x'^2}{a^2} - \frac{y'^2}{b^2}\right)} \\ &amp;= \frac{1}{2} \pi ab \int_0^\infty \left(1 - \frac{x^2}{a^2 + \xi} - \frac{y^2}{b^2 + \xi}\right) \sqrt{\{(a^2 + \xi)(b^2 + \xi)\xi\}} d\xi \end{aligned} \quad (9.8)</math>
+</div>
+<div data-bbox="121 724 892 794" data-label="Text">
+<p>Comparing this relation with equation (9.7), we see that the right-hand sides are quadratic functions of <math>x</math> and <math>y</math> of the same form, and the left-hand sides are integrals of the same form. We can therefore deduce immediately that the region of contact (i.e. the region of integration in (9.7)) is bounded by an ellipse of the form</p>
+</div>
+<div data-bbox="451 799 892 834" data-label="Equation-Block">
+<math display="block">\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1 \quad (9.9)</math>
+</div>
+<div data-bbox="123 846 573 865" data-label="Text">
+<p>and that the function <math>P_z(x, y)</math> must be of the form</p>
+</div>
+<div data-bbox="336 868 679 907" data-label="Equation-Block">
+<math display="block">P_z(x, y) = \text{constant} \times \sqrt{\left(1 - \frac{x^2}{a^2} - \frac{y^2}{b^2}\right)}.</math>
+</div>

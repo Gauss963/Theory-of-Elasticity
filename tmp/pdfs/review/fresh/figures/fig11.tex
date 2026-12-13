@@ -1,0 +1,8 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small]
+\draw[profile] (-2.55,0) arc(180:360:2.55);
+\foreach \x in {-2.55,2.55}\fill[Guide] (\x-.23,0) rectangle (\x+.23,.34);
+\draw[construction] (-2.55,0)--(2.55,0) (0,-2.55)--(0,0)--(-69:2.55);
+\draw[load arrow] (-69:2.55)--(-69:3.5) node[right] {$P$};
+\draw[angle arc] (-90:.91) arc(-90:-69:.91);
+\node[AngleInk] at (-79.5:1.31) {$\theta$};
+\end{tikzpicture}

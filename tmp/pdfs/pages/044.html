@@ -1,0 +1,38 @@
+<div data-bbox="117 65 153 83" data-label="Page-Header">§12</div>
+<div data-bbox="327 65 670 84" data-label="Page-Header">The equation of equilibrium for a plate</div>
+<div data-bbox="858 66 887 83" data-label="Page-Header">41</div>
+<div data-bbox="428 96 579 212" data-label="Figure"><img/></div>
+<div data-bbox="477 223 528 237" data-label="Caption">FIG. 3</div>
+<div data-bbox="117 254 887 305" data-label="Text">
+<p>The transformation of the variation of the second integral in (11.6) is somewhat more lengthy. This transformation is conveniently effected in components, and not in vector form. We have</p>
+</div>
+<div data-bbox="288 311 720 396" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp; \delta \iint \left( \left( \frac{\partial^2 \zeta}{\partial x \partial y} \right)^2 - \frac{\partial^2 \zeta}{\partial x^2} \frac{\partial^2 \zeta}{\partial y^2} \right) df \\ &amp;= \iint \left\{ 2 \frac{\partial^2 \zeta}{\partial x \partial y} \frac{\partial^2 \zeta}{\partial x \partial y} - \frac{\partial^2 \zeta}{\partial x^2} \frac{\partial^2 \zeta}{\partial y^2} - \frac{\partial^2 \zeta}{\partial x^2} \frac{\partial^2 \zeta}{\partial y^2} \right\} df. \end{aligned}</math>
+</div>
+<div data-bbox="117 404 380 422" data-label="Text">
+<p>The integrand can be written</p>
+</div>
+<div data-bbox="261 428 750 467" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial x} \left( \frac{\partial \delta \zeta}{\partial y} \frac{\partial^2 \zeta}{\partial x \partial y} - \frac{\partial \delta \zeta}{\partial x} \frac{\partial^2 \zeta}{\partial y^2} \right) + \frac{\partial}{\partial y} \left( \frac{\partial \delta \zeta}{\partial x} \frac{\partial^2 \zeta}{\partial x \partial y} - \frac{\partial \delta \zeta}{\partial y} \frac{\partial^2 \zeta}{\partial x^2} \right),</math>
+</div>
+<div data-bbox="117 475 887 510" data-label="Text">
+<p>i.e. as the (two-dimensional) divergence of a certain vector. The variation can therefore be written as a contour integral:</p>
+</div>
+<div data-bbox="198 515 889 601" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp; \delta \iint \left( \left( \frac{\partial^2 \zeta}{\partial x \partial y} \right)^2 - \frac{\partial^2 \zeta}{\partial x^2} \frac{\partial^2 \zeta}{\partial y^2} \right) df = \oint dl \sin \theta \left\{ \frac{\partial \delta \zeta}{\partial x} \frac{\partial^2 \zeta}{\partial x \partial y} - \frac{\partial \delta \zeta}{\partial y} \frac{\partial^2 \zeta}{\partial x^2} \right\} + \\ &amp; + \oint dl \cos \theta \left\{ \frac{\partial \delta \zeta}{\partial y} \frac{\partial^2 \zeta}{\partial x \partial y} - \frac{\partial \delta \zeta}{\partial x} \frac{\partial^2 \zeta}{\partial y^2} \right\}, \end{aligned} \quad (12.2)</math>
+</div>
+<div data-bbox="117 608 823 627" data-label="Text">
+<p>where <math>\theta</math> is the angle between the <math>x</math>-axis and the normal to the contour (Fig. 3).</p>
+</div>
+<div data-bbox="117 625 889 661" data-label="Text">
+<p>The derivatives of <math>\delta \zeta</math> with respect to <math>x</math> and <math>y</math> are expressed in terms of its derivatives along the normal <math>\mathbf{n}</math> and the tangent <math>\mathbf{l}</math> to the contour:</p>
+</div>
+<div data-bbox="388 668 625 750" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{\partial}{\partial x} &amp;= \cos \theta \frac{\partial}{\partial n} - \sin \theta \frac{\partial}{\partial l}, \\ \frac{\partial}{\partial y} &amp;= \sin \theta \frac{\partial}{\partial n} + \cos \theta \frac{\partial}{\partial l}. \end{aligned}</math>
+</div>
+<div data-bbox="120 759 383 776" data-label="Text">
+<p>Then formula (12.2) becomes</p>
+</div>
+<div data-bbox="228 781 784 912" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp; \delta \iint \left( \left( \frac{\partial^2 \zeta}{\partial x \partial y} \right)^2 - \frac{\partial^2 \zeta}{\partial x^2} \frac{\partial^2 \zeta}{\partial y^2} \right) df \\ &amp;= \oint dl \frac{\partial \delta \zeta}{\partial n} \left\{ 2 \sin \theta \cos \theta \frac{\partial^2 \zeta}{\partial x \partial y} - \sin^2 \theta \frac{\partial^2 \zeta}{\partial x^2} - \cos^2 \theta \frac{\partial^2 \zeta}{\partial y^2} \right\} + \\ &amp; + \oint dl \frac{\partial \delta \zeta}{\partial l} \left\{ \sin \theta \cos \theta \left( \frac{\partial^2 \zeta}{\partial y^2} - \frac{\partial^2 \zeta}{\partial x^2} \right) + (\cos^2 \theta - \sin^2 \theta) \frac{\partial^2 \zeta}{\partial x \partial y} \right\}. \end{aligned}</math>
+</div>

@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small]
+\draw[section hatch] (-.28,-.31) rectangle (.28,0);
+\draw[thin,dash dot,->] (0,0)--(0,4.94) node[left] {$y$};
+\draw[thin,dash dot,->] (0,0)--(3.6,0) node[right] {$x$};
+\coordinate (I) at (0,1.76);
+\coordinate (T) at (1.15,3.14);
+\draw[profile] (0,0) .. controls (0,1.38) and ($(T)!.62!(I)$) .. (T)
+  .. controls ($(T)!-.48!(I)$) and (2.18,4.12) .. (2.78,4.44);
+\draw[FieldTeal,dashed,semithick] (I)--(T);
+\fill[FieldTeal] (T) circle (1.25pt);
+\draw[angle arc] (I) ++(90:.63) arc (90:50.1944:.63);
+\node[AngleInk] at ($(I)+(70.0972:.92)$) {$\theta$};
+\draw[load arrow] (2.78,4.44)--++(0,-1.5) node[right] {$f$};
+\end{tikzpicture}

@@ -1,0 +1,11 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small]
+\draw[thin,dash dot,Guide] (0,-1.72)--(0,2.05) node[left] {$z$}
+   (-2.2,0)--(2.23,0) node[below] {$x$};
+\foreach \h in {-.54,.54}{
+  \draw[profile,yshift=\h cm] (-1.66,.37) parabola bend (0,0) (1.66,.37);}
+\draw[construction] (-1.66,.37) parabola bend (0,0) (1.66,.37);
+\draw[FieldTeal,thin,<->] (-.25,-.532)--(-.25,.548);
+\node[FieldTeal,fill=white,inner sep=1.4pt] at (-.55,.06) {$h$};
+\draw[thin,FieldTeal,{Latex[length=1mm]}-{Latex[length=1mm]}] (1.6,0)--(1.6,.344);
+\node[FieldTeal] at (1.9,.3) {$\zeta$};
+\end{tikzpicture}

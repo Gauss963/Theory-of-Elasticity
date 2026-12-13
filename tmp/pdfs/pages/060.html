@@ -1,0 +1,72 @@
+<div data-bbox="121 67 157 84" data-label="Page-Header">§15</div>
+<div data-bbox="402 67 603 84" data-label="Page-Header">Deformations of shells</div>
+<div data-bbox="860 68 890 84" data-label="Page-Header">57</div>
+<div data-bbox="119 93 890 127" data-label="Text">
+<p>changes in the shape of the shell increase in size spontaneously. This value may be defined as that which gives <math>H \sim h</math> in (15.7):</p>
+</div>
+<div data-bbox="439 127 890 145" data-label="Equation-Block">
+<math display="block">p_{cr} \sim Eh^2/R^2, \quad (15.8)</math>
+</div>
+<div data-bbox="119 153 890 187" data-label="Text">
+<p>We shall add to the above brief account of shell theory only a few simple examples in the following Problems.</p>
+</div>
+<div data-bbox="453 215 553 228" data-label="Section-Header">
+<h3>PROBLEMS</h3>
+</div>
+<div data-bbox="119 234 890 261" data-label="Text">
+<p><b>PROBLEM 1.</b> Derive the equations of equilibrium for a spherical shell (with radius <math>R</math>) deformed symmetrically about an axis through its centre.</p>
+</div>
+<div data-bbox="119 266 892 305" data-label="Text">
+<p><b>SOLUTION.</b> We take as two-dimensional coordinates on the surface of the shell the angles <math>\theta</math>, <math>\phi</math> in a system of spherical polar coordinates, whose origin is at the centre of the sphere and polar axis along the axis of symmetry of the deformed shell.</p>
+</div>
+<div data-bbox="119 304 892 332" data-label="Text">
+<p>Let <math>P_r</math> be the external radial force per unit surface area. This force must be balanced by a radial resultant of internal stresses acting tangentially on an element of the shell. The condition is</p>
+</div>
+<div data-bbox="428 336 890 351" data-label="Equation-Block">
+<math display="block">h(\sigma_{\phi\phi} + \sigma_{\theta\theta})/R = P_r. \quad (1)</math>
+</div>
+<div data-bbox="119 355 890 383" data-label="Text">
+<p>This equation is exactly analogous to Laplace's equation for the pressure difference between two media caused by surface tension at the surface of separation.</p>
+</div>
+<div data-bbox="119 381 890 421" data-label="Text">
+<p>Next, let <math>Q_z(\theta)</math> be the resultant of all external forces on the part of the shell lying above the co-latitude <math>\theta</math>; this resultant is along the polar axis. The force <math>Q_z(\theta)</math> must be balanced by the projection on the polar axis of the stresses <math>2\pi R h \sigma_{\theta\theta} \sin \theta</math> acting on the cross-section <math>2\pi R h \sin \theta</math> of the shell at that latitude. Hence</p>
+</div>
+<div data-bbox="419 425 890 440" data-label="Equation-Block">
+<math display="block">2\pi R h \sigma_{\theta\theta} \sin^2 \theta = Q_z(\theta). \quad (2)</math>
+</div>
+<div data-bbox="137 444 890 460" data-label="Text">
+<p>Equations (1) and (2) determine the stress distribution, and the strain tensor is then given by the formulae</p>
+</div>
+<div data-bbox="292 464 890 479" data-label="Equation-Block">
+<math display="block">u_{\theta\theta} = (\sigma_{\theta\theta} - \sigma_{\phi\phi})/E, \quad u_{\phi\phi} = (\sigma_{\phi\phi} - \sigma_{\theta\theta})/E, \quad u_{\theta\phi} = 0. \quad (3)</math>
+</div>
+<div data-bbox="119 483 572 498" data-label="Text">
+<p>Finally, the displacement vector is obtained from the equations</p>
+</div>
+<div data-bbox="337 502 890 533" data-label="Equation-Block">
+<math display="block">u_{\theta\theta} = \frac{1}{R} \left( \frac{du_\theta}{d\theta} + u_r \right), \quad u_{\theta\phi} = \frac{1}{R} (u_\theta \cos \theta + u_r). \quad (4)</math>
+</div>
+<div data-bbox="119 538 890 566" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the deformation under its own weight of a hemispherical shell convex upwards, the edge of which moves freely on a horizontal support (Fig. 10).</p>
+</div>
+<div data-bbox="365 580 657 687" data-label="Image"><img/></div>
+<div data-bbox="480 699 541 713" data-label="Caption">
+<p>FIG. 10</p>
+</div>
+<div data-bbox="119 725 890 752" data-label="Text">
+<p><b>SOLUTION.</b> We have <math>P_r = -\rho g h \cos \theta</math>, <math>Q_z = -2\pi R^2 \rho g h (1 - \cos \theta)</math>; <math>Q_z</math> is the total weight of the shell above the circle of co-latitude <math>\theta</math>. From (1) and (2) of Problem 1 we find</p>
+</div>
+<div data-bbox="317 757 688 786" data-label="Equation-Block">
+<math display="block">\sigma_{\theta\theta} = -\frac{R\rho g}{1 + \cos \theta}, \quad \sigma_{rr} = R\rho g \left( \frac{1}{1 + \cos \theta} - \cos \theta \right).</math>
+</div>
+<div data-bbox="119 792 890 820" data-label="Text">
+<p>From (3) we calculate <math>u_{\phi\phi}</math> and <math>u_{\theta\theta}</math>, and then obtain <math>u_\theta</math> and <math>u_r</math> from (4); the constant in the integration of the first equation (4) is chosen so that for <math>\theta = \frac{1}{2}\pi</math> we have <math>u_\theta = 0</math>. The result is</p>
+</div>
+<div data-bbox="306 822 707 889" data-label="Equation-Block">
+<math display="block">u_\theta = \frac{R^2 \rho g (1 + \sigma)}{E} \left\{ \frac{\cos \theta}{1 + \cos \theta} + \log(1 + \cos \theta) \right\} \sin \theta,</math>
+<math display="block">u_r = \frac{R^2 \rho g (1 + \sigma)}{E} \left\{ 1 - \frac{2 + \sigma}{1 + \sigma} \cos \theta - \cos \theta \log(1 + \cos \theta) \right\}.</math>
+</div>
+<div data-bbox="119 894 663 911" data-label="Text">
+<p>The value of <math>u_r</math> for <math>\theta = \frac{1}{2}\pi</math> gives the horizontal displacement of the support.</p>
+</div>
+<div data-bbox="123 921 160 931" data-label="Page-Footer">TOE-C</div>

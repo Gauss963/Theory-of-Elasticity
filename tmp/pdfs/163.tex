@@ -1,0 +1,199 @@
+% Source PDF 163
+would move with a constant entropy. The entropy conservation equation would be simply the entropy continuity equation:
+\[\partial S / \partial t + \divg (Sv) = 0,\]
+where $S$ is the entropy per unit volume and $Sv$ the entropy flux density. \fn{This equation can be put in the equivalent form which expresses the constancy of the entropy per unit mass transported by the liquid particles. $2R$ itself is, as in \S{}34, the rate of dissipation of mechanical energy ($FM$, \S{}79).} When dissipative processes are included, the entropy equation becomes
+\[\pd{S}{t} + \divg (Sv + \mathbf{q}/T) = 2R/T.\tag{41.8}\]
+Here $R$ is the dissipative function, and $2R/T$ gives the rate of increase of entropy; it is a quadratic form in the components of the tensor $v_{ik}$, the vector $\mathbf{h}$, and the temperature gradient vector $\nabla T$. The vector $\mathbf{q}$ is the heat flux density, related to the thermal conductivity. The components of this vector are linear functions of the temperature gradient components:
+\[q_i = -\kappa_{ik} \partial_k T.\tag{41.9}\]
+In a nematic medium, the thermal conductivity coefficient tensor $\kappa_{ik}$ has two independent components and may be put in the form
+\[\kappa_{ik} = \kappa_{\parallel} n_i n_k + \kappa_{\perp} (\delta_{ik} - n_i n_k),\tag{41.10}\]
+where $\kappa_{\parallel}$ and $\kappa_{\perp}$ describe the thermal conductivity in the directions longitudinal and transverse relative to $\mathbf{n}$.
+
+The energy conservation law in hydrodynamics is expressed by
+\[\pd{}{t} \left( \frac{1}{2} \rho v^2 + E \right) + \divg  \mathbf{Q} = 0,\tag{41.11}\]
+where $E$ is the internal energy density and $\mathbf{Q}$ the energy flux density. The energy density is $E = E_0 + E_d$, where $E_0(\rho, S)$ relates to the undeformed homogeneous medium and $E_d$ is due to the distortion of the field $\mathbf{n}(r)$. According to the remark at the end of \S{}37, $E_d$ is the same as the free energy $F_d$ (37.1), except that the elastic moduli $K_1, K_2, K_3$ are supposed to be expressed in terms of the density and the entropy, not the temperature.
+
+The energy conservation law is, of course, contained in the equations of motion. We shall use it to establish the relation between the function $R$, the tensor $\sigma_{ik}$ and the vector $\mathbf{N}$ defined above.
+
+We expand the time derivative in (41.11), using the thermodynamic relations
+\[(\partial E / \partial S)_{\rho, \mathbf{n}} = T, \quad (\partial E / \partial \rho)_{S, \mathbf{n}} = \mu,\]
+\[\frac{d}{dt} (S/\rho) = \pd{}{t} (S/\rho) + (v \cdot \nabla) (S/\rho) = 0,\]
+
+% Source PDF 164
+where $\mu$ is the chemical potential.\fn{It should be emphasized that $E$ relates to a specified (unit) volume; the number $N$ of particles (molecules) in that volume is variable. In SP 1, the chemical potential is everywhere relative to one particle, i.e.~is defined as $\mu = \partial E / \partial N$. Since $N = \rho/m$, where $m$ is the mass of one molecule, the definition used here differs from that in SP 1 only by a factor $m$. To avoid misunderstanding when comparing with the thermodynamic identity (3.2a), note that $E$ here is the internal energy per unit volume in the strict sense, whereas in \S{} 3 $\mathcal{E}$ was defined as the energy of the matter in unit volume of the undeformed body.} Then
+\[\pd{}{t} (\frac{1}{2}\rho v^2 + E) = \frac{1}{2}v^2 \pd{\rho}{t} + \rho \mathbf{v} \cdot \frac{\partial \mathbf{v}}{\partial t} + \mu \pd{\rho}{t} + T \pd{S}{t} + \left( \pd{E_d}{t} \right)_{\rho, s}\tag{41.12}\]
+Let us consider separately the last term. With $\Pi_{ki}$ from (37.6), we write
+\[\begin{aligned} \left( \pd{E_d}{t} \right)_{\rho, s} &= \left( \frac{\partial E_d}{\partial n_i} \right)_{\rho, s} \pd{n_i}{t} + \Pi_{ki} \partial_k \pd{n_i}{t} \\
+&= \left\{ \frac{\partial E_d}{\partial n_i} - \partial_k \Pi_{ki} \right\} \pd{n_i}{t} + \partial_k \left( \Pi_{ki} \pd{n_i}{t} \right) \\
+&= -\mathbf{h} \cdot \partial \mathbf{n} / \partial t + \partial_k (\Pi_{ki} \partial n_i / \partial t); \end{aligned}\]
+here we replace $\mathbf{H}$ by $\mathbf{h}$, since the longitudinal part of $\mathbf{H}$ disappears at once by virtue of the equation $\mathbf{n} \cdot \partial \mathbf{n} / \partial t = 0$. Substituting $\partial \mathbf{n} / \partial t$ from (41.3), we write
+\[\left( \pd{E_d}{t} \right)_{\rho, s} = (v_k \partial_k n_i + \Omega_{ik} n_k - \lambda v_{ik} n_k) h_i - \mathbf{N} \cdot \mathbf{h} + \divg (\dots)\]
+and, separating another total divergence,
+\[\left( \pd{E_d}{t} \right)_{\rho, s} = -\mathbf{G} \cdot \mathbf{v} - h^2 / \gamma + \divg (\dots),\tag{41.13}\]
+where
+\[G_i = -h_k \partial_i n_k + \frac{1}{2} \partial_k (n_i h_k - n_k h_i) - \frac{1}{2} \lambda \partial_k (n_i h_k + n_k h_i).\tag{41.14}\]
+Here and henceforward, the total divergences are not written in full, so as to make the formulae less complicated; these terms are not important in solving the problem stated, though we shall return to them at the end of the section.
+
+The expression (41.14) can be written as
+\[G_i = \partial_k \sigma_{ik}^{(r)} + (\partial_i E_d)_{\rho, s},\tag{41.15}\]
+where
+\[\sigma_{ik}^{(r)} = -\Pi_{kl} \partial_i n_l - \frac{1}{2} \lambda (n_i h_k + n_k h_i) + \frac{1}{2} (n_i h_k - n_k h_i).\tag{41.16}\]
+The transformation makes use of the equation
+\[(\partial_i E_d)_{\rho, s} = (\partial E_d / \partial n_k) \partial_i n_k + \Pi_{lk} \partial_i \partial_l n_k.\]
+The definition of the tensor $\sigma_{ik}^{(r)}$ is not unique: the expression (41.15) is unchanged if we add to $\sigma_{ik}^{(r)}$ any term $\partial_i \chi_{ilk}$, where $\chi_{ilk}$ is any tensor antisymmetrical in the last pair of suffixes ($\chi_{ilk} = -\chi_{ikl}$). Although the tensor (41.16) is not symmetrical, it can be made so by adding a term of this form with an appropriate choice of the tensor $\chi_{ilk}$. The practical execution of this quite laborious operation will be left till the end of the section. Here, we will continue with the derivation of the equations of motion, assuming that $\sigma_{ik}^{(r)}$ has already been symmetrized.
+
+% Source PDF 165
+Substituting (41.15) in (41.13) and separating in one term a total divergence (using the symmetry of $\sigma_{ik}^{(r)}$), we get\fn{Since $E_0 = E_0(\rho, S)$, $(\partial_i E_d)_{\rho, S} = (\partial_i E)_{\rho, S}$.}
+\[\left( \pd{E_d}{t} \right)_{\rho, S} = -\mathbf{N} \cdot \mathbf{h} + \sigma_{ik}^{(r)} v_{ik} - (\partial_i E)_{\rho, S} v_i + \divg (\dots).\tag{41.17}\]
+Lastly, substituting in (41.12) the time derivatives from (41.5), (41.7), (41.8) and (41.17), and expressing the partial derivative (with $\rho$ and $S$ constant) of $E$ in terms of the total derivative by
+\[\partial_i E = (\partial_i E)_{\rho, S} + \mu \partial_i \rho + T \partial_i S,\]
+we find after some algebra (separating total divergences)
+\[\pd{}{t} \left( \frac{1}{2} \rho \mathbf{v}^2 + E \right) = -\sigma_{ik}' v_{ik} - \mathbf{N} \cdot \mathbf{h} + (1/T) \mathbf{q} \cdot \nabla T + 2R + \divg (\dots),\tag{41.18}\]
+where $\sigma_{ik}'$ is related to $\sigma_{ik}$ by
+\[\sigma_{ik} = -p \delta_{ik} + \sigma_{ik}^{(r)} + \sigma_{ik}',\tag{41.19}\]
+and the pressure is thermodynamically defined:
+\[p = \rho \mu - E + TS;\tag{41.20}\]
+$\rho \mu = \Phi$ is the thermodynamic potential (Gibbs free energy) of unit volume of material and determines, as it should, the isotropic part of the stress tensor.
+
+Comparison of (41.18) with the energy conservation equation (41.10) shows that
+\[2R = \sigma_{ik}' v_{ik} + \mathbf{N} \cdot \mathbf{h} - (1/T) \mathbf{q} \cdot \nabla T.\tag{41.21}\]
+This function determines the entropy increase due to dissipative processes. It is therefore clear that the tensor $\sigma_{ik}'$ in (41.19) is the dissipative (viscous) part of the stress tensor. The tensor $\sigma_{ik}^{(r)}$ does not appear in (41.21); it is the non-dissipative (additional to the pressure-dependent) part of the stress tensor\fn{Sometimes called the \emph{reactive part}, whence the superscript $(r)$. \S{} This situation is paralleled, for example, by the Hall effect in the electrodynamics of conductors, which is likewise not accompanied by dissipation.} and is specific to a nematic (as opposed to an ordinary) liquid.
+
+It should also be noted that the coefficient $\lambda$ does not appear in the dissipative function. Although the effect represented by this dimensionless coefficient is clearly a transport and not a thermodynamic effect, it is not dissipative.\S{}
+
+The density of body forces in a moving nematic medium is
+\[F_i = -\partial_i p + \partial_k \sigma_{ik}^{(r)} + \partial_k \sigma_{ik}' \equiv -\partial_i p + F_i^{(r)} + F_i'.\]
+In a medium that is at rest in equilibrium (even if deformed), $\mathbf{F}' = 0$, and according to the equilibrium condition (37.7) $\mathbf{h} = 0$ also. According to (41.14) and (41.15), in this case
+\[\mathbf{F}^{(r)} = -(\nabla E_d)_{\rho, S}, \quad \mathbf{F} = -\nabla p - (\nabla E_d)_{\rho, S}.\]
+If we assume the elastic moduli to be constants independent of $\rho$ and $S$, then
+
+% Source PDF 166
+$(\nabla E_d)_{\rho,S} = \nabla E_d$, and $\mathbf{F} = -\nabla(p + E_d)$.\fn{If these assumptions are not made, the force $\mathbf{F}$ at constant temperature can be written as $\mathbf{F} = -\rho\nabla\mu$, and the equilibrium condition thus reduces to the usual $\mu = \text{constant}$: by differentiating the expression (41.20) for the pressure and using the thermodynamic relation $dE = TdS + \mu d\rho + (dE_d)_{\rho,S}$, we find $-\nabla p = -\rho\nabla\mu - S\nabla T + (\nabla E_d)_{\rho,S}$, whence, if $T = \text{constant}$, we get the above expression for $\mathbf{F}$.} In equilibrium, we must also have $\mathbf{F} = 0$. It follows that (on the assumption stated) the pressure distribution in a nematic medium in equilibrium is
+\[p = \text{constant} - E_d.\tag{41.22}\]
+Let us now carry out explicitly the above-mentioned operation of symmetrizing the tensor $\sigma_{ik}^{(r)}$. First, we calculate explicitly the antisymmetrical part of this tensor. To calculate the difference $\sigma_{ik}^{(r)} - \sigma_{ki}^{(r)}$, we have to use the fact that
+\[B_{ik} = \frac{\partial E_d}{\partial n_i} n_k + \Pi_{ii} \partial_l n_k - \Pi_{kl} \partial_i n_l\]
+is symmetrical in the suffixes $i$ and $k$. It is not easy to verify this symmetry directly. A simpler method is an indirect one using the fact that the energy $E_d$ is a scalar and therefore invariant under any rotations of the coordinates. With an infinitesimal rotation through an angle $\delta\phi$, the coordinates are transformed according to
+\[\mathbf{r}' = \mathbf{r} + \delta\mathbf{r}, \quad \delta\mathbf{r} = \delta\phi \times \mathbf{r},\]
+that is
+\[\delta x_i = \varepsilon_{ik} x_k, \quad \varepsilon_{ik} = e_i e_k \delta\phi_l = -\varepsilon_{ki}.\]
+The changes in the vector $\mathbf{n}$ and the tensor $\partial_k n_i$ are correspondingly
+\[\delta n_i = \varepsilon_{il} n_l, \quad \delta(\partial_k n_i) = \varepsilon_{il} \partial_k n_l + \varepsilon_{kl} \partial_l n_i.\]
+The invariance of $E_d$ under this rotation signifies that $B_{ik} \varepsilon_{ik} = 0$. Since $\varepsilon_{ik}$ is any antisymmetrical tensor, it follows that $B_{ik}$ is symmetrical.
+
+We can then easily bring the antisymmetrical part of the tensor $\sigma_{ik}^{(r)}$ to the form (2.11), with
+\[\phi_{ikl} = n_i \Pi_{lk} - n_k \Pi_{li}.\]
+The symmetrized tensor $\sigma_{ik}^{(r)}$ is then found immediately from (2.13). After some simplification, the result is
+\[\begin{aligned} \sigma_{ik}^{(r)} &= -\frac{1}{2}\lambda(n_i h_k + n_k h_i) - \frac{1}{2}(\Pi_{kl} \partial_i n_l + \Pi_{il} \partial_k n_i) - \\
+&\quad -\frac{1}{2}\partial_l [(\Pi_{ik} + \Pi_{kl})n_l - \Pi_{kl}n_i - \Pi_{il}n_k]. \end{aligned}\tag{41.23}\]
+This actually involves only the transverse (relative to the subscript $k$) components of the tensor $\Pi_{ik}$. If the latter is written as
+\[\Pi_{ik} = \Pi_{ik}^{(i)} + \Pi_{il} n_k n_l,\]
+so that $\Pi_{ik}^{(i)} n_k = 0$, only the $\Pi_{ik}^{(i)}$ terms remain in (41.23).
+
+Lastly, let us consider the total divergence terms, which so far have not been written out. Comparison of (41.18) and (41.11) shows that the argument of div in all these terms determines the energy flux density. The final result thus obtained is
+\[\begin{aligned} Q_i &= (W + \frac{1}{2}v^2)v_i - \Pi_{ik} \{ -v_l \partial_l n_k + \Omega_{li} n_l + \lambda n_l (v_{kl} - n_k n_m v_{lm}) \} + \\
+&\quad + \frac{1}{2}(n_i h_k - n_k h_i)v_k + \frac{1}{2}\lambda(n_i h_k + n_k h_i)v_k - \sigma_{ik}' v_k - \kappa_{ik} \partial_k T, \end{aligned}\tag{41.24}\]
+where $W = p + E$ is the heat function. The first term is the same as the energy flux in ordinary fluid dynamics.
+
+% Source PDF 167
+\section{Dissipative coefficients of nematics}
+
+The $\mathbf{N}$ and $\sigma_{ik}'$ terms in the equations of motion represent relaxation processes arising from the departure of the medium from thermodynamic equilibrium, which causes $\mathbf{h}$ and $v_{ik}$ to have non-zero values. In the ordinary hydrodynamic approximation, the departure from equilibrium is assumed to be weak; that is, $\mathbf{h}$ and $v_{ik}$ are in some sense small. Then the $\sigma_{ik}'$ are linear functions of them.
+
+However, with the above form of the equations of motion, the terms in $\sigma_{ik}'$ that depend on $\mathbf{h}$ need not be written out. The reason is that such terms from the components of $\mathbf{h}$ and $\mathbf{n}$ would have the form constant $\times (n_i h_k + n_k h_i)$. Such a term is already present in the non-dissipative part of the stress tensor $\sigma_{ik}^{(r)}$ (41.18); the addition of a similar term in $\sigma_{ik}'$ would therefore simply amount to redefining the coefficient $\lambda$.
+
+The general form of the linear dependence of $\sigma_{ik}'$ on $v_{ik}$ is
+\[\sigma_{ik}' = \eta_{iklm} v_{lm}.\tag{42.1}\]
+where the rank-four tensor $\eta_{iklm}$ has the obvious symmetry properties (resulting from the symmetry of $\sigma_{ik}'$ and $v_{ik}$)
+\[\eta_{iklm} = \eta_{kilm} = \eta_{ikml}.\tag{42.2}\]
+This tensor also has a deeper symmetry which results from Onsager's general principle of the symmetry of the kinetic coefficients (see SP 1, \S{}120; as in \S{}33, in the rest of this section we shall formulate this principle as in FM, \S{}59, and use $x_a$ and $X_a$ as defined there). The expression $R/T$ for the rate of increase of entropy shows that, if the $\dot{x}_a$ are taken to be the components of the tensor $\sigma_{ik}'$, then the $X_a$ thermodynamically conjugate to them are the components of the tensor $-v_{lm}/T$. The components of the tensor $\eta_{iklm}$ act as the kinetic coefficients $\gamma_{ab}$. Onsager's principle requires that $\gamma_{ab} = \gamma_{ba}$, i.e.
+\[\eta_{iklm} = \eta_{lmik}.\tag{42.3}\]
+The tensor $\eta_{iklm}$ has to be constructed from only the unit tensor $\delta_{ik}$ and the vector $\mathbf{n}$, taking account of the symmetry properties mentioned. There are only five linearly independent combinations of this kind:
+\[\begin{aligned} & n_i n_k n_l n_m, \quad n_i n_k \delta_{lm} + n_l n_m \delta_{ik}, \\
+& n_i n_l \delta_{km} + n_k n_l \delta_{im} + n_i n_m \delta_{kl} + n_k n_m \delta_{il}, \\
+& \delta_{ik} \delta_{lm}, \quad \delta_{il} \delta_{km} + \delta_{kl} \delta_{im}. \end{aligned}\]
+Accordingly, $\eta_{iklm}$ has five independent components; the stress tensor formed from it may be written as \fn{The dissipative coefficients of nematics were introduced (in a different form) by F. M. Leslie (1966) and O. Parodi (1970). The choice of definitions of the viscosity coefficients of n}
+\[\begin{aligned} \sigma_{ik}' = & 2\eta_1 v_{ik} + (\eta_2 - \eta_1) \delta_{ik} v_{ll} + (\eta_4 + \eta_1 - \eta_2) (\delta_{ik} n_l n_m v_{lm} + n_i n_k v_{ll}) + \\
+& + (\eta_3 - 2\eta_1) (n_i n_l v_{kl} + n_k n_l v_{il}) + (\eta_5 + \eta_1 + \eta_2 - 2\eta_3 - 2\eta_4) n_i n_k n_l n_m v_{lm}. \end{aligned}\tag{42.4}\]
+The suitability of this definition of the various coefficients is seen from the following expression for the dissipative function when the z-axis is taken parallel to $\mathbf{n}$:
+\[\begin{aligned} 2R = & 2\eta_1 (v_{a\beta} - \frac{1}{2} \delta_{a\beta} v_{\gamma\gamma})^2 + \eta_2 v_{a\alpha}^2 + 2\eta_3 v_{az}^2 + \\
+& + 2\eta_4 v_{zz} v_{a\alpha} + \eta_5 v_{zz}^2 + \frac{1}{T} \{ \kappa_{\parallel} (\partial_z T)^2 + \kappa_{\perp} (\partial_\alpha T)^2 \} + h^2/\gamma, \end{aligned}\tag{42.5}\]\fn{In the literature, the $\dot{x}_a$ and $X_a$ are often called \emph{thermodynamic fluxes} and \emph{thermodynamic forces} respectively.}
+
+% Source PDF 168
+where the suffixes, $\alpha, \beta, \gamma$ take the values $x$ and $y$. Since we must have $R > 0$ (the entropy increasing), the coefficients $\eta_1, \eta_2, \eta_3, \eta_5, \kappa_{\parallel}, \kappa_{\perp}$, and $\gamma$ are positive, and
+\[\eta_2 \eta_5 > \eta_4^2.\tag{42.6}\]
+A nematic medium thus has a total of nine kinetic coefficients: five viscosity coefficients, two thermal conductivities, the coefficient $\gamma$ (which also has the dimensions of viscosity), and the non-dissipative dimensionless coefficient $\lambda$.
+
+The number of viscosity coefficients which appear in the equations of motion is smaller in the important case where the fluid in motion may be regarded as incompressible; for this, its velocity must be much less than that of sound. The equation of continuity for an incompressible fluid is just $\text{div } \mathbf{v} \equiv v_{ll} = 0$. The second term in the stress tensor (42.4) disappears, and the third becomes constant $\times \delta_{ik}(n_l n_m v_{lm})$. The latter term makes no contribution to the dissipative function, since it gives zero in the product $\sigma_{ik}' v_{ik}$ because of the resulting factor $v_{ik} \delta_{ik} = v_{kk} = 0$; it has the same tensor structure as $-p \delta_{ik}$ in the complete stress tensor $\sigma_{ik}$. On the other hand, in incompressible fluid dynamics the pressure appears (like the velocity) as just one of the unknown functions of coordinates and time, determined by solving the equations of motion; it is here not a thermodynamic quantity related to other similar ones by the equation of state. The terms $-p \delta_{ik}$ and constant $\times \delta_{ik}(n_l n_m v_{lm})$ in the stress tensor can therefore be combined; this simply amounts to redefining the pressure. The viscous stress tensor for an incompressible nematic fluid therefore reduces to
+\[\sigma_{ik}' = 2\eta_1 v_{ik} + (\eta_3 - 2\eta_1)(n_l n_l v_{kl} + n_k n_l v_{ll}) + (\bar{\eta}_2 + \eta_1 - 2\eta_3) n_l n_k n_l n_m v_{lm},\tag{42.7}\]
+where $\bar{\eta}_2 = \eta_2 + \eta_5 - 2\eta_4$; it contains only three independent viscosity coefficients. The corresponding dissipative function is (with the $z$-axis along $\mathbf{n}$)
+\[2R = 2\eta_1 (v_{\alpha\beta} - \frac{1}{2} \delta_{\alpha\beta} v_{\gamma\gamma})^2 + \bar{\eta}_2 v_{zz}^2 + 2\eta_3 v_{\alpha z}^2 + \frac{1}{T} \{ \kappa_{\parallel} (\partial_z T)^2 + \kappa_{\perp} (\partial_\alpha T)^2 \} + h^2 / \gamma,\tag{42.8}\]
+since $v_{\alpha\alpha} + v_{zz} = 0$; the inequality (42.6) makes the coefficient $\bar{\eta}_2$ positive.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the force on a straight disclination (with Frank index $n = 1$) moving transverse to itself (H. Imura and K. Okano 1973).
+
+\solution Let us consider the disclination in coordinates for which it is at rest and along the $z$-axis, while the liquid moves at a constant speed $v$ in the $x$-direction. The distribution $\mathbf{n}(r)$ in the disclination in these coordinates is steady, and is given (for a disclination with radial director streamlines, Fig.~29a) by
+\[n_x = \cos \phi, \quad n_y = \sin \phi,\]
+where the polar angle $\phi = \tan^{-1} (y/x)$. In equation (41.3), we have $\partial \mathbf{n} / \partial t = 0$ and $v_{ik} = 0$ (the flow being uniform), leaving
+\[v \partial \mathbf{n} / \partial x = \mathbf{h} / \gamma.\]
+This gives for the weak molecular field resulting from the motion
+\[\mathbf{h} = \gamma v \mathbf{v} \times \mathbf{n} \partial \phi / \partial x,\]
+where $\mathbf{v}$ is a unit vector in the $z$-direction; in the absence of motion, $\mathbf{h} = 0$, since a disclination at rest is an equilibrium state of the medium. The dissipative function is
+\[2R = h^2 / \gamma = \gamma v^2 (\partial \phi / \partial x)^2 = \gamma v^2 y^2 / (x^2 + y^2)^2.\]
+The energy diss
+
+% Source PDF 169
+must be compensated by the work \emph{v} done by the force f acting on the disclination. Hence
+\[f = \pi \gamma v L.\]
+A similar result is obtained for a disclination with circular streamlines (Fig.~29b).
+
+\section{Propagation of small oscillations in nematics}
+
+The complete system of exact equations for the hydrodynamics of nematics is very complicated, but it is simpler for small oscillations, where the equations can be linearized.
+
+In considering the propagation of small oscillations in nematic media, let us first recall the oscillation types (modes) that exist in ordinary liquids. Firstly, there are ordinary sound waves, for which the dispersion relation between the frequency $\omega$ and the wave vector k is $\omega = ck$ and the propagation speed is
+\[c = \sqrt{(\partial p / \partial \rho)_s}.\tag{43.1}\]
+The oscillations in a sound wave are longitudinal (see \emph{FM}, \S{}64).
+
+Next, there are strongly damped viscous waves, with dispersion relation
+\[i\omega = \eta k^2 / \rho,\tag{43.2}\]
+where $\eta$ is the viscosity coefficient (see \emph{FM}, \S{}24). These waves are transverse (the velocity v is perpendicular to k), and are therefore often called \emph{shear waves}. They can have two independent directions of polarization; the dispersion relation does not depend on these.
+
+Lastly, in a liquid at rest, small oscillations of temperature (and entropy) are propagated as waves, likewise strongly damped, with dispersion relation
+\[i\omega = \chi k^2,\tag{43.3}\]
+where $\chi$ is the thermometric conductivity of the medium (see \emph{FM}, \S{}52).
+
+Analogous types of wave exist in nematic media, but the presence of an additional dynamical variable, the director n, gives rise to further types peculiar to these media.
+
+Let us begin with ordinary sound in nematics. It is easy to see that, in the limit of sufficiently long waves (i.e.~sufficiently small $k$), the corrections to the speed of sound that are due to the presence of the additional dynamical variable are slight, so that the speed of sound is again given by the simple formula (43.1). We can write the director in the oscillating medium as $\mathbf{n} = \mathbf{n}_0 + \delta\mathbf{n}$, where $\mathbf{n}_0$ is the unperturbed value, constant throughout the medium, and $\delta\mathbf{n}$ is a small variable part; since $\mathbf{n}^2 = \mathbf{n}_0^2 = 1$, $\mathbf{n}_0 \cdot \delta\mathbf{n} = 0$. Comparison of the left-hand side of (41.3) with the first two terms on the right shows that $\omega \delta \mathbf{n} \sim kv$, or $\delta \mathbf{n} \sim v/c$; the term $\mathbf{N} = \mathbf{h}/\gamma$ is a higher-order small quantity, since by (37.9) the molecular field $h \propto k^2$. The term $E_d$ in the energy density of the liquid is therefore
+\[E_d \sim K(k\delta \mathbf{n})^2 \sim K(kv/c)^2,\]
+i.e.~is of the order of $k^2$ relative to the leading term $\sim \rho v^2$. In the approximation considered, this energy may therefore be neglected, and this proves the above statement regarding the speed of sound.
+
+In the next approximation with respect to $k$, there is absorption of sound arising from dissipative processes. The specific feature of a nematic, as compared with an ordinary liquid, is that this absorption is anisotropic, depending on the direction of propagation of the sound wave; see Problem 1.
+
+The remaining types of oscillation in nematics have a dispersion relation similar to (43.2) and (43.3): $\omega \propto k^2$. This means that, for sufficiently small $k$, we always have $\omega \ll ck$.
+
+% Source PDF 170
+In turn, it follows that in such oscillations the fluid may be regarded as incompressible.\fn{It may be recalled (see FM, \S{}10) that a fluid in non-steady motion may be regarded as incompressible if $v \ll c$ and $\tau \gg l/c$, where $\tau$ and $l$ are the times and distances over which the velocity cha} The continuity equation then reduces to $\text{div } \mathbf{v} = 0$ or, for a plane wave, $\mathbf{k} \cdot \mathbf{v} = 0$. The oscillations considered are therefore transverse shear oscillations relative to the velocity oscillations.
+
+To investigate these various oscillations, we linearize the equations of motion, putting $\mathbf{n} = \mathbf{n}_0 + \delta\mathbf{n}$, $p = p_0 + \delta p$. In the first approximation, the molecular field is linear in the derivatives of $\mathbf{n}$, and therefore linear in $\delta\mathbf{n}$:
+\[\mathbf{H} = K_1 \nabla \text{div } \delta\mathbf{n} - K_2 \text{curl} [\mathbf{n}_0 (\mathbf{n}_0 \cdot \text{curl } \delta\mathbf{n})] + K_3 \text{curl} [\mathbf{n}_0 \times (\mathbf{n}_0 \times \text{curl } \delta\mathbf{n})].\tag{43.4}\]
+The first term in the ``reactive'' part of the stress tensor (41.16) is quadratic in $\delta\mathbf{n}$ and is therefore to be omitted. We have also to omit the quadratic terms which arise in taking the tensor divergence $\partial_k \sigma_{ik}^{(r)}$ in (41.7) and $(\mathbf{v} \cdot \nabla) \mathbf{v}$ on the left-hand side. This equation thus becomes
+\[\rho \partial v_i / \partial t = -\partial_i \delta p + \frac{1}{2} (n_{0i} \partial_k h_k - n_{0k} \partial_k h_i) - \frac{1}{2} \lambda (n_{0i} \partial_k h_k + n_{0k} \partial_k h_i) + \partial_k \sigma_{ik}.\tag{43.5}\]
+In (41.3), it is sufficient to replace $\mathbf{n}$ by $\mathbf{n}_0$ in the first two terms on the right and omit $(\mathbf{v} \cdot \nabla) \delta\mathbf{n}$ on the left:
+\[\partial \delta n_i / \partial t = \Omega_{ki} n_{0k} + \lambda (\delta_{ii} - n_{0i} n_{0l}) n_{0k} v_{kl} + h_i / \gamma.\tag{43.6}\]
+Because $\mathbf{n}_0 \cdot \delta\mathbf{n} = 0$ and $\mathbf{v} \cdot \mathbf{k} = 0$, the vectors $\delta\mathbf{n}$ and $\mathbf{v}$ have only two independent components each. The equations (43.5) and (43.6) thus form a set of four linear equations. They define four oscillation modes, in each of which the velocity and the director undergo coupled oscillations. Usually, however, the situation is considerably simplified by the fact that the dimensionless ratio
+\[\mu = K\rho/\eta^2\tag{43.7}\]
+is small, $\sim 10^{-2} - 10^{-4}$; here $K$ and $\eta$ denote the order of magnitude of the elastic moduli of the nematic and its viscosity coefficients, $\eta_1, \bar{\eta}_2, \eta_3, \gamma$. It will be shown below that we can then distinguish two substantially different types of oscillation, for each of which (43.5) and (43.6) allow certain simplifications.
+
+In one type, the frequency is related to the wave number by
+\[i\omega \sim \eta k^2 / \rho,\tag{43.8}\]
+which is similar to (43.2); for a reason to be explained below, these are called \emph{fast shear} oscillations. In both equations (43.5) and (43.6), we can then neglect all terms containing $\mathbf{h}$: it is seen from (43.8) that
+\[\delta n \sim kv/\omega \sim \rho v / \eta k,\]
+and so the molecular field is
+\[h \sim K k^2 \delta n \sim \rho v k K / \eta.\]
+Using these estimates, we can readily verify that the terms in $\mathbf{h}$ in the equations are small in comparison with those in $v_{ik}$, their ratio being $\sim \mu$. The equations of fast shear oscillations thus reduce to
+\[\rho \partial v_i / \partial t = \partial_k \sigma_{ik}' - \partial_i \delta p,\tag{43.9}\]
+\[\partial \delta n_i / \partial t = \Omega_{ki} n_{0k} + \lambda (\delta_{ii} - n_{0i} n_{0l}) n_{0k} v_{kl}.\tag{43.10}\]
+The first equation does not involve $\delta\mathbf{n}$, and determines the velocity oscillations and the dispersion relation, after which the second equation immediately gives the accompanying oscillations of the director (see Problem 2).

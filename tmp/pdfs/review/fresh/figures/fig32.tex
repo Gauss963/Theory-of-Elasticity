@@ -1,0 +1,27 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small]
+\draw[construction] (0,-3.19)--(0,3.33);
+\foreach \a in {-1,1}{
+  \begin{scope}[xscale=\a]
+    \draw (1.37,-2.77)--(1.37,2.86);
+    \foreach \y in {-2.68,-2.43,...,2.68}
+      \draw[thin,Guide] (1.37,\y)--++(.14,.16);
+    \ifnum\a=1
+      \draw[FieldTeal,dashed,semithick] (1.37,-2.64)
+        .. controls (.87,-2.64) and (.595,-2.47) .. (.4,-2.14)
+        .. controls (.205,-1.81) and (.19,-1.49) .. (.155,-1.09);
+    \else
+      \draw[FieldTeal,dashed,semithick] (.4,-2.14)
+        .. controls (.205,-1.81) and (.19,-1.49) .. (.155,-1.09);
+    \fi
+    \foreach \y in {-1.55,-.46,.63,1.72}
+      \draw[FieldTeal,dashed,semithick] (1.37,\y)
+        .. controls (.87,\y) and (.595,\y+.17) .. (.4,\y+.5)
+        .. controls (.205,\y+.83) and (.19,\y+1.15) .. (.155,\y+1.55);
+  \end{scope}}
+% Local director follows the common handle at the marked point.
+\coordinate (Q) at (-.4,-2.14);
+\draw[Guide,thin] (Q)--(-1.25,-2.14);
+\draw[load arrow] (Q)--++(-.78,-1.32);
+\draw[angle arc] (Q) ++(180:.36) arc(180:239.42:.36);
+\node[AngleInk] at ($(Q)+(209.71:.68)$) {$\chi$};
+\end{tikzpicture}

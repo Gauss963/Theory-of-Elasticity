@@ -1,0 +1,77 @@
+<div data-bbox="118 65 154 82" data-label="Page-Header">
+<p>§46</p>
+</div>
+<div data-bbox="395 65 607 81" data-label="Page-Header">
+<p><i>Dislocations in smectics</i></p>
+</div>
+<div data-bbox="849 65 887 80" data-label="Page-Header">
+<p>177</p>
+</div>
+<div data-bbox="118 90 887 124" data-label="Text">
+<p>distance between the layers, measured along the normal to them, becomes <math>a \cos \theta</math>. For small <math>\theta</math>, the change in the distance between the layers is</p>
+</div>
+<div data-bbox="379 132 624 150" data-label="Equation-Block">
+<math display="block">\delta a = a(\cos \theta - 1) \cong -\frac{1}{2}a\theta^2.</math>
+</div>
+<div data-bbox="118 158 887 192" data-label="Text">
+<p>Since at the same time the displacement in the rotation considered is <math>u = \text{constant} + x \tan \theta \cong \text{constant} + x\theta</math>, we have</p>
+</div>
+<div data-bbox="410 200 593 218" data-label="Equation-Block">
+<math display="block">\delta a/a = -\frac{1}{2}(\partial u/\partial x)^2.</math>
+</div>
+<div data-bbox="118 227 887 261" data-label="Text">
+<p>In this form the expression is valid for any dependence of <math>u</math> on <math>x</math>; if <math>u</math> depends on <math>y</math> also, <math>(\partial u/\partial x)^2</math> becomes <math>(\nabla_{\perp} u)^2</math>.</p>
+</div>
+<div data-bbox="140 261 770 278" data-label="Text">
+<p>Taking this effect into account, we must write the free energy (45.6) as</p>
+</div>
+<div data-bbox="245 284 887 323" data-label="Equation-Block">
+<math display="block">F_d = \frac{1}{2}\rho_0 B' \left[ \frac{\partial u}{\partial z} - \frac{1}{2} \left( \frac{\partial u}{\partial x} \right)^2 - \frac{1}{2} \left( \frac{\partial u}{\partial y} \right)^2 \right]^2 + \frac{1}{2} K_1 (\Delta_{\perp} u)^2. \quad (45.13)</math>
+</div>
+<div data-bbox="118 331 516 348" data-label="Text">
+<p>This expression will be used in the Problem.</p>
+</div>
+<div data-bbox="458 376 547 390" data-label="Section-Header">
+<p><b>PROBLEM</b></p>
+</div>
+<div data-bbox="118 395 887 435" data-label="Text">
+<p>A layer of smectic with thickness <math>h</math> and plane boundaries parallel to the layer structure planes is uniformly stretched in the <math>z</math>-direction perpendicular to the layer. Find the critical tension beyond which the layer structure becomes unstable with respect to transverse perturbations (W. Helfrich 1971).†</p>
+</div>
+<div data-bbox="118 439 887 493" data-label="Text">
+<p>SOLUTION. A uniform stretching is a deformation <math>u = \gamma z</math>, where the constant <math>\gamma &gt; 0</math>. To investigate the stability, we put <math>u = \gamma z + \delta u(x, z)</math>, where <math>\delta u</math> is a small perturbation which satisfies the boundary conditions <math>\delta u = 0</math> for <math>z = \pm \frac{1}{2}h</math> (the <math>xy</math>-plane being taken in the middle of the layer). As far as the second-order terms, the total elastic energy of the perturbation, per unit length in the <math>y</math>-direction, is</p>
+</div>
+<div data-bbox="245 498 887 528" data-label="Equation-Block">
+<math display="block">\int \delta F_d dx dz = \frac{1}{2} \int \{ \rho_0 B' (\partial \delta u / \partial z)^2 - \rho_0 B' \gamma (\partial \delta u / \partial x)^2 + K_1 (\partial^2 \delta u / \partial x^2) \} dx dz; \quad (1)</math>
+</div>
+<div data-bbox="118 534 770 549" data-label="Text">
+<p>the term in <math>\gamma \partial \delta u / \partial z</math> disappears on integration over <math>dz</math>, because of the boundary conditions.</p>
+</div>
+<div data-bbox="138 548 483 562" data-label="Text">
+<p>We shall consider perturbations having the form</p>
+</div>
+<div data-bbox="292 565 713 580" data-label="Equation-Block">
+<math display="block">\delta u = \text{constant} \times \cos k_x z \cos k_x x, \quad k_x = n\pi/h, \quad n = 1, 2, \dots,</math>
+</div>
+<div data-bbox="118 585 887 624" data-label="Text">
+<p>i.e. a transverse modulation of the layer structure. The condition for the structure to be stable is that the energy (1) be positive. Replacing all <math>\sin^2</math> and <math>\cos^2</math> factors in the integrand by their mean values <math>\frac{1}{2}</math>, we obtain this condition in the form</p>
+</div>
+<div data-bbox="396 623 608 638" data-label="Equation-Block">
+<math display="block">\rho_0 B' (k_x^2 - \gamma k_x^2) + K_1 k_x^4 &gt; 0.</math>
+</div>
+<div data-bbox="118 643 887 696" data-label="Text">
+<p>The limit of stability as <math>\gamma</math> increases is determined by the occurrence of a real root <math>k_x^2</math> of the trinomial on the left of this inequality; complex <math>k_x</math> do not satisfy the condition that the perturbation be finite throughout the <math>xy</math>-plane. The first such root appears for the perturbation with <math>n = 1</math>, and gives the critical value of <math>\gamma</math> with the corresponding <math>k_x = k_{cr}</math>:‡</p>
+</div>
+<div data-bbox="329 697 676 716" data-label="Equation-Block">
+<math display="block">\gamma_{cr} = (2\pi/h) (K_1/\rho_0 B')^{\frac{1}{2}}, \quad k_{cr} = (\pi/h) (\rho_0 B'/K_1)^{\frac{1}{2}}.</math>
+</div>
+<div data-bbox="118 740 387 756" data-label="Section-Header">
+<p><b>§46. Dislocations in smectics</b></p>
+</div>
+<div data-bbox="118 766 887 816" data-label="Text">
+<p>The concept of a dislocation in a smectic has the same significance as in an ordinary crystal. The only difference is that, since the microscopic structure of smectics has one-dimensional periodicity (in the <math>z</math>-direction), the Burgers vector of a dislocation is always</p>
+</div>
+<div data-bbox="138 844 713 858" data-label="Footnote">
+<p>† This instability is analogous to that of a straight rod under compression (§21).</p>
+</div>
+<div data-bbox="118 856 887 909" data-label="Footnote">
+<p>‡ The value of <math>k_{cr}</math> determines only the wave number of the perturbation in the <math>xy</math>-plane, not the whole symmetry of the deformation that occurs. To find the latter, it is necessary to go beyond the approximation of equilibrium equations linear in <math>\delta n</math>; the situati

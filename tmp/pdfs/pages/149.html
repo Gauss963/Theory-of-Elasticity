@@ -1,0 +1,66 @@
+<div data-bbox="118 66 155 82" data-label="Page-Header">
+<p>146</p>
+</div>
+<div data-bbox="369 65 628 82" data-label="Page-Header">
+<p><i>Mechanics of Liquid Crystals</i></p>
+</div>
+<div data-bbox="842 65 880 82" data-label="Page-Header">
+<p>§37</p>
+</div>
+<div data-bbox="118 92 880 143" data-label="Text">
+<p>The second term, an integral over the surface of the body, is important only in determining the boundary conditions. Putting at present <math>\delta \mathbf{n} = 0</math> at the boundaries, we thus find as the variation of the total free energy</p>
+</div>
+<div data-bbox="387 150 880 188" data-label="Equation-Block">
+<math display="block">\delta \int F \, dV = - \int \mathbf{H} \cdot \delta \mathbf{n} \, dV, \quad (37.5)</math>
+</div>
+<div data-bbox="118 198 501 214" data-label="Text">
+<p>where <math>\mathbf{H}</math> is a vector whose components are</p>
+</div>
+<div data-bbox="322 222 880 239" data-label="Equation-Block">
+<math display="block">H_i = \partial_k \Pi_{ki} - \partial F / \partial n_i, \quad \Pi_{ki} = \partial F / \partial (\partial_k n_i). \quad (37.6)</math>
+</div>
+<div data-bbox="118 248 880 282" data-label="Text">
+<p>This <math>\mathbf{H}</math> acts as a field which tends to “straighten out” the direction of <math>\mathbf{n}</math> throughout the liquid crystal, and is called the <i>molecular field</i>.</p>
+</div>
+<div data-bbox="142 281 360 297" data-label="Text">
+<p>Equation (37.3) becomes</p>
+</div>
+<div data-bbox="402 297 600 334" data-label="Equation-Block">
+<math display="block">\int (\mathbf{H} + \lambda \mathbf{n}) \cdot \delta \mathbf{n} \, dV = 0,</math>
+</div>
+<div data-bbox="118 342 880 428" data-label="Text">
+<p>from which, since the variation <math>\delta \mathbf{n}</math> is arbitrary, we find the equilibrium equation <math>\mathbf{H} = -\lambda \mathbf{n}</math>. Hence <math>\lambda = -\mathbf{H} \cdot \mathbf{n}</math>, so that the longitudinal component of this equation is satisfied by choosing <math>\lambda</math>. The equilibrium equation thus reduces in practice to the condition that <math>\mathbf{H}</math> and <math>\mathbf{n}</math> be collinear at every point in the medium; the longitudinal component of <math>\mathbf{H}</math> has no physical significance. The equilibrium condition may therefore be written as</p>
+</div>
+<div data-bbox="407 437 880 454" data-label="Equation-Block">
+<math display="block">\mathbf{h} \equiv \mathbf{H} - \mathbf{n} (\mathbf{n} \cdot \mathbf{H}) = 0, \quad (37.7)</math>
+</div>
+<div data-bbox="118 463 504 479" data-label="Text">
+<p>with a vector <math>\mathbf{h}</math> which is such that <math>\mathbf{n} \cdot \mathbf{h} = 0</math>.</p>
+</div>
+<div data-bbox="118 479 880 514" data-label="Text">
+<p>An explicit expression can be found for the molecular field corresponding to the free energy (37.1). To differentiate with respect to <math>\partial_k n_i</math>, we note that</p>
+</div>
+<div data-bbox="357 522 628 540" data-label="Equation-Block">
+<math display="block">\text{div } \mathbf{n} = \partial_i n_i, \quad \text{curl}_l \mathbf{n} = e_{lki} \partial_k n_i</math>
+</div>
+<div data-bbox="118 548 574 565" data-label="Text">
+<p>(where <math>e_{iki}</math> is the antisymmetric unit tensor), and so</p>
+</div>
+<div data-bbox="348 574 653 610" data-label="Equation-Block">
+<math display="block">\frac{\partial \text{div } \mathbf{n}}{\partial (\partial_k n_i)} = \delta_{ik}, \quad \frac{\partial}{\partial (\partial_k n_i)} \text{curl}_l \mathbf{n} = e_{lki}.</math>
+</div>
+<div data-bbox="118 619 520 637" data-label="Text">
+<p>The resulting expression for the tensor <math>\Pi_{ki}</math> is</p>
+</div>
+<div data-bbox="223 645 880 663" data-label="Equation-Block">
+<math display="block">\Pi_{ki} = K_1 \delta_{ik} \text{div } \mathbf{n} + K_2 (\mathbf{n} \cdot \text{curl } \mathbf{n}) n_l e_{lki} + K_3 [(\mathbf{n} \times \text{curl } \mathbf{n}) \times \mathbf{n}]_l e_{lki}. \quad (37.8)</math>
+</div>
+<div data-bbox="118 671 880 704" data-label="Text">
+<p>The further differentiation in accordance with the definition (37.6) yields the following fairly complicated formula for the molecular field:</p>
+</div>
+<div data-bbox="215 717 880 761" data-label="Equation-Block">
+<math display="block">\mathbf{H} = \nabla (K_1 \text{div } \mathbf{n}) - \{K_2 (\mathbf{n} \cdot \text{curl } \mathbf{n}) \text{curl } \mathbf{n} + \text{curl} [K_2 (\mathbf{n} \cdot \text{curl } \mathbf{n}) \mathbf{n}]\} + K_3 [(\mathbf{n} \times \text{curl } \mathbf{n}) \times \text{curl } \mathbf{n}] + \text{curl} [K_3 \mathbf{n} \times (\mathbf{n} \times \text{curl } \mathbf{n})]. \quad (37.9)</math>
+</div>
+<div data-bbox="118 775 880 911" data-label="Text">
+<p>The boundary conditions on the equations of equilibrium cannot be derived in a general form: they depend not only on the elastic energy (37.1) but also on the specific form of interaction between the liquid and the boundary wall. This surface energy would have to be included in the free energy which is minimized in order to obtain the equilibrium conditions. In practice, the surface forces are usually so great as to determine the direction of <math>\mathbf{n}</math> at the boundary regardless of the type of deformation within the sample. If the solid boundary surface is anisotropic, this direction is entirely definite or is one of the few such directions. If it is isotropic, however, including the case of a free surface, only the angle</p>
+</div>

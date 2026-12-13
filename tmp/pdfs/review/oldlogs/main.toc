@@ -1,0 +1,58 @@
+\contentsline {chapter}{Prefaces to the English editions}{vii}{chapter*.2}%
+\contentsline {chapter}{Notation}{viii}{chapter*.3}%
+\contentsline {chapter}{\numberline {I}Fundamental Equations}{1}{chapter.1}%
+\contentsline {section}{\numberline {1}The strain tensor}{1}{section.1.1}%
+\contentsline {section}{\numberline {2}The stress tensor}{3}{section.1.2}%
+\contentsline {section}{\numberline {3}The thermodynamics of deformation}{7}{section.1.3}%
+\contentsline {section}{\numberline {4}Hooke's law}{8}{section.1.4}%
+\contentsline {section}{\numberline {5}Homogeneous deformations}{11}{section.1.5}%
+\contentsline {section}{\numberline {6}Deformations with change of temperature}{13}{section.1.6}%
+\contentsline {section}{\numberline {7}The equations of equilibrium for isotropic bodies}{15}{section.1.7}%
+\contentsline {section}{\numberline {8}Equilibrium of an elastic medium bounded by a plane}{22}{section.1.8}%
+\contentsline {section}{\numberline {9}Solid bodies in contact}{26}{section.1.9}%
+\contentsline {section}{\numberline {10}The elastic properties of crystals}{31}{section.1.10}%
+\contentsline {chapter}{\numberline {II}The Equilibrium of Rods and Plates}{38}{chapter.2}%
+\contentsline {section}{\numberline {11}The energy of a bent plate}{38}{section.2.11}%
+\contentsline {section}{\numberline {12}The equation of equilibrium for a plate}{39}{section.2.12}%
+\contentsline {section}{\numberline {13}Longitudinal deformations of plates}{45}{section.2.13}%
+\contentsline {section}{\numberline {14}Large deflections of plates}{50}{section.2.14}%
+\contentsline {section}{\numberline {15}Deformations of shells}{53}{section.2.15}%
+\contentsline {section}{\numberline {16}Torsion of rods}{58}{section.2.16}%
+\contentsline {section}{\numberline {17}Bending of rods}{63}{section.2.17}%
+\contentsline {section}{\numberline {18}The energy of a deformed rod}{66}{section.2.18}%
+\contentsline {section}{\numberline {19}The equations of equilibrium of rods}{69}{section.2.19}%
+\contentsline {section}{\numberline {20}Small deflections of rods}{75}{section.2.20}%
+\contentsline {section}{\numberline {21}The stability of elastic systems}{82}{section.2.21}%
+\contentsline {chapter}{\numberline {III}Elastic Waves}{86}{chapter.3}%
+\contentsline {section}{\numberline {22}Elastic waves in an isotropic medium}{86}{section.3.22}%
+\contentsline {section}{\numberline {23}Elastic waves in crystals}{91}{section.3.23}%
+\contentsline {section}{\numberline {24}Surface waves}{93}{section.3.24}%
+\contentsline {section}{\numberline {25}Vibration of rods and plates}{99}{section.3.25}%
+\contentsline {section}{\numberline {26}Anharmonic vibrations}{103}{section.3.26}%
+\contentsline {chapter}{\numberline {IV}Dislocations}{107}{chapter.4}%
+\contentsline {section}{\numberline {27}Elastic deformations in the presence of a dislocation}{107}{section.4.27}%
+\contentsline {section}{\numberline {28}The action of a stress field on a dislocation}{115}{section.4.28}%
+\contentsline {section}{\numberline {29}A continuous distribution of dislocations}{118}{section.4.29}%
+\contentsline {section}{\numberline {30}Distribution of interacting dislocations}{122}{section.4.30}%
+\contentsline {section}{\numberline {31}Equilibrium of a crack in an elastic medium}{124}{section.4.31}%
+\newpage 
+\contentsline {chapter}{\numberline {V}Thermal Conduction and Viscosity in Solids}{129}{chapter.5}%
+\contentsline {section}{\numberline {32}The equation of thermal conduction in solids}{129}{section.5.32}%
+\contentsline {section}{\numberline {33}Thermal conduction in crystals}{130}{section.5.33}%
+\contentsline {section}{\numberline {34}Viscosity of solids}{131}{section.5.34}%
+\contentsline {section}{\numberline {35}The absorption of sound in solids}{133}{section.5.35}%
+\contentsline {section}{\numberline {36}Highly viscous fluids}{138}{section.5.36}%
+\contentsline {chapter}{\numberline {VI}Mechanics of Liquid Crystals}{140}{chapter.6}%
+\contentsline {section}{\numberline {37}Static deformations of nematics}{140}{section.6.37}%
+\contentsline {section}{\numberline {38}Straight disclinations in nematics}{143}{section.6.38}%
+\contentsline {section}{\numberline {39}Non-singular axially symmetrical solution of the equilibrium equations for a nematic}{147}{section.6.39}%
+\contentsline {section}{\numberline {40}Topological properties of disclinations}{151}{section.6.40}%
+\contentsline {section}{\numberline {41}Equations of motion of nematics}{153}{section.6.41}%
+\contentsline {section}{\numberline {42}Dissipative coefficients of nematics}{158}{section.6.42}%
+\contentsline {section}{\numberline {43}Propagation of small oscillations in nematics}{161}{section.6.43}%
+\contentsline {section}{\numberline {44}Mechanics of cholesterics}{165}{section.6.44}%
+\contentsline {section}{\numberline {45}Elastic properties of smectics}{168}{section.6.45}%
+\contentsline {section}{\numberline {46}Dislocations in smectics}{172}{section.6.46}%
+\contentsline {section}{\numberline {47}Equations of motion of smectics}{174}{section.6.47}%
+\contentsline {section}{\numberline {48}Sound in smectics}{176}{section.6.48}%
+\contentsline {chapter}{Index}{179}{chapter*.594}%

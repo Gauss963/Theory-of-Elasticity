@@ -1,0 +1,54 @@
+<div data-bbox="117 67 153 83" data-label="Page-Header">106</div>
+<div data-bbox="432 66 559 82" data-label="Page-Header">Elastic Waves</div>
+<div data-bbox="840 66 880 83" data-label="Page-Header">§26</div>
+<div data-bbox="117 93 881 143" data-label="Text">
+<p>Finally, we may briefly discuss how we can set up the equations of motion, allowing for the anharmonic terms. The strain tensor must now be given by the complete expression (1.3):</p>
+</div>
+<div data-bbox="360 143 881 180" data-label="Equation-Block">
+<math display="block">u_{ik} = \frac{1}{2} \left( \frac{\partial u_i}{\partial x_k} + \frac{\partial u_k}{\partial x_i} + \frac{\partial u_i}{\partial x_i} \frac{\partial u_i}{\partial x_k} \right), \quad (26.1)</math>
+</div>
+<div data-bbox="117 189 883 292" data-label="Text">
+<p>in which the terms quadratic in <math>u_i</math> can not be neglected. Next, the general expression for the energy density <math>\dot{\mathcal{E}}</math>, in bodies having a given symmetry, must be written as a scalar formed from the components of the tensor <math>u_{ik}</math> and some constant tensors characteristic of the substance involved; this scalar will contain terms up to a given power of <math>u_{ik}</math>. Substituting the expression (26.1) for <math>u_{ik}</math> and omitting terms in <math>u_i</math> of higher orders than that power, we find the energy <math>\mathcal{E}</math> as a function of the derivatives <math>\partial u_i / \partial x_k</math> to the required accuracy.</p>
+</div>
+<div data-bbox="117 291 883 325" data-label="Text">
+<p>In order to obtain the equations of motion, we notice the following result. The variation <math>\delta \mathcal{E}</math> may be written</p>
+</div>
+<div data-bbox="392 325 605 361" data-label="Equation-Block">
+<math display="block">\delta \mathcal{E} = \frac{\partial \mathcal{E}}{\partial (\partial u_i / \partial x_k)} \delta \frac{\partial u_i}{\partial x_k},</math>
+</div>
+<div data-bbox="117 363 217 380" data-label="Text">
+<p>or, putting</p>
+</div>
+<div data-bbox="418 380 883 415" data-label="Equation-Block">
+<math display="block">\sigma_{ik} = \frac{\partial \mathcal{E}}{\partial (\partial u_i / \partial x_k)}, \quad (26.2)</math>
+</div>
+<div data-bbox="323 425 672 461" data-label="Equation-Block">
+<math display="block">\delta \mathcal{E} = \sigma_{ik} \frac{\partial \delta u_i}{\partial x_k} = \frac{\partial}{\partial x_k} (\sigma_{ik} \delta u_i) - \delta u_i \frac{\partial \sigma_{ik}}{\partial x_k}.</math>
+</div>
+<div data-bbox="117 470 883 520" data-label="Text">
+<p>The coefficients of <math>-\delta u_i</math> are the components of the force per unit volume of the body. They formally appear the same as before, and so the equations of motion can again be written</p>
+</div>
+<div data-bbox="424 530 883 547" data-label="Equation-Block">
+<math display="block">\rho_0 \dot{u}_i = \partial \sigma_{ik} / \partial x_k, \quad (26.3)</math>
+</div>
+<div data-bbox="117 556 883 606" data-label="Text">
+<p>where <math>\rho_0</math> is the density of the undeformed body, and the components of the tensor <math>\sigma_{ik}</math> are now given by (26.2), with <math>\mathcal{E}</math> correct to the required accuracy. The tensor <math>\sigma_{ik}</math> is no longer symmetrical.</p>
+</div>
+<div data-bbox="117 606 886 725" data-label="Text">
+<p>It should be emphasized that <math>\sigma_{ik}</math> is no longer the momentum flux density (the stress tensor). In the ordinary theory this interpretation was derived by integrating the body force density <math>\partial \sigma_{ik} / \partial x_k</math> over the volume of the body. This derivation depended on the fact that, in performing the integration, we made no distinction between the coordinates of points in the body before and after the deformation. In subsequent approximations, however, this distinction must be made, and the surface bounding the region of integration is not the same as the actual surface of the region considered after the deformation.</p>
+</div>
+<div data-bbox="117 725 886 776" data-label="Text">
+<p>It has been shown in §2 that the symmetry of the tensor <math>\sigma_{ik}</math> is due to the conservation of angular momentum. This result no longer holds, since the angular momentum density is not <math>x_i \dot{u}_k - x_k \dot{u}_i</math> but <math>(x_i + u_i) \dot{u}_k - (x_k + u_k) \dot{u}_i</math>.</p>
+</div>
+<div data-bbox="455 803 546 817" data-label="Section-Header">
+<h2>PROBLEM</h2>
+</div>
+<div data-bbox="137 821 884 837" data-label="Text">
+<p>Write down the general expression for the elastic energy of an isotropic body in the third approximation.</p>
+</div>
+<div data-bbox="119 841 886 869" data-label="Text">
+<p><b>SOLUTION.</b> From the components of a symmetrical tensor of rank two we can form two quadratic scalars <math>(u_{ik}^2</math> and <math>u_{ii}^2</math>) and three cubic scalars <math>(u_{ii}^3, u_{ii}u_{ik}^2</math> and <math>u_{ik}u_{ii}u_{ki}</math>). Hence the most general scalar containing terms</p>
+</div>
+<div data-bbox="136 894 867 910" data-label="Footnote">
+<p>† We here use the internal energy <math>\mathcal{E}</math>, and not the free energy <math>F</math>, since adiabatic vibrations are involved.</p>
+</div>

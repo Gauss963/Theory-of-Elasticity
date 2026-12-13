@@ -1,0 +1,66 @@
+<div data-bbox="117 67 143 83" data-label="Page-Header">12</div>
+<div data-bbox="393 66 600 83" data-label="Page-Header">Fundamental Equations</div>
+<div data-bbox="852 66 881 82" data-label="Page-Header">§5</div>
+<div data-bbox="117 92 883 109" data-label="Text">
+<p>example, the hydrostatic compression already considered is a homogeneous deformation.</p>
+</div>
+<div data-bbox="117 109 884 160" data-label="Text">
+<p>We first consider a <i>simple extension</i> (or compression) of a rod. Let the rod be along the <math>z</math>-axis, and let forces be applied to its ends which stretch it in both directions. These forces act uniformly over the end surfaces of the rod; let the force on unit area be <math>p</math>.</p>
+</div>
+<div data-bbox="117 160 884 264" data-label="Text">
+<p>Since the deformation is homogeneous, i.e. <math>u_{ik}</math> is constant through the body, the stress tensor <math>\sigma_{ik}</math> is also constant, and so it can be determined at once from the boundary conditions (2.8). There is no external force on the sides of the rod, and therefore <math>\sigma_{ik}n_k = 0</math>. Since the unit vector <math>\mathbf{n}</math> on the side of the rod is perpendicular to the <math>z</math>-axis, i.e. <math>n_z = 0</math>, it follows that all the components <math>\sigma_{ik}</math> except <math>\sigma_{zz}</math> are zero. On the end surface we have <math>\sigma_{zi}n_i = p</math>, or <math>\sigma_{zz} = p</math>.</p>
+</div>
+<div data-bbox="117 263 884 313" data-label="Text">
+<p>From the general expression (4.8) which relates the components of the strain and stress tensors, we see that all the components <math>u_{ik}</math> with <math>i \neq k</math> are zero. For the remaining components we find</p>
+</div>
+<div data-bbox="271 320 884 358" data-label="Equation-Block">
+<math display="block">u_{xx} = u_{yy} = -\frac{1}{3}\left(\frac{1}{2\mu} - \frac{1}{3K}\right)p, \quad u_{zz} = \frac{1}{3}\left(\frac{1}{3K} + \frac{1}{\mu}\right)p. \quad (5.1)</math>
+</div>
+<div data-bbox="117 366 884 418" data-label="Text">
+<p>The component <math>u_{zz}</math> gives the relative lengthening of the rod. The coefficient of <math>p</math> is called the <i>coefficient of extension</i>, and its reciprocal is the <i>modulus of extension</i> or Young's modulus, <math>E</math>:</p>
+</div>
+<div data-bbox="453 418 884 436" data-label="Equation-Block">
+<math display="block">u_{zz} = p/E, \quad (5.2)</math>
+</div>
+<div data-bbox="117 437 177 452" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="415 452 884 469" data-label="Equation-Block">
+<math display="block">E = 9K\mu/(3K + \mu). \quad (5.3)</math>
+</div>
+<div data-bbox="117 478 884 529" data-label="Text">
+<p>The components <math>u_{xx}</math> and <math>u_{yy}</math> give the relative compression of the rod in the transverse direction. The ratio of the transverse compression to the longitudinal extension is called <i>Poisson's ratio</i>, <math>\sigma</math>:†</p>
+</div>
+<div data-bbox="439 529 884 546" data-label="Equation-Block">
+<math display="block">u_{xx} = -\sigma u_{zz}, \quad (5.4)</math>
+</div>
+<div data-bbox="117 547 177 562" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="389 562 884 580" data-label="Equation-Block">
+<math display="block">\sigma = \frac{1}{2}(3K - 2\mu)/(3K + \mu). \quad (5.5)</math>
+</div>
+<div data-bbox="117 588 884 624" data-label="Text">
+<p>Since <math>K</math> and <math>\mu</math> are always positive, Poisson's ratio can vary between <math>-1</math> (for <math>K = 0</math>) and <math>\frac{1}{2}</math> (for <math>\mu = 0</math>). Thus†</p>
+</div>
+<div data-bbox="445 622 884 640" data-label="Equation-Block">
+<math display="block">-1 \leq \sigma \leq \frac{1}{2}. \quad (5.6)</math>
+</div>
+<div data-bbox="117 647 613 665" data-label="Text">
+<p>Finally, the relative increase in the volume of the rod is</p>
+</div>
+<div data-bbox="451 673 884 690" data-label="Equation-Block">
+<math display="block">u_{ii} = p/3K. \quad (5.7)</math>
+</div>
+<div data-bbox="117 698 884 734" data-label="Text">
+<p>The free energy of a stretched rod can be obtained immediately from formula (4.10). Since only the component <math>\sigma_{zz}</math> is not zero, we have <math>F = \frac{1}{2}\sigma_{zz}u_{zz}</math>, whence</p>
+</div>
+<div data-bbox="451 739 884 757" data-label="Equation-Block">
+<math display="block">F = p^2/2E. \quad (5.8)</math>
+</div>
+<div data-bbox="117 819 884 847" data-label="Footnote">
+<p>† The use of <math>\sigma</math> to denote Poisson's ratio and <math>\sigma_{ik}</math> to denote the components of the stress tensor cannot lead to ambiguity, since the latter always have suffixes.</p>
+</div>
+<div data-bbox="117 845 884 911" data-label="Footnote">
+<p>‡ In practice, Poisson's ratio varies only between 0 and <math>\frac{1}{2}</math>. There are no substances known for which <math>\sigma &lt; 0</math>, i.e. which would expand transversely when stretched longitudinally. It may be mentioned that the inequality <math>\sigma &gt; 0</math> corresponds to <math>\lambda &gt; 0</math>, where <math>\lambda</math> is the Lamé coefficient appearing in (4.1); in other words, both terms in (4.1), as well as in (4.3), are always positive in practice, although this is not thermodynamically necessary. Values of <math>\sigma</math> close to <math>\frac{1}{2}</math> (e.g. for rubber) correspond to a modulus of rigidity which is small compared with the modulus of compression.</p>
+</div>

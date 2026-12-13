@@ -1,0 +1,60 @@
+<div data-bbox="119 66 147 82" data-label="Page-Header">60</div>
+<div data-bbox="342 65 659 83" data-label="Page-Header">The Equilibrium of Rods and Plates</div>
+<div data-bbox="848 66 887 83" data-label="Page-Header">§16</div>
+<div data-bbox="119 92 886 126" data-label="Text">
+<p>section we take that given by the <math>xy</math>-plane. When a radius vector <math>\mathbf{r}</math> turns through a small angle <math>\delta\phi</math>, the displacement of its end is given by</p>
+</div>
+<div data-bbox="442 134 886 152" data-label="Equation-Block">
+<math display="block">\delta\mathbf{r} = \delta\phi \times \mathbf{r}, \quad (16.2)</math>
+</div>
+<div data-bbox="119 160 886 246" data-label="Text">
+<p>where <math>\delta\phi</math> is a vector whose magnitude is the angle of rotation and whose direction is that of the axis of rotation. In the present case, the rotation is about the <math>z</math>-axis, and for points with coordinate <math>z</math> the angle of rotation relative to the <math>xy</math>-plane is <math>\tau z</math> (since <math>\tau</math> can be regarded as a constant in some region near the origin). Then formula (16.2) gives for the components <math>u_x</math>, <math>u_y</math> of the displacement vector</p>
+</div>
+<div data-bbox="387 247 886 264" data-label="Equation-Block">
+<math display="block">u_x = -\tau zy, \quad u_y = \tau zx. \quad (16.3)</math>
+</div>
+<div data-bbox="119 270 886 321" data-label="Text">
+<p>When the rod is twisted, the points in it in general undergo a displacement along the <math>z</math>-axis also. Since for <math>\tau = 0</math> this displacement is zero, it may be supposed proportional to <math>\tau</math> when <math>\tau</math> is small. Thus</p>
+</div>
+<div data-bbox="437 317 886 335" data-label="Equation-Block">
+<math display="block">u_z = \tau\psi(x, y), \quad (16.4)</math>
+</div>
+<div data-bbox="119 341 886 477" data-label="Text">
+<p>where <math>\psi(x, y)</math> is some function of <math>x</math> and <math>y</math>, called the <i>torsion function</i>. As a result of the deformation described by formulae (16.3) and (16.4), each cross-section of the rod rotates about the <math>z</math>-axis, and also becomes curved instead of plane. It should be noted that, by taking the origin at a particular point in the <math>xy</math>-plane, we "fix" a certain point in the cross-section of the rod in such a way that it cannot move in that plane (but it can move in the <math>z</math>-direction). A different choice of origin would not, of course, affect the torsional deformation itself, but would give only an unimportant displacement of the rod as a whole.</p>
+</div>
+<div data-bbox="119 478 886 512" data-label="Text">
+<p>Knowing <math>\mathbf{u}</math>, we can find the components of the strain tensor. Since <math>\mathbf{u}</math> is small in the region under consideration, we can use the formula</p>
+</div>
+<div data-bbox="381 520 614 539" data-label="Equation-Block">
+<math display="block">u_{ik} = \frac{1}{2}(\partial u_i / \partial x_k + \partial u_k / \partial x_i).</math>
+</div>
+<div data-bbox="119 537 233 553" data-label="Text">
+<p>The result is</p>
+</div>
+<div data-bbox="314 556 886 617" data-label="Equation-Block">
+<math display="block">\begin{aligned} u_{xx} &amp;= u_{yy} = u_{xy} = u_{zz} = 0, \\ u_{xz} &amp;= \frac{1}{2}\tau\left(\frac{\partial\psi}{\partial x} - y\right), \quad u_{yz} = \frac{1}{2}\tau\left(\frac{\partial\psi}{\partial y} + x\right). \end{aligned} \quad (16.5)</math>
+</div>
+<div data-bbox="119 624 886 660" data-label="Text">
+<p>It should be noticed that <math>u_{ii} = 0</math>; in other words, torsion does not result in a change in volume, i.e. it is a pure shear deformation.</p>
+</div>
+<div data-bbox="139 659 564 677" data-label="Text">
+<p>For the components of the stress tensor we find</p>
+</div>
+<div data-bbox="234 686 886 747" data-label="Equation-Block">
+<math display="block">\begin{aligned} \sigma_{xx} &amp;= \sigma_{yy} = \sigma_{zz} = \sigma_{xy} = 0, \\ \sigma_{xz} &amp;= 2\mu u_{xz} = \mu\tau\left(\frac{\partial\psi}{\partial x} - y\right), \quad \sigma_{yz} = 2\mu u_{yz} = \mu\tau\left(\frac{\partial\psi}{\partial y} + x\right). \end{aligned} \quad (16.6)</math>
+</div>
+<div data-bbox="119 754 886 804" data-label="Text">
+<p>Here it is more convenient to use the modulus of rigidity <math>\mu</math> in place of <math>E</math> and <math>\sigma</math>. Since only <math>\sigma_{xz}</math> and <math>\sigma_{yz}</math> are different from zero, the general equations of equilibrium <math>\partial\sigma_{ik}/\partial x_k = 0</math> reduce to</p>
+</div>
+<div data-bbox="422 800 886 836" data-label="Equation-Block">
+<math display="block">\frac{\partial\sigma_{zz}}{\partial x} + \frac{\partial\sigma_{zy}}{\partial y} = 0. \quad (16.7)</math>
+</div>
+<div data-bbox="119 839 808 859" data-label="Text">
+<p>Substituting (16.6), we find that the torsion function must satisfy the equation</p>
+</div>
+<div data-bbox="455 865 886 884" data-label="Equation-Block">
+<math display="block">\Delta\psi = 0, \quad (16.8)</math>
+</div>
+<div data-bbox="119 889 500 908" data-label="Text">
+<p>where <math>\Delta</math> is the two-dimensional Laplacian.</p>
+</div>

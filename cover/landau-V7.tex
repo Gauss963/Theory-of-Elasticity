@@ -1,0 +1,87 @@
+% Recreation of the cover of Landau & Lifshitz, Vol. 7 "Theory of Elasticity"
+% Pure TikZ, no raster images, A4 page. Compile with:  tectonic landau-V7.tex
+%
+% Coordinates are pixels of the 692x1000 reference image (landau-V7-2.jpg),
+% x to the right, y downwards; the x and y unit vectors map that image onto A4.
+% Discs are given radii in bp so they stay round.
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage{fontspec}
+\defaultfontfeatures{Extension=.otf}
+\setmainfont{texgyreheros}[UprightFont=*-regular, BoldFont=*-bold]
+\newfontfamily\hbfont{texgyreheros}[UprightFont=*-bold]
+\newfontfamily\hrfont{texgyreheros}[UprightFont=*-regular]
+\newcommand{\hb}[1]{\hbfont\addfontfeature{LetterSpace=#1}}
+\newcommand{\hr}[1]{\hrfont\addfontfeature{LetterSpace=#1}}
+\usepackage{graphicx}
+
+\definecolor{lyellow}{RGB}{255,208,72}
+\definecolor{ltext}{RGB}{28,25,18}
+\definecolor{lbrown}{RGB}{80,70,34}
+\definecolor{lgrey}{RGB}{81,83,89}
+
+% A4 = 595.276bp x 841.890bp
+\newlength{\pxx}\setlength{\pxx}{0.860226bp}  % 595.276/692
+\newlength{\pxy}\setlength{\pxy}{0.841890bp}  % 841.890/1000
+
+% \ctext{x}{y-top}{width}{total height}{text}: text whose ink box is fitted to the box (in px)
+\newcommand{\ctext}[5]{%
+  \node[anchor=north west,inner sep=0pt,outer sep=0pt,text=ltext]
+    at (#1,#2) {\resizebox*{#3\pxx}{#4\pxy}{#5}};}
+
+\begin{document}
+\begin{tikzpicture}[x=\pxx,y=-\pxy]
+  \useasboundingbox (0,0) rectangle (692,1000);
+  \fill[white] (0,0) rectangle (692,1000);
+
+  % ---------- title block ----------
+  \ctext{69}{78}{491}{50}{\hb{0} Theory of Elasticity}
+  \ctext{67}{131}{182}{25}{\hb{1.5} 3rd Edition}
+
+  \fill[lyellow] (0,185) rectangle (692,193.5);
+
+  \ctext{66}{198}{240}{17}{\hb{4} Landau and Lifshitz}
+  \ctext{67}{224}{496}{33}{\hb{3} Course of Theoretical Physics}
+  \ctext{67}{261}{110}{16}{\hb{4} Volume 7}
+
+  \fill[lyellow] (0,289) rectangle (692,299);
+
+  % ---------- author band ----------
+  \fill[lyellow] (0,327) rectangle (692,431);
+  \ctext{64}{336}{365}{21}{\hb{2.5} L. D. Landau and E. M. Lifshitz}
+  \ctext{64}{363}{440}{15}{\hr{0} Institute of Physical Problems, USSR Academy of Sciences, Moscow USSR}
+  \ctext{64}{396}{318}{16}{\hb{5} Translated by J.B. Sykes and W. H. Reid}
+
+  % ---------- graphic ----------
+  \begin{scope}
+    \clip (0,433.5) rectangle (692,952.5);
+    \fill[lbrown] (0,433.5) rectangle (692,952.5);
+
+    \def\r{23.6bp}
+    % small grey discs
+    \foreach \x/\y in {52.6/495.8, 132.6/498.1, 212.7/497.6, 293.6/510.9,
+                       52.8/899.3, 133.3/901.8, 212.7/900.8, 291.7/886.7}
+      \fill[lgrey] (\x,\y) circle (\r);
+    % small yellow discs
+    \foreach \x/\y in {414.1/505.7, 492.9/491.9, 571.9/490.2, 653.7/490.1,
+                       412.1/881.0, 492.8/894.5, 572.8/894.1, 651.7/895.1}
+      \fill[lyellow] (\x,\y) circle (\r);
+
+    % big discs, white lens where they overlap
+    \def\R{134.5bp}
+    \fill[lgrey]   (219,696.5) circle (\R);
+    \fill[lyellow] (492,695.5) circle (\R);
+    \begin{scope}
+      \clip (219,696.5) circle (\R);
+      \fill[white] (492,695.5) circle (\R);
+    \end{scope}
+
+    % small white discs
+    \foreach \x/\y in {353.8/552.1, 310.0/617.7, 296.9/694.7, 312.2/772.7, 353.2/839.1,
+                       396.4/618.5, 410.1/696.6, 393.0/773.5}
+      \fill[white] (\x,\y) circle (\r);
+  \end{scope}
+
+  % bottom yellow band (a thin white gap above it)
+  \fill[lyellow] (0,953.5) rectangle (692,1000);
+\end{tikzpicture}
+\end{document}

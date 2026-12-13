@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small]
+\draw[thin,dash dot,Guide] (0,0)--(0,5.18);
+\draw[load arrow] (0,5.16)--(0,4.32) node[pos=.38,right] {$f$};
+\draw[profile] (52:4) arc(52:68:4) arc(-68:-112:4) arc(112:128:4);
+\draw[construction] (0,0)--node[right=2pt] {$R$} (68:4) arc(68:112:4);
+\draw[angle arc] (68:.84) arc(68:90:.84);
+\node[AngleInk] at (79:1.13) {$\alpha$};
+\draw[thin,dashed,FieldTeal] (0,3.709)--(1.5,3.709);
+\draw[FieldTeal,thin,{Latex[length=1mm]}-{Latex[length=1mm]}] (0,3.418)--(0,4);
+\node[FieldTeal] at (-.39,3.71) {$H$};
+\node[FieldTeal] at (.79,4.16) {$r$};
+\draw[thin,<->] (-1.8,3.35)--(-1.18,3.35) node[midway,below] {$d$};
+\end{tikzpicture}

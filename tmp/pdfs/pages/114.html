@@ -1,0 +1,54 @@
+<div data-bbox="123 67 159 85" data-label="Page-Header">§27</div>
+<div data-bbox="275 66 732 84" data-label="Page-Header">Elastic deformations in the presence of a dislocation</div>
+<div data-bbox="851 66 889 83" data-label="Page-Header">111</div>
+<div data-bbox="121 93 723 110" data-label="Text">
+<p>It is therefore clear that to achieve the necessary result we must put</p>
+</div>
+<div data-bbox="386 118 889 136" data-label="Equation-Block">
+<math display="block">e_{ilm} \partial w_{mk} / \partial x_i = -\tau_i b_k \delta(\xi). \quad (27.6)</math>
+</div>
+<div data-bbox="121 145 453 162" data-label="Text">
+<p>This is the required differential form.</p>
+</div>
+<div data-bbox="121 161 890 247" data-label="Text">
+<p>The displacement field <math>\mathbf{u}(\mathbf{r})</math> around the dislocation can be expressed in a general form if we know the Green's tensor <math>G_{ik}(\mathbf{r})</math> of the equations of equilibrium of the anisotropic medium considered, i.e. the function which determines the displacement component <math>u_i</math> produced in an infinite medium by a unit force applied at the origin along the <math>x_k</math>-axis (see §8). This can easily be done by using the following formal device.</p>
+</div>
+<div data-bbox="121 246 890 316" data-label="Text">
+<p>Instead of seeking many-valued solutions of the equations of equilibrium, we shall regard <math>\mathbf{u}(\mathbf{r})</math> as a single-valued function, which undergoes a fixed discontinuity <math>\mathbf{b}</math> on some arbitrarily chosen surface <math>S_D</math> spanning the dislocation loop <math>D</math>. If <math>\mathbf{u}_+</math> and <math>\mathbf{u}_-</math> are the values of the function on the upper and lower edges of the discontinuity <math>S_D</math>, then</p>
+</div>
+<div data-bbox="443 322 890 340" data-label="Equation-Block">
+<math display="block">\mathbf{u}_+ - \mathbf{u}_- = \mathbf{b}. \quad (27.7)</math>
+</div>
+<div data-bbox="121 348 890 435" data-label="Text">
+<p>The upper and lower edges are defined as shown in Fig. 24: the normal <math>\mathbf{n}</math> to the surface <math>S_D</math> in the direction indicated relative to <math>\tau</math> is from the lower edge to the upper. The integration along <math>L</math> from the upper to the lower edge then gives (27.3) with the correct sign. The tensors <math>w_{ik}</math> and <math>u_{ik}</math>, which are formally defined by (27.3) and (27.4), have a delta-function singularity on the discontinuity surface:</p>
+</div>
+<div data-bbox="314 441 890 460" data-label="Equation-Block">
+<math display="block">w_{ik}^{(S)} = n_i b_k \delta(\xi), \quad u_{ik}^{(S)} = \frac{1}{2} (n_i b_k + n_k b_i) \delta(\xi), \quad (27.8)</math>
+</div>
+<div data-bbox="121 468 890 503" data-label="Text">
+<p>where <math>\xi</math> is the coordinate measured from the surface <math>S_D</math> along the normal <math>\mathbf{n}</math>; <math>d\xi = \mathbf{n} \cdot d\mathbf{l}</math>, where <math>d\mathbf{l}</math> is an element of length of <math>L</math>.</p>
+</div>
+<div data-bbox="121 502 892 622" data-label="Text">
+<p>Since there is no actual physical singularity in the space around the dislocation, the stress tensor <math>\sigma_{ik}</math> must, as already mentioned, be a single-valued and everywhere continuous function. The strain tensor (27.8), however, is formally related to a stress tensor <math>\sigma_{ik}^{(S)} = \lambda_{iklm} u_{lm}^{(S)}</math>, which also has a singularity on the surface <math>S_D</math>. In order to eliminate this we must define fictitious body forces distributed over the surface <math>S_D</math> with a certain density <math>f^{(S)}</math>. The equations of equilibrium in the presence of body forces are <math>\partial \sigma_{ik} / \partial x_k + f_i^{(S)} = 0</math> (cf. (2.8)). Hence it is clear that we must put</p>
+</div>
+<div data-bbox="366 624 892 661" data-label="Equation-Block">
+<math display="block">f_i^{(S)} = - \frac{\partial \sigma_{ik}^{(S)}}{\partial x_k} = - \lambda_{iklm} \frac{\partial u_{lm}^{(S)}}{\partial x_k}. \quad (27.9)</math>
+</div>
+<div data-bbox="123 667 892 719" data-label="Text">
+<p>Thus the problem of finding the many-valued function <math>\mathbf{u}(\mathbf{r})</math> is equivalent to that of finding a single-valued but discontinuous function in the presence of body forces given by formulae (27.7) and (27.9). We can now use the formula</p>
+</div>
+<div data-bbox="372 718 640 755" data-label="Equation-Block">
+<math display="block">u_i(\mathbf{r}) = \int G_{ij}(\mathbf{r} - \mathbf{r}') f_j^{(S)}(\mathbf{r}') dV'.</math>
+</div>
+<div data-bbox="125 758 892 794" data-label="Text">
+<p>We substitute (27.9) and integrate by parts; the integration with the delta function is then trivial, giving</p>
+</div>
+<div data-bbox="329 784 892 834" data-label="Equation-Block">
+<math display="block">u_i(\mathbf{r}) = - \lambda_{jklm} b_m \int_{S_D} n_l \frac{\partial}{\partial x_k} G_{ij}(\mathbf{r} - \mathbf{r}') dV'. \quad (27.10)</math>
+</div>
+<div data-bbox="126 825 355 843" data-label="Text">
+<p>This solves the problem.†</p>
+</div>
+<div data-bbox="126 854 895 910" data-label="Footnote">
+<p>† The tensor <math>G_{ij}</math> for an anisotropic medium has been derived in the paper by I. M. Lifshitz and L. N. Rozentsevig quoted in §8, Problem. This tensor is in general very complicated. For a straight dislocation, which corresponds to a two-dimensional problem of elasticity theory, it may be simpler to solve the equations of equilibrium directly.</p>
+</div>

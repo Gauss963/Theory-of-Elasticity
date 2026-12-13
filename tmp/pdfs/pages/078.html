@@ -1,0 +1,48 @@
+<div data-bbox="120 66 156 83" data-label="Page-Header">§19</div>
+<div data-bbox="342 65 661 83" data-label="Page-Header">The equations of equilibrium of rods</div>
+<div data-bbox="858 65 889 82" data-label="Page-Header">75</div>
+<div data-bbox="118 93 888 121" data-label="Text">
+<p>i.e. <math>\theta_0</math> does not appear. This shows that, in accordance with the result of §21, Problem 3, the solution in question exists only for <math>f \geq \pi^2 EI/4L^2</math>, i.e. when the rectilinear shape ceases to be stable.</p>
+</div>
+<div data-bbox="119 133 889 160" data-label="Text">
+<p>PROBLEM 4. The same as Problem 2, but for the case where both ends of the rod are supported and a force <math>f</math> is applied at its centre. The distance between the supports is <math>L_0</math>.</p>
+</div>
+<div data-bbox="378 182 627 319" data-label="Image"><img/></div>
+<div data-bbox="470 332 530 346" data-label="Caption">FIG. 17</div>
+<div data-bbox="118 371 889 437" data-label="Text">
+<p>SOLUTION. We take the coordinate axes as shown in Fig. 17. The force <math>F</math> is constant on each of the segments <math>AB</math> and <math>BC</math>, and on each is perpendicular to the direction of the rod at the point of support <math>A</math> or <math>C</math>. The difference between the values of <math>F</math> on <math>AB</math> and <math>BC</math> is <math>f</math>, and so we conclude that, on <math>AB</math>, <math>F \sin \theta_0 = -\frac{1}{2}f</math>, where <math>\theta_0</math> is the angle between the <math>y</math>-axis and the line <math>AC</math>. At the point <math>A</math> (<math>l = 0</math>) we have the conditions <math>\theta = \frac{1}{2}\pi</math> and <math>M = 0</math>, i.e. <math>\theta' = 0</math>, so that on <math>AB</math></p>
+</div>
+<div data-bbox="302 438 700 543" data-label="Equation-Block">
+<math display="block">l = \sqrt{\frac{EI \sin \theta_0}{f}} \int_0^{\frac{1}{2}\pi} \frac{d\theta}{\sqrt{\cos \theta}}, \quad x = 2 \sqrt{\frac{EI \sin \theta_0 \cos \theta}{f}},</math>
+<math display="block">y = \sqrt{\frac{EI \sin \theta_0}{f}} \int_0^{\frac{1}{2}\pi} \sqrt{\cos \theta} d\theta.</math>
+</div>
+<div data-bbox="119 548 889 575" data-label="Text">
+<p>The angle <math>\theta_0</math> is determined from the condition that the projection of <math>AB</math> on the straight line <math>AC</math> must be <math>\frac{1}{2}L_0</math>, whence</p>
+</div>
+<div data-bbox="367 576 636 627" data-label="Equation-Block">
+<math display="block">\frac{1}{2}L_0 = \sqrt{\frac{EI \sin \theta_0}{f}} \int_{\theta_0}^{\frac{1}{2}\pi} \frac{\cos(\theta - \theta_0)}{\sqrt{\sin \theta}} d\theta.</math>
+</div>
+<div data-bbox="119 632 890 674" data-label="Text">
+<p>For some value <math>\theta_0</math> lying between 0 and <math>\frac{1}{2}\pi</math> the derivative <math>df/d\theta_0</math> (<math>f</math> being regarded as a function of <math>\theta_0</math>) passes through zero to positive values. A further decrease in <math>\theta_0</math>, i.e. increase in the deflection, would mean a decrease in <math>f</math>. This means that the solution found here becomes unstable, the rod collapsing between the supports.</p>
+</div>
+<div data-bbox="119 684 890 711" data-label="Text">
+<p>PROBLEM 5. Reduce to quadratures the problem of three-dimensional bending of a rod under the action of concentrated forces.</p>
+</div>
+<div data-bbox="119 716 890 744" data-label="Text">
+<p>SOLUTION. Let us consider a segment of the rod between points where forces are applied, on which <math>F = \text{constant}</math>. Integrating (19.10), we obtain</p>
+</div>
+<div data-bbox="414 747 891 780" data-label="Equation-Block">
+<math display="block">EI \frac{dr}{dl} \frac{d^2r}{dl^2} = F \times r + cF; \quad (1)</math>
+</div>
+<div data-bbox="119 786 892 864" data-label="Text">
+<p>the constant of integration has been written as a vector <math>cF</math> parallel to <math>F</math>, since, by appropriately choosing the origin, i.e. by adding a constant vector to <math>r</math>, we can eliminate any vector perpendicular to <math>F</math>. Multiplying (1) scalarly and vectorially by <math>r'</math> (the prime denoting differentiation with respect to <math>l</math>), and using the fact that <math>r' \cdot r'' = 0</math> (since <math>r'^2 = 1</math>), we obtain <math>F \cdot r \times r' + cF \cdot r' = 0</math>, <math>EIr'' = (F \times r) \times r' + cF \times r'</math>. In components (with the <math>z</math>-axis parallel to <math>F</math>) we obtain <math>(xy' - yx') + cz' = 0</math>, <math>EIz'' = -F(xx' + yy')</math>. Using cylindrical polar coordinates <math>r</math>, <math>\phi</math>, <math>z</math>, we have</p>
+</div>
+<div data-bbox="385 867 891 883" data-label="Equation-Block">
+<math display="block">r^2 \phi' + cz' = \dot{0}, \quad EIz'' = -Frr'. \quad (2)</math>
+</div>
+<div data-bbox="121 882 307 896" data-label="Text">
+<p>The second of these gives</p>
+</div>
+<div data-bbox="432 893 891 909" data-label="Equation-Block">
+<math display="block">z' = F(A - r^2)/2EI, \quad (3)</math>
+</div>

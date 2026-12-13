@@ -1,0 +1,11 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small]
+\draw[Guide,thin,dash dot] (137:2.72)--(0,0)--node[below right] {$R$} (43:2.72);
+\draw[angle arc] (43:.37) arc(43:137:.37) node[midway,above] {$2\alpha$};
+\draw[profile] (43:2.72) arc(43:137:2.72);
+\draw[construction] (-1.989,1.855) .. controls (-.6,2.75) and (.6,2.75) .. (1.989,1.855);
+\foreach \x in {1.99,-1.99}\draw[section hatch] (\x-.68,1.85) rectangle (\x+.68,1.65);
+\draw[FieldTeal,thin,->] (0,3.2)--(0,2.72);
+\draw[FieldTeal,thin,->] (0,2.09)--(0,2.525);
+\node[left] at (-.24,2.19) {$d$};
+\draw[thin] (-.32,2.31)--(-.1,2.62);
+\end{tikzpicture}

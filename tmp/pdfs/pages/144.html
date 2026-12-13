@@ -1,0 +1,65 @@
+<div data-bbox="121 67 156 84" data-label="Page-Header">
+<p>§35</p>
+</div>
+<div data-bbox="362 66 653 83" data-label="Page-Header">
+<p><i>The absorption of sound in solids</i></p>
+</div>
+<div data-bbox="855 67 892 83" data-label="Page-Header">
+<p>141</p>
+</div>
+<div data-bbox="121 94 892 122" data-label="Text">
+<p><math>k = \omega/\sqrt{(E_{ad}/\rho)}</math>. Calculations similar to those given above lead to the following expression for the damping coefficient:</p>
+</div>
+<div data-bbox="293 120 716 151" data-label="Equation-Block">
+<math display="block">\beta = \frac{\omega^2}{2\rho} \left\{ \frac{\eta}{3} \frac{3c_l^2 - 4c_i^2}{(c_l^2 - c_i^2)c_i^2} + \frac{\zeta c_i^2}{(c_i^2 - c_i^2)(3c_i^2 - 4c_i^2)} + \frac{\kappa T \alpha^2 \rho^2}{9C_p^2} \right\}.</math>
+</div>
+<div data-bbox="121 158 789 174" data-label="Text">
+<p>Here we have written <math>E_{ad}</math> and <math>\sigma_{ad}</math> in terms of the velocities <math>c_l</math>, <math>c_i</math> by means of formulae (22.4).</p>
+</div>
+<div data-bbox="138 185 711 198" data-label="Text">
+<p><b>PROBLEM 2.</b> The same as Problem 1, but for longitudinal oscillations of a plate.</p>
+</div>
+<div data-bbox="121 203 892 230" data-label="Text">
+<p><b>SOLUTION.</b> For waves whose direction of oscillation is parallel to that of their propagation (the x-axis, say) the non-zero components of the strain tensor are</p>
+</div>
+<div data-bbox="329 235 677 250" data-label="Equation-Block">
+<math display="block">u_{xx} = \partial u_x / \partial x, \quad u_{xx} = -[\sigma_{ad}/(1 - \sigma_{ad})] \partial u_x / \partial x;</math>
+</div>
+<div data-bbox="121 254 808 270" data-label="Text">
+<p>see (13.1). The velocity of propagation of these waves is <math>\sqrt{[E_{ad}/\rho(1 - \sigma_{ad}^2)]}</math>. A calculation gives</p>
+</div>
+<div data-bbox="267 271 738 304" data-label="Equation-Block">
+<math display="block">\beta = \frac{\omega^2}{2\rho} \left\{ \frac{\eta}{3} \frac{3c_l^4 + 4c_i^4 - 6c_i^2 c_i^2}{c_i^2 c_i^2 (c_i^2 - c_i^2)} + \frac{\zeta c_i^2}{c_i^2 (c_i^2 - c_i^2)} + \frac{\kappa T \alpha^2 \rho^2 (1 + \sigma_{ad})^2}{9C_p^2} \right\}.</math>
+</div>
+<div data-bbox="121 312 890 352" data-label="Text">
+<p>For waves whose direction of oscillation is perpendicular to the direction of propagation, <math>u_{ii} = 0</math>, and the damping is caused only by the viscosity <math>\eta</math>. In this case the damping coefficient is <math>\beta = \eta \omega^2 / 2\rho c_i^2</math>. This applies also to the damping of torsional vibrations of rods.</p>
+</div>
+<div data-bbox="121 363 890 391" data-label="Text">
+<p><b>PROBLEM 3.</b> Determine the damping coefficient for transverse vibrations of a rod (with frequencies such that <math>\omega \gg \chi/h^2</math>, where <math>h</math> is the thickness of the rod).</p>
+</div>
+<div data-bbox="121 395 890 491" data-label="Text">
+<p><b>SOLUTION.</b> The damping is due mainly to thermal conduction. According to §17, we have for each volume element in the rod <math>u_{zz} = x/R</math>, <math>u_{xx} = u_{yy} = -\sigma_{ad} x/R</math> (for bending in the xz-plane); for <math>\omega \gg \chi/h^2</math>, the vibrations are adiabatic. For small deflections the radius of curvature <math>R = 1/X''</math>, so that <math>u_{ii} = (1 - 2\sigma_{ad})xX''</math>, the prime denoting differentiation with respect to <math>z</math>. The temperature varies most rapidly across the rod, and so <math>(\text{grad } T)^2 \cong (\partial T / \partial x)^2</math>. Using (35.1) and (35.2), we obtain for the total mean energy dissipation in the rod <math>-(\kappa T \alpha^2 E_{ad}^2 S / 9C_p^2) \int \frac{X''^2}{3} dz</math>, where <math>S</math> is the cross-sectional area of the rod. The mean total energy is twice the potential energy <math>E_{ad} I_y \int X''^2 dz</math>. The damping coefficient is</p>
+</div>
+<div data-bbox="415 494 588 509" data-label="Equation-Block">
+<math display="block">\beta = \kappa T \alpha^2 S E_{ad} / 18 I_y C_p^2.</math>
+</div>
+<div data-bbox="138 520 688 534" data-label="Text">
+<p><b>PROBLEM 4.</b> The same as Problem 3, but for transverse vibrations of a plate.</p>
+</div>
+<div data-bbox="138 540 682 554" data-label="Text">
+<p><b>SOLUTION.</b> According to (11.4), we have for any volume element in the plate</p>
+</div>
+<div data-bbox="423 558 581 590" data-label="Equation-Block">
+<math display="block">u_{ii} = -\frac{1 - 2\sigma_{ad}}{1 - \sigma_{ad}} z \frac{\partial^2 \zeta}{\partial x^2}</math>
+</div>
+<div data-bbox="121 594 890 622" data-label="Text">
+<p>for bending in the xz-plane. The energy dissipation is found from formulae (35.1) and (35.2) and the mean total energy is twice the expression (11.6). The damping coefficient is</p>
+</div>
+<div data-bbox="320 625 685 658" data-label="Equation-Block">
+<math display="block">\beta = \frac{2\kappa T \alpha^2 E_{ad}}{3C_p^2 h^2} \cdot \frac{1 + \sigma_{ad}}{1 - \sigma_{ad}} = \frac{2\kappa T \alpha^2 \rho}{3C_p^2 h^2} \cdot \frac{(3c_l^2 - 4c_i^2)^2 c_i^2}{(c_i^2 - c_i^2)c_i^2}.</math>
+</div>
+<div data-bbox="121 669 892 709" data-label="Text">
+<p><b>PROBLEM 5.</b> Determine the change in the characteristic frequencies of transverse vibrations of a rod due to the fact that the vibrations are not adiabatic. The rod is in the form of a long plate of thickness <math>h</math>. The surface of the rod is supposed thermally insulated.</p>
+</div>
+<div data-bbox="121 714 892 766" data-label="Text">
+<p><b>SOLUTION.</b> Let <math>T_{ad}(x, t)</math> be the temperature distribution in the rod for adiabatic vibrations, and <math>T(x, t)</math> the actual temperature distribution; <math>x</math> is a coordinate across the thickness of the rod, and the temperature variation in the yz-plane

@@ -1,0 +1,38 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small]
+\coordinate (A) at (0,0);
+\coordinate (B) at (2.63,-1.558846);
+\coordinate (C) at (5.26,0);
+% A cubic with zero curvature at the support and horizontal tangent at B.
+% The point and the direction at t=.65 follow from de Casteljau subdivision.
+\coordinate (P) at (-60:.9);
+\coordinate (Q) at (-60:1.8);
+\coordinate (U) at ($(A)!.65!(P)$);
+\coordinate (V) at ($(P)!.65!(Q)$);
+\coordinate (W) at ($(Q)!.65!(B)$);
+\coordinate (H) at ($(U)!.65!(V)$);
+\coordinate (K) at ($(V)!.65!(W)$);
+\coordinate (T) at ($(H)!.65!(K)$);
+\coordinate (Y) at (210:2.21);
+\coordinate (I) at (intersection of H--K and A--Y);
+\draw[construction] (A)--(C);
+\foreach \x/\s in {0/-1,5.26/1}
+  \draw[section hatch] (\x,0)--++(.34*\s,0)--++(0,-.3)--cycle;
+\draw[thin,dash dot,->] (Y)--(30:3.24) node[above] {$y$};
+\draw[thin,dash dot,->] (120:.52)--(-60:3.35) node[right] {$x$};
+\foreach \s/\x in {1/0,-1/5.26}{
+  \begin{scope}[shift={(\x,0)},xscale=\s]
+    \draw[profile] (0,0) .. controls (-60:.9) and (-60:1.8) .. (2.63,-1.558846);
+  \end{scope}}
+\draw[semithick,dashed,FieldTeal] (I)--(T);
+\fill[FieldTeal] (T) circle(1.15pt);
+\draw[angle arc] (.76,0) arc(0:30:.76);
+\node[AngleInk] at (15:1.16) {$\theta_0$};
+\draw[semithick,dashed,FieldTeal] (I)--($(I)!-.46!(T)$);
+\coordinate (E) at ($(I)!-.46!(T)$);
+\pic[draw,angle arc,angle radius=4mm] {angle=E--I--Y};
+\node[AngleInk] at ($(I)+(182.78:.72)$) {$\theta$};
+\node at (.15,.45) {$A$};
+\node[above] at (B) {$B$};
+\node[above left] at (C) {$C$};
+\draw[load arrow] (B)--++(0,-1.05) node[right] {$f$};
+\end{tikzpicture}

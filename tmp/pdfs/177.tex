@@ -1,0 +1,115 @@
+% Source PDF 177
+medium) and on the derivatives of the displacement $u$ with respect to the coordinates. The first derivatives $\partial u/\partial x$, $\partial u/\partial y$ cannot occur in the second-order terms in the free energy: if the body is rotated rigidly about the $x$ or $y$ axis, these derivatives change, whereas the energy must obviously remain constant.\fn{These derivatives occur in the elastic energy of solids in combinations of $u_{vz}$ and $u_{vz}$ with the derivatives of $u_x$ and $u_y$, which are unaffected by the rotation mentioned.}
+
+As always in elasticity, the spatial variation of all quantities will be assumed to be sufficiently slow, so that the deformation energy is determined by the first non-vanishing terms in the expansion in powers of the spatial derivatives. We shall also, however, assume an even stronger condition: the displacements $u$ themselves are so small that the layers everywhere remain almost parallel to the same $xy$-plane.\fn{In this sense, the range of application of the mechanics of smectics as developed here is narrower than for the nematic mechanics considered previously, which allowed director fields $\mathbf{n}(\mathbf{r})$ differing to any extent from the undeformed uniform distribution. \S{} Such as occurred in SP 1, \S{}137. ¶ The director $\mathbf{n}$ (regarded as the preferred direction of orientation of the molecules in the layers) is not an independent hydrodynamic variable in smectics A. With a variable $\mathbf{n}$ in nematic hydrodynamics it is characteristic that a uniform rotation of $\mathbf{n}(\mathbf{r})$ throughout the body causes no change in the energy. It is for this reason that a slow change in $\mathbf{n}$ through the body involves only a small change in the energy, which depends only on the derivatives of $\mathbf{n}$ and can be expanded in powers}
+
+Under these assumptions, and using the symmetry of the medium, we find for the free energy of the deformation of the smectic
+\[\left. \begin{aligned} F_d &= F - F_0(T) \\
+&= \frac{1}{2}(A/\rho_0)(\rho - \rho_0)^2 + C(\rho - \rho_0)\partial u/\partial z + \frac{1}{2}B\rho_0(\partial u/\partial z)^2 + \frac{1}{2}K_1(\Delta_\perp u)^2, \\
+\Delta_\perp &= \partial^2/\partial x^2 + \partial^2/\partial y^2. \end{aligned} \right\}\tag{45.1}\]
+A term \S{} $(\partial u/\partial z)\Delta_\perp u$ is prohibited by the assumed equivalence of the two directions of the $z$-axis, i.e.~by the symmetry under the transformation $u \rightarrow -u$, $z \rightarrow -z$, $x, y \rightarrow x$, $y$ (reflection in the $xy$-plane) or $u \rightarrow -u$, $z \rightarrow -z$, $y \rightarrow -y$, $x \rightarrow x$ (rotation about the horizontal second-order axis, the $x$-axis); for the same reason, there is no term $(\rho - \rho_0)\Delta_\perp u$. Including the first term of the expansion in second derivatives (which does not appear in the elasticity theory for solids) is necessary since $F_d$ does not contain first derivatives with respect to $x$ and $y$. The stability conditions for the undeformed state, i.e.~the conditions for the energy (45.1) to be positive, are
+\[A > 0, \quad B > 0, \quad AB > C^2.\tag{45.2}\]
+The use of the notation $K_1$ in (45.1), as in (37.1), is deliberate. A deformation of a layer structure of smectics can be described by a distribution $\mathbf{n}(\mathbf{r})$ of the director, regarded as the normal to the deformed layers specified by the equations $u(\mathbf{r}) = \text{constant}$. For a small distortion of the layers,
+\[n_x \cong \partial u/\partial x, \quad n_y \cong \partial u/\partial y, \quad n_z \cong 1,\tag{45.3}\]
+and then $(\Delta_\perp u)^2 = (\text{div } \mathbf{n})^2$, which is just the quantity in the corresponding term in (37.1). The coefficients $B$ and $C$ in (45.1), however, characterize the specific crystal nature of smectics which distinguishes them from nematics.¶
+
+% Source PDF 178
+In the approximation (45.3), $\mathbf{n} \cdot \curl  \mathbf{n} \cong \curl _z \mathbf{n} = 0$. The term $\mathbf{n} \cdot \curl  \mathbf{n}$ thus does not occur in the free energy of smectics, nor therefore does the cholesteric distortion of the structure (\S{}44), whether or not the symmetry elements include a centre of inversion.
+
+The equations of equilibrium of a smectic are found by minimizing the total free energy with respect to the variables $\rho$ and $u$, with the added condition $\int \rho dV = \text{constant}$, expressing the constancy of the total mass of the body. Minimizing the difference
+\[\int F_d dV - \lambda \int \rho dV\]
+(where $\lambda$ is a constant Lagrange multiplier) with respect to $\rho$, we find
+\[A(\rho - \rho_0)/\rho_0 + C\partial u/\partial z = \lambda,\]
+relating the density change to the deformation of the layers. Taking $\rho_0$ to be the density when $\partial u/\partial z = 0$, we have $\lambda = 0$ and
+\[\rho - \rho_0 = -\rho_0 m \partial u/\partial z, \quad m = C\rho_0/A.\tag{45.4}\]
+The dimensionless coefficient $m$ is related to Poisson's ratio $\sigma$ for a rod cut from the smectic in the $z$-direction. For
+\[(\rho - \rho_0)/\rho_0 = -(V - V_0)/V_0 = -(u_{xx} + u_{yy} + u_{zz})\]
+(see (1.6)), where $u_{zz} = \partial u/\partial z$ and $u_{xx}, u_{yy}$ are the strain tensor components in the $xy$-plane. Putting $u_{xx} = u_{yy}$, we have
+\[u_{xx} = -\frac{1}{2}(1 - m)u_{zz},\]
+and comparison with (5.4) shows that
+\[\sigma = \frac{1}{2}(1 - m).\tag{45.5}\]
+When $m = 0$, $\sigma = \frac{1}{2}$, the value for a liquid.
+
+Eliminating the density change from (45.1) and (45.4) gives the free energy in terms of $u$ only:
+\[F_d = \frac{1}{2}\rho_0 B'(\partial u/\partial z)^2 + \frac{1}{2}K_1(\Delta_\perp u)^2,\tag{45.6}\]
+where
+\[B' = B - C^2/A.\tag{45.7}\]
+Variation of the total free energy with respect to $u$ now gives, after some integrations by parts,
+\[\delta \int F_d dV = - \int F_z \delta u dV,\tag{45.8}\]
+where
+\[F_z = \rho_0 B' \partial^2 u / \partial z^2 - K_1 \Delta_\perp^2 u.\tag{45.9}\]
+Evidently $F_z$ is the force per unit volume acting in the $z$-direction in the deformed smectic if the density change is not "adjusted" to the deformation.
+
+In equilibrium, $F_z = 0$, and the displacement $u$ satisfies the linear differential equation
+\[\rho_0 B' \partial^2 u / \partial z^2 - K_1 \Delta_\perp^2 u = 0.\tag{45.10}\]
+If the body is also subjected to externally applied body forces, these must be included on the left-hand side; cf.~(2.8).
+
+% Source PDF 179
+The ratio $\sqrt{(K_1/\rho_0 B')}$ has the dimensions of length, and a rough estimate of it is $\sqrt{(K_1/\rho_0 B')} \sim a$, where $a$ is the period of the one-dimensional structure, i.e.~the distance between layers. If the smectic is subjected to a deformation that varies considerably in the $xy$-plane over distances $\sim l_\perp \gg a$, then it follows from (45.10) that in the $z$-direction the deformation varies considerably only over distances $l_\parallel \sim l_\perp^2/a \gg l_\perp$.
+
+As an example, let us find the Green's function for (45.10), i.e.~the displacement $u = G_{zz}(\mathbf{r}) \equiv G(\mathbf{r})$ at a variable point $\mathbf{r}$ due to a single concentrated force applied at $\mathbf{r} = 0$ and acting in the $z$-direction; cf.~\S{}8, Problem. This function satisfies the equation
+\[\rho_0 B \partial^2 G / \partial z^2 - K_1 \Delta_\perp^2 G + \delta(\mathbf{r}) = 0.\tag{45.11}\]
+Taking the Fourier transform of this equation (i.e.~multiplying it by $e^{-i\mathbf{k}\cdot\mathbf{r}}$ and integrating over $d^3x$), we find for the Fourier components of $G(\mathbf{r})$
+\[G_{\mathbf{k}} = [\rho_0 B' k_z^2 + K_1 k_\perp^4]^{-1},\]
+where $k_\perp^2 = k_x^2 + k_y^2$. The inverse Fourier transformation gives the function sought, as the integral
+\[G(\mathbf{r}) = \int \frac{e^{-i\mathbf{k}\cdot\mathbf{r}}}{\rho_0 B' k_z^2 + K_1 k_\perp^4} \frac{d^3k}{(2\pi)^3}.\tag{45.12}\]
+This integral is logarithmically divergent as $\mathbf{k} \rightarrow 0$. To give it a definite significance, we have to eliminate the motion of the body as a whole, assuming some arbitrarily chosen point $\mathbf{r} = \mathbf{r}_0$ in the body to be fixed; the numerator of the integrand then becomes $e^{i\mathbf{k}\cdot\mathbf{r}} - e^{i\mathbf{k}\cdot\mathbf{r}_0}$, and the divergence is eliminated.
+
+Let us now return to the influence of thermal fluctuations on the properties of smectics, and consider their elastic properties. The problem can be formulated most definitely as follows: how do the fluctuations affect the deformation due to a concentrated force applied to the body, i.e., how does the Green's function $G(\mathbf{r})$ vary? It is found that the change is given by replacing $k_z^2$ and $k_\perp^4$ in (45.12) by $k_z^2 [\log(1/ak_z)]^{-4/5}$ and $k_\perp^4 [\log(1/ak_\perp)]^{2/5}$ respectively, $a$ being of the order of the structure period.\fn{See G} In turn, this change can be intuitively interpreted as a change in the effective values of the elastic moduli $B'$ and $K_1$ when the characteristic wave number of the deformation decreases, and so its extent ($\sim 1/k$) increases. We see that $B'_{\text{eff}}$ decreases as $[\log(1/ak_z)]^{-4/5}$ when $k_z \rightarrow 0$, and $K_{\text{eff}}$ increases as $[\log(1/ak_\perp)]^{2/5}$ when $k_\perp \rightarrow 0$. In practice, however, such effects could become significant only for unrealistically large dimensions.
+
+To conclude this section, we shall show that the expression (45.6) for the elastic energy of a smectic can be somewhat generalized by including some higher-order terms, though without bringing in further coefficients.
+
+To do so, we note that the energy contribution given by the first term in (45.6) is physically due to the change in the distance $a$ between the layers; the derivative $\partial u / \partial z$ is equal to the relative change in this distance under a displacement $u_z = u$, and the term may therefore be written as $\frac{1}{2} \rho_0 B'(\delta a/a)^2$. The distance between the layers may, however, change because of the dependence of $u$ on $x$ and $y$ as well as that of $z$. This is easily seen by imagining all the layers to be simultaneously rotated through an angle $\theta$ about the $y$-axis, say, in such a way that the period of the structure in the $z$-direction remains equal to $a$; the
+
+% Source PDF 180
+distance between the layers, measured along the normal to them, becomes $a \cos \theta$. For small $\theta$, the change in the distance between the layers is
+\[\delta a = a(\cos \theta - 1) \cong -\frac{1}{2}a\theta^2.\]
+Since at the same time the displacement in the rotation considered is $u = \text{constant} + x \tan \theta \cong \text{constant} + x\theta$, we have
+\[\delta a/a = -\frac{1}{2}(\partial u/\partial x)^2.\]
+In this form the expression is valid for any dependence of $u$ on $x$; if $u$ depends on $y$ also, $(\partial u/\partial x)^2$ becomes $(\nabla_{\perp} u)^2$.
+
+Taking this effect into account, we must write the free energy (45.6) as
+\[F_d = \frac{1}{2}\rho_0 B' \left[ \pd{u}{z} - \frac{1}{2} \left( \pd{u}{x} \right)^2 - \frac{1}{2} \left( \pd{u}{y} \right)^2 \right]^2 + \frac{1}{2} K_1 (\Delta_{\perp} u)^2.\tag{45.13}\]
+This expression will be used in the Problem.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+A layer of smectic with thickness $h$ and plane boundaries parallel to the layer structure planes is uniformly stretched in the $z$-direction perpendicular to the layer. Find the critical tension beyond which the layer structure becomes unstable with respect to transverse perturbations (W. Helfrich 1971).\fn{This instability is analogous to that of a straight rod under compression (\S{}21).}
+
+\solution A uniform stretching is a deformation $u = \gamma z$, where the constant $\gamma > 0$. To investigate the stability, we put $u = \gamma z + \delta u(x, z)$, where $\delta u$ is a small perturbation which satisfies the boundary conditions $\delta u = 0$ for $z = \pm \frac{1}{2}h$ (the $xy$-plane being taken in the middle of the layer). As far as the second-order terms, the total elastic energy of the perturbation, per unit length in the $y$-direction, is
+\[\int \delta F_d dx dz = \frac{1}{2} \int \{ \rho_0 B' (\partial \delta u / \partial z)^2 - \rho_0 B' \gamma (\partial \delta u / \partial x)^2 + K_1 (\partial^2 \delta u / \partial x^2) \} dx dz;\tag{1}\]
+the term in $\gamma \partial \delta u / \partial z$ disappears on integration over $dz$, because of the boundary conditions.
+
+We shall consider perturbations having the form
+\[\delta u = \text{constant} \times \cos k_x z \cos k_x x, \quad k_x = n\pi/h, \quad n = 1, 2, \dots,\]
+i.e.~a transverse modulation of the layer structure. The condition for the structure to be stable is that the energy (1) be positive. Replacing all $\sin^2$ and $\cos^2$ factors in the integrand by their mean values $\frac{1}{2}$, we obtain this condition in the form
+\[\rho_0 B' (k_x^2 - \gamma k_x^2) + K_1 k_x^4 > 0.\]
+The limit of stability as $\gamma$ increases is determined by the occurrence of a real root $k_x^2$ of the trinomial on the left of this inequality; complex $k_x$ do not satisfy the condition that the perturbation be finite throughout the $xy$-plane. The first such root appears for the perturbation with $n = 1$, and gives the critical value of $\gamma$ with the corresponding $k_x = k_{cr}$:\fn{The value of $k_{cr}$ determines only the wave number of the perturbation in the $xy$-plane, not the whole symmetry of the deformation that occurs. To find the latter, it is necessary to go beyond the approximation of equilibrium equations linear in $\delta n$; the situati}
+\[\gamma_{cr} = (2\pi/h) (K_1/\rho_0 B')^{\frac{1}{2}}, \quad k_{cr} = (\pi/h) (\rho_0 B'/K_1)^{\frac{1}{2}}.\]
+\section{Dislocations in smectics}
+
+The concept of a dislocation in a smectic has the same significance as in an ordinary crystal. The only difference is that, since the microscopic structure of smectics has one-dimensional periodicity (in the $z$-direction), the Burgers vector of a dislocation is always
+
+% Source PDF 181
+along the $z$-axis and its magnitude is always an integral multiple of the period $a$ of the structure.
+
+Bearing this in mind, we find that the deformation around a dislocation in a smectic is described by the same formula (27.10), with an appropriate definition of the elastic modulus tensor $\lambda_{iklm}$. For this purpose, we define the stress tensor $\sigma_{ik}$ in the smectic in accordance with the usual relationship
+\[F_z = \partial_k \sigma_{zk},\tag{46.1}\]
+where $F_z$ is the "internal stress" body force (45.9). We also use the strain tensor corresponding to the displacement $u_z = u$; its non-zero components are
+\[u_{zz} = \partial u / \partial z, \quad u_{xz} = \frac{1}{2} \partial u / \partial x, \quad u_{yz} = \frac{1}{2} \partial u / \partial y.\tag{46.2}\]
+The force (45.9) can be put in the form (46.1) if we express the stress tensor in terms of the strain tensor by $\sigma_{ik} = \lambda_{iklm} u_{lm}$, with\fn{The remaining components $\lambda_{iklm}$ can be chosen so that $F_x = F_y = 0$; these components do not occur in (46.4).}
+\[\lambda_{zzzz} = \rho_0 B', \quad \lambda_{zxxx} = \lambda_{zyzy} = -K_1 \Delta_\perp, \quad \lambda_{zxzy} = \lambda_{zxzz} = \lambda_{zyzz} = 0;\tag{46.3}\]
+some of these are operators.
+
+Formula (27.10) for the displacement $u_z = u$ becomes
+\[u(\mathbf{r}) = -\lambda_{zklz} b \int_{S_D} n_l \frac{\partial}{\partial x_k} G(\mathbf{r} - \mathbf{r}') df'\tag{46.4}\]
+where $G \equiv G_{zz}$ is the function (45.12).
+
+Let us consider two particular cases: straight screw and edge dislocations. In the first case, the dislocation axis is parallel to the Burgers vector (the $z$-axis). This case requires no further calculations. It is evident \emph{a priori} that the deformation $u$ will depend only on the coordinates $x$ and $y$. The medium is isotropic in the $xy$-plane. We can therefore apply immediately the results of \S{}27, Problem 2, according to which
+\[u = b\phi/2\pi,\tag{46.5}\]
+where $\phi$ is the polar angle of the position vector in the $xy$-plane.
+
+The edge dislocation case is more complicated (P. G. de Gennes 1972). Here the dislocation axis is at right angles to the Burgers vector; suppose it to be along the $y$-axis. Then the surface $S_D$ in the integral (46.4) can be taken as the right-hand half of the $xy$-plane, and the vector $\mathbf{n}$ normal to it will be along the negative $z$-axis. The only non-zero component $\lambda_{zkzz}$ is $\lambda_{zzzz} = \rho_0 B'$, so that (46.4) becomes
+\[u(\mathbf{r}) = b\rho_0 B' \int_{-\infty}^{\infty} \int_0^{\infty} \frac{\partial G(\mathbf{r} - \mathbf{r}')}{\partial z} dx' dy'.\]
+We substitute $G$ from (45.12); the differentiation with respect to $z$ gives a factor $ik_z$, and the integration with respect to $y$ gives $2\pi\delta(k_y)$; the delta function is then eliminated by integration with respect to $k_y$. In the integral
+\[\int_0^{\infty} e^{-ik_x x'} dx',\]

@@ -1,0 +1,61 @@
+% Source PDF 114
+It is therefore clear that to achieve the necessary result we must put
+\[e_{ilm} \partial w_{mk} / \partial x_i = -\tau_i b_k \delta(\xi).\tag{27.6}\]
+This is the required differential form.
+
+The displacement field $\mathbf{u}(\mathbf{r})$ around the dislocation can be expressed in a general form if we know the Green's tensor $G_{ik}(\mathbf{r})$ of the equations of equilibrium of the anisotropic medium considered, i.e.~the function which determines the displacement component $u_i$ produced in an infinite medium by a unit force applied at the origin along the $x_k$-axis (see \S{}8). This can easily be done by using the following formal device.
+
+Instead of seeking many-valued solutions of the equations of equilibrium, we shall regard $\mathbf{u}(\mathbf{r})$ as a single-valued function, which undergoes a fixed discontinuity $\mathbf{b}$ on some arbitrarily chosen surface $S_D$ spanning the dislocation loop $D$. If $\mathbf{u}_+$ and $\mathbf{u}_-$ are the values of the function on the upper and lower edges of the discontinuity $S_D$, then
+\[\mathbf{u}_+ - \mathbf{u}_- = \mathbf{b}.\tag{27.7}\]
+The upper and lower edges are defined as shown in Fig.~24: the normal $\mathbf{n}$ to the surface $S_D$ in the direction indicated relative to $\tau$ is from the lower edge to the upper. The integration along $L$ from the upper to the lower edge then gives (27.3) with the correct sign. The tensors $w_{ik}$ and $u_{ik}$, which are formally defined by (27.3) and (27.4), have a delta-function singularity on the discontinuity surface:
+\[w_{ik}^{(S)} = n_i b_k \delta(\xi), \quad u_{ik}^{(S)} = \frac{1}{2} (n_i b_k + n_k b_i) \delta(\xi),\tag{27.8}\]
+where $\xi$ is the coordinate measured from the surface $S_D$ along the normal $\mathbf{n}$; $d\xi = \mathbf{n} \cdot d\mathbf{l}$, where $d\mathbf{l}$ is an element of length of $L$.
+
+Since there is no actual physical singularity in the space around the dislocation, the stress tensor $\sigma_{ik}$ must, as already mentioned, be a single-valued and everywhere continuous function. The strain tensor (27.8), however, is formally related to a stress tensor $\sigma_{ik}^{(S)} = \lambda_{iklm} u_{lm}^{(S)}$, which also has a singularity on the surface $S_D$. In order to eliminate this we must define fictitious body forces distributed over the surface $S_D$ with a certain density $f^{(S)}$. The equations of equilibrium in the presence of body forces are $\partial \sigma_{ik} / \partial x_k + f_i^{(S)} = 0$ (cf.~(2.8)). Hence it is clear that we must put
+\[f_i^{(S)} = - \frac{\partial \sigma_{ik}^{(S)}}{\partial x_k} = - \lambda_{iklm} \frac{\partial u_{lm}^{(S)}}{\partial x_k}.\tag{27.9}\]
+Thus the problem of finding the many-valued function $\mathbf{u}(\mathbf{r})$ is equivalent to that of finding a single-valued but discontinuous function in the presence of body forces given by formulae (27.7) and (27.9). We can now use the formula
+\[u_i(\mathbf{r}) = \int G_{ij}(\mathbf{r} - \mathbf{r}') f_j^{(S)}(\mathbf{r}') dV'.\]
+We substitute (27.9) and integrate by parts; the integration with the delta function is then trivial, giving
+\[u_i(\mathbf{r}) = - \lambda_{jklm} b_m \int_{S_D} n_l \frac{\partial}{\partial x_k} G_{ij}(\mathbf{r} - \mathbf{r}') dV'.\tag{27.10}\]
+This solves the problem.\fn{The tensor $G_{ij}$ for an anisotropic medium has been derived in the paper by I. M. Lifshitz and L. N. Rozentsevig quoted in \S{}8, Problem. This tensor is in general very complicated. For a straight dislocation, which corresponds to a two-dimensional problem of elasticity theory, it may be simpler to solve the equations of equilibrium directly.}
+
+% Source PDF 115
+The deformation (27.9) has its simplest form far from the closed dislocation loop. If we imagine the loop to be situated near the origin, then at distances $r$ large compared with the linear dimensions of the loop we have
+\[u_i(\mathbf{r}) = -\lambda_{jklm} d_{lm} \partial G_{ij}(\mathbf{r}) / \partial x_k,\tag{27.11}\]
+where
+\[d_{ik} = S_i b_k, \quad S_i = \int_{S_D} n_i df = \frac{1}{2} e_{ikl} \oint_D x_k dx_l,\tag{27.12}\]
+and $e_{ikl}$ is the antisymmetric unit tensor. The axial vector $\mathbf{S}$ has components equal to the areas bounded by the projections of the loop $D$ on planes perpendicular to the corresponding coordinate axes; the tensor $d_{ik}$ may be called the \emph{dislocation moment tensor}. The components of the tensor $G_{ij}$ are first-order homogeneous functions of the coordinates $x, y, z$ (see \S{}8, Problem). We therefore see from (27.11) that $u_i \propto 1/r^2$, and the corresponding stress field $\sigma_{ik} \propto 1/r^3$.
+
+It is also easy to ascertain the way in which the elastic stresses vary with distance near a straight dislocation. In cylindrical polar coordinates $z, r, \phi$ (with the $z$-axis along the dislocation line) the deformation will depend only on $r$ and $\phi$. The integral (27.3) must, in particular, be unchanged by an arbitrary change in the size of any contour in the $xy$-plane which leaves the shape of the contour the same. It is clear that this can be true only if all the $w_{ik} \propto 1/r$. The tensor $u_{ik}$, and therefore the stresses $\sigma_{ik}$, will be proportional to the same power, $1/r$.\fn{Attention is drawn to a certain analogy between the elastic deformation field round a dislocation line and the magnetic field of constant line currents. The current is replaced by the Burgers vector, which must be constant along the dislocation line, like the current. Similar analogies will also be readily seen in the relations given below. However, quite apart from the entirely different nature of the two physical effects, these analogies are not far-reaching, because the tensor character of the corresponding quantities is different.}
+
+Although we have hitherto spoken only of dislocations, the formulae derived are applicable also to deformations caused by other kinds of defect in the crystal structure. Dislocations are linear defects; there exist also defects in which the regular structure is interrupted through a region near a given surface.\fn{A well-known example of a defect of this type is a narrow twinned layer in a crystal. \S{} The physical meaning of this and other problems relating to an isotropic medium is purely conventional} Such a defect can be macroscopically described as a surface of discontinuity on which the displacement vector $\mathbf{u}$ is discontinuous but the stresses $\sigma_{ik}$ are continuous, by virtue of the equilibrium conditions. If the discontinuity $\mathbf{b}$ is the same everywhere on the surface, the resulting strain is just the same as that due to a dislocation along the edge of the surface. The only difference is that the vector $\mathbf{b}$ is not equal to a lattice vector. However, the position of the surface $S_D$ discussed above is no longer arbitrary; it must coincide with the actual physical discontinuity. Such a surface of discontinuity involves a certain additional energy which may be described by means of an appropriate surface-tension coefficient.
+
+\problems
+
+\problem Derive the differential equations of equilibrium for a dislocation deformation in an isotropic medium, expressed in terms of the displacement vector. \S{}
+
+% Source PDF 116
+\solution In terms of the stress tensor or strain tensor the equations of equilibrium have the usual form $\partial\sigma_{ik}/\partial x_k = 0$ or, substituting $\sigma_{ik}$ from (5.11),
+\[\frac{\partial u_{ik}}{\partial x_k} + \frac{\sigma}{1-2\sigma} \frac{\partial u_{il}}{\partial x_i} = 0.\tag{1}\]
+To convert to the vector $\mathbf{u}$ we must use the differential condition (27.6). Multiplying (27.6) by $e_{ikn}$ and summing over $i$ and $k$, we obtain$^{\fn{$^{ }$ Using also the formula $e_{iln} e_{ikn} = \delta_{ik} \delta_{mn} - \delta_{ln} \delta_{mk}$. $^{}}$
+\[\frac{\partial w_{nk}}{\partial x_k} - \frac{\partial w_{kk}}{\partial x_n} = -(\tau \times \mathbf{b})_n \delta(\xi).\tag{2}\]
+Writing (1) in the form
+\[\frac{1}{2} \frac{\partial w_{ik}}{\partial x_k} + \frac{1}{2} \frac{\partial w_{ki}}{\partial x_k} + \frac{\sigma}{1-2\sigma} \frac{\partial w_{ll}}{\partial x_i} = 0\]
+and substituting (2), we find
+\[\frac{\partial w_{ki}}{\partial x_k} + \frac{1}{1-2\sigma} \frac{\partial w_{ll}}{\partial x_i} = (\tau \times \mathbf{b})_i \delta(\xi).\]
+Now changing to $\mathbf{u}$ in accordance with (27.2), we find the required equation for the multi-valued function $\mathbf{u}(\mathbf{r})$:
+\[\Delta \mathbf{u} + \frac{1}{1-2\sigma} \operatorname{grad} \divg  \mathbf{u} = \tau \times \mathbf{b} \delta(\xi).\tag{3}\]
+The solution of this equation must satisfy the condition (27.1).
+
+\problem Determine the deformation near a straight screw dislocation in an isotropic medium.
+
+\solution We take cylindrical polar coordinates $z, r, \phi$, with the $z$-axis along the dislocation line; the Burgers vector is $b_z = b_y = 0, b_z = b$. It is evident from symmetry that the displacement $\mathbf{u}$ is parallel to the $z$-axis and is independent of the coordinate $z$. The equation of equilibrium (3), Problem 1, reduces to $\Delta u_z = 0$. The solution which satisfies the condition (27.1) is $\frac{1}{2} u_z = b\phi/2\pi$. The only non-zero components of the tensors $u_{ik}$ and $\sigma_{ik}$ are $u_{z\phi} = b/4\pi r, \sigma_{z\phi} = \mu b/2\pi r$, and the deformation is therefore a pure shear.
+
+The free energy of the dislocation (per unit length) is given by the integral
+\[F = \frac{1}{2} \int 2u_{z\phi} \sigma_{z\phi} dV \\
+= \frac{\mu b^2}{4\pi} \int \frac{dr}{r},\]
+which diverges logarithmically at both limits. As the lower limit we must take the order of magnitude of the interatomic distances ($\sim b$), at which the deformation is large and the macroscopic theory is inapplicable. The upper limit is determined by a dimension of the order of the length $L$ of the dislocation. Then $F = (\mu b^2/4\pi) \log(L/b)$. The energy of the deformation in the "core" of the dislocation near its axis (in a region of cross-sectional area $\sim b^2$) can be estimated as $\sim \mu b^2$. When $\log(L/b) \gg 1$ this energy is small in comparison with that of the elastic deformation field.\S{}
+
+\problem Determine the internal stresses in an anisotropic medium near a screw dislocation which is perpendicular to a plane of symmetry of the crystal.
+
+\solution We take coordinates $x, y, z$ so that the $z$-axis is along the dislocation line, and again write $b_z = b$. The vector $\mathbf{u}$ again has only the component $u_z = u(x, y)$. Since the $xy$-plane is a plane of symmetry, all the\fn{}$ In all the problems on straight dislocations we take the vector $\tau$ in the negative $z$-direction. $^{\S{}}$ These estimates are general ones and are valid in order of magnitude for any dislocation (and not only for a screw dislocation). It should be noted that in practice the values of $\log(L/b)$ are usually not very large, and the energy of the core is therefore a considerable fraction of the total energy of the dislocation.}

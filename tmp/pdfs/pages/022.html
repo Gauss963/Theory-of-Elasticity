@@ -1,0 +1,73 @@
+<div data-bbox="119 66 144 83" data-label="Page-Header">§7</div>
+<div data-bbox="291 66 716 83" data-label="Page-Header">The equations of equilibrium for isotropic bodies</div>
+<div data-bbox="860 66 889 82" data-label="Page-Header">19</div>
+<div data-bbox="119 94 887 122" data-label="Text">
+<p>The stress distribution in an infinite elastic medium with a spherical cavity (with radius <math>R</math>) subjected to hydrostatic compression is obtained by putting <math>R_1 = R</math>, <math>R_2 = \infty</math>, <math>p_1 = 0</math>, <math>p_2 = p</math>:</p>
+</div>
+<div data-bbox="314 125 687 156" data-label="Equation-Block">
+<math display="block">\sigma_{rr} = -p \left( 1 - \frac{R^3}{r^3} \right), \quad \sigma_{ss} = \sigma_{sss} = -p \left( 1 + \frac{R^3}{2r^3} \right).</math>
+</div>
+<div data-bbox="119 162 887 178" data-label="Text">
+<p>At the surface of the cavity the tangential stresses <math>\sigma_{ss} = \sigma_{sss} = -3p/2</math>, i.e. they exceed the pressure at infinity.</p>
+</div>
+<div data-bbox="134 191 868 207" data-label="Text">
+<p><b>PROBLEM 3.</b> Determine the deformation of a solid sphere (with radius <math>R</math>) in its own gravitational field.</p>
+</div>
+<div data-bbox="118 223 886 251" data-label="Text">
+<p><b>SOLUTION.</b> The force of gravity on unit mass in a spherical body is <math>-gr/R</math>. Substituting this expression in place of <math>\mathbf{g}</math> in equation (7.3), we obtain the following equation for the radial displacement:</p>
+</div>
+<div data-bbox="362 254 637 285" data-label="Equation-Block">
+<math display="block">\frac{E(1-\sigma)}{(1+\sigma)(1-2\sigma)} \frac{d}{dr} \left( \frac{1}{r^2} \frac{d(r^2u)}{dr} \right) = \rho g \frac{r}{R}.</math>
+</div>
+<div data-bbox="118 290 666 306" data-label="Text">
+<p>The solution finite for <math>r = 0</math> which satisfies the condition <math>\sigma_{rr} = 0</math> for <math>r = R</math> is</p>
+</div>
+<div data-bbox="349 309 650 339" data-label="Equation-Block">
+<math display="block">u = - \frac{g\rho R(1-2\sigma)(1+\sigma)}{10E(1-\sigma)} r \left( \frac{3-\sigma}{1+\sigma} - \frac{r^2}{R^2} \right).</math>
+</div>
+<div data-bbox="118 345 887 386" data-label="Text">
+<p>It should be noticed that the substance is compressed (<math>u_{rr} &lt; 0</math>) inside a spherical surface of radius <math>R\sqrt{\frac{1}{2}(3-\sigma)/(3(1+\sigma))}</math> and stretched outside it (<math>u_{rr} &gt; 0</math>). The pressure at the centre of the sphere is <math>(3-\sigma)g\rho R/10(1-\sigma)</math>.</p>
+</div>
+<div data-bbox="119 401 887 429" data-label="Text">
+<p><b>PROBLEM 4.</b> Determine the deformation of a cylindrical pipe (with external and internal radii <math>R_2</math> and <math>R_1</math>), with a pressure <math>p</math> inside and no pressure outside.†</p>
+</div>
+<div data-bbox="118 440 887 479" data-label="Text">
+<p><b>SOLUTION.</b> We use cylindrical polar coordinates, with the <math>z</math>-axis along the axis of the pipe. When the pressure is uniform along the pipe, the deformation is a purely radial displacement <math>u_r = u(r)</math>. Similarly to Problem 2, we have</p>
+</div>
+<div data-bbox="383 484 616 514" data-label="Equation-Block">
+<math display="block">\operatorname{div} \mathbf{u} = \frac{1}{r} \frac{d(ru)}{dr} = \text{constant} \equiv 2a.</math>
+</div>
+<div data-bbox="118 520 886 550" data-label="Text">
+<p>Hence <math>u = ar + b/r</math>. The non-zero components of the strain tensor are (see formulae (1.8)) <math>u_{rr} = du/dr = a - b/r^2</math>, <math>u_{sss} = u/r = a + b/r^2</math>. From the conditions <math>\sigma_{rr} = 0</math> at <math>r = R_2</math>, and <math>\sigma_{rr} = -p</math> at <math>r = R_1</math>, we find</p>
+</div>
+<div data-bbox="291 552 708 583" data-label="Equation-Block">
+<math display="block">a = \frac{pR_1^2}{R_2^2 - R_1^2} \cdot \frac{(1+\sigma)(1-2\sigma)}{E}, \quad b = \frac{pR_1^2 R_2^2}{R_2^2 - R_1^2} \cdot \frac{1+\sigma}{E}.</math>
+</div>
+<div data-bbox="118 589 457 603" data-label="Text">
+<p>The stress distribution is given by the formulae</p>
+</div>
+<div data-bbox="283 606 717 659" data-label="Equation-Block">
+<math display="block">\sigma_{rr} = \frac{pR_1^2}{R_2^2 - R_1^2} \left( 1 - \frac{R_2^2}{r^2} \right), \quad \sigma_{sss} = \frac{pR_1^2}{R_2^2 - R_1^2} \left( 1 + \frac{R_2^2}{r^2} \right),</math>
+<math display="block">\sigma_{sss} = 2p\sigma R_1^2 / (R_2^2 - R_1^2).</math>
+</div>
+<div data-bbox="136 675 761 689" data-label="Text">
+<p><b>PROBLEM 5.</b> Determine the deformation of a cylinder rotating uniformly about its axis.</p>
+</div>
+<div data-bbox="119 699 887 728" data-label="Text">
+<p><b>SOLUTION.</b> Replacing the gravitational force in (7.3) by the centrifugal force <math>\rho\Omega^2 r</math> (where <math>\Omega</math> is the angular velocity), we have in cylindrical polar coordinates the following equation for the displacement <math>u_r = u(r)</math>:</p>
+</div>
+<div data-bbox="360 731 641 762" data-label="Equation-Block">
+<math display="block">\frac{E(1-\sigma)}{(1+\sigma)(1-2\sigma)} \frac{d}{dr} \left( \frac{1}{r} \frac{d(ru)}{dr} \right) = -\rho\Omega^2 r.</math>
+</div>
+<div data-bbox="119 767 714 782" data-label="Text">
+<p>The solution which is finite for <math>r = 0</math> and satisfies the condition <math>\sigma_{rr} = 0</math> for <math>r = R</math> is</p>
+</div>
+<div data-bbox="348 786 652 816" data-label="Equation-Block">
+<math display="block">u = \frac{\rho\Omega^2(1+\sigma)(1-2\sigma)}{8E(1-\sigma)} r [(3-2\sigma)R^2 - r^2].</math>
+</div>
+<div data-bbox="119 828 887 856" data-label="Text">
+<p><b>PROBLEM 6.</b> Determine the deformation of a non-uniformly heated sphere with a spherically symmetrical temperature distribution.</p>
+</div>
+<div data-bbox="119 882 886 909" data-label="Footnote">
+<p>† In Problems 4, 5 and 7 it is assumed that the length of the cylinder is maintained constant, so that there is no longitudinal deformation.</p>
+</div>

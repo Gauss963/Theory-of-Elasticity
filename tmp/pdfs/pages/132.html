@@ -1,0 +1,46 @@
+<div data-bbox="122 66 156 83" data-label="Page-Header">§31</div>
+<div data-bbox="303 65 686 83" data-label="Page-Header">Equilibrium of a crack in an elastic medium</div>
+<div data-bbox="849 65 889 81" data-label="Page-Header">129</div>
+<div data-bbox="119 90 889 125" data-label="Text">
+<p><math>\sigma_{yy}^{(cr)} + p(x)</math> be zero. This condition, however, needs to be made more precise, for the following reason.</p>
+</div>
+<div data-bbox="119 126 889 244" data-label="Text">
+<p>Let us make the assumption (which will be confirmed by the result) that the edges of the crack join smoothly near its ends, so that the surfaces approach very closely. Then it is necessary to take into account the forces of molecular attraction between the surfaces; the action of these forces extends to a distance <math>r_0</math> large compared with interatomic distances. These forces will be of importance in a narrow region near the end of the crack where <math>h \lesssim r_0</math>; the length of this region will be denoted by <math>d</math> in order of magnitude, and will be estimated later.</p>
+</div>
+<div data-bbox="119 245 889 296" data-label="Text">
+<p>Let <math>G</math> be the force of molecular cohesion per unit area of the crack; it depends on the distance <math>h</math> between the surfaces. † When these forces are taken into account, the boundary condition becomes</p>
+</div>
+<div data-bbox="408 295 889 314" data-label="Equation-Block">
+<math display="block">\sigma_{yy}^{(cr)} + p(x) - G = 0. \quad (31.4)</math>
+</div>
+<div data-bbox="119 321 889 407" data-label="Text">
+<p>It is reasonable to suppose that the shape of the crack near its end is determined by the nature of the cohesion forces and does not depend on the external loads applied to the body. Then, in finding the shape of the main part of the crack from the external forces <math>p(x)</math>, the quantity <math>G</math> becomes a given function <math>G(x)</math> independent of <math>p(x)</math> (over the region <math>d</math>, outside which it is unimportant).</p>
+</div>
+<div data-bbox="119 406 889 441" data-label="Text">
+<p>Substituting <math>\sigma_{yy}^{(cr)}</math> from (31.2) in (31.4), we thus obtain the following integral equation for <math>\rho(x)</math>:</p>
+</div>
+<div data-bbox="335 440 889 497" data-label="Equation-Block">
+<math display="block">P \int_{-L}^L \frac{\rho(\xi) d\xi}{\xi - x} = \frac{1}{D} p(x) - \frac{1}{D} g(x) \equiv \omega(x). \quad (31.5)</math>
+</div>
+<div data-bbox="119 505 889 574" data-label="Text">
+<p>Since the ends of the crack are assumed not fixed, the stresses must remain finite there. This means that, in solving the integral equation (31.5), we now have the last of the cases discussed in §30, for which the solution is given by (30.15). With the origin at the midpoint of the segment <math>(-L, L)</math> this formula becomes</p>
+</div>
+<div data-bbox="293 582 889 639" data-label="Equation-Block">
+<math display="block">\rho(x) = -\frac{1}{\pi^2} \sqrt{(L^2 - x^2)} P \int_{-L}^L \frac{\omega(\xi)}{\sqrt{(L^2 - \xi^2)}} \frac{d\xi}{\xi - x}. \quad (31.6)</math>
+</div>
+<div data-bbox="141 647 704 665" data-label="Text">
+<p>The condition (30.14) must be satisfied, which in this case gives</p>
+</div>
+<div data-bbox="350 672 889 729" data-label="Equation-Block">
+<math display="block">\int_0^L \frac{p(x) dx}{\sqrt{(L^2 - x^2)}} - \int_0^L \frac{G(x) dx}{\sqrt{(L^2 - x^2)}} = 0 \quad (31.7)</math>
+</div>
+<div data-bbox="121 736 889 789" data-label="Text">
+<p>(where the integrals from <math>-L</math> to <math>L</math> have been replaced by integrals from 0 to <math>L</math>, using the symmetry of the problem). Since <math>G(x)</math> is zero except in the range <math>L - x \sim d</math>, in the second integral we can put <math>L^2 - x^2 \cong 2L(L - x)</math>; the condition (31.7) then becomes</p>
+</div>
+<div data-bbox="393 796 889 853" data-label="Equation-Block">
+<math display="block">\int_0^L \frac{p(x) dx}{\sqrt{(L^2 - x^2)}} = \frac{M}{\sqrt{(2L)}}, \quad (31.8)</math>
+</div>
+<div data-bbox="122 881 889 909" data-label="Footnote">
+<p>† In the macroscopic theory, the function <math>G(x)</math> is to be regarded as increasing smoothly, as <math>L - x</math> decreases, up to a maximum value at the end of the crack.</p>
+</div>
+<div data-bbox="125 921 166 931" data-label="Page-Footer">TOE-E*</div>

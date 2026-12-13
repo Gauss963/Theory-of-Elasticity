@@ -1,0 +1,69 @@
+<div data-bbox="123 67 159 84" data-label="Page-Header">§27</div>
+<div data-bbox="275 66 733 84" data-label="Page-Header">Elastic deformations in the presence of a dislocation</div>
+<div data-bbox="852 67 893 83" data-label="Page-Header">113</div>
+<div data-bbox="121 95 892 123" data-label="Text">
+<p>SOLUTION. In terms of the stress tensor or strain tensor the equations of equilibrium have the usual form <math>\partial\sigma_{ik}/\partial x_k = 0</math> or, substituting <math>\sigma_{ik}</math> from (5.11),</p>
+</div>
+<div data-bbox="422 127 892 161" data-label="Equation-Block">
+<math display="block">\frac{\partial u_{ik}}{\partial x_k} + \frac{\sigma}{1-2\sigma} \frac{\partial u_{il}}{\partial x_i} = 0. \quad (1)</math>
+</div>
+<div data-bbox="121 166 892 194" data-label="Text">
+<p>To convert to the vector <math>\mathbf{u}</math> we must use the differential condition (27.6). Multiplying (27.6) by <math>e_{ikn}</math> and summing over <math>i</math> and <math>k</math>, we obtain<sup>†</sup></p>
+</div>
+<div data-bbox="401 199 892 233" data-label="Equation-Block">
+<math display="block">\frac{\partial w_{nk}}{\partial x_k} - \frac{\partial w_{kk}}{\partial x_n} = -(\tau \times \mathbf{b})_n \delta(\xi). \quad (2)</math>
+</div>
+<div data-bbox="121 237 288 252" data-label="Text">
+<p>Writing (1) in the form</p>
+</div>
+<div data-bbox="388 257 617 290" data-label="Equation-Block">
+<math display="block">\frac{1}{2} \frac{\partial w_{ik}}{\partial x_k} + \frac{1}{2} \frac{\partial w_{ki}}{\partial x_k} + \frac{\sigma}{1-2\sigma} \frac{\partial w_{ll}}{\partial x_i} = 0</math>
+</div>
+<div data-bbox="121 295 322 310" data-label="Text">
+<p>and substituting (2), we find</p>
+</div>
+<div data-bbox="389 313 615 348" data-label="Equation-Block">
+<math display="block">\frac{\partial w_{ki}}{\partial x_k} + \frac{1}{1-2\sigma} \frac{\partial w_{ll}}{\partial x_i} = (\tau \times \mathbf{b})_i \delta(\xi).</math>
+</div>
+<div data-bbox="121 353 892 369" data-label="Text">
+<p>Now changing to <math>\mathbf{u}</math> in accordance with (27.2), we find the required equation for the multi-valued function <math>\mathbf{u}(\mathbf{r})</math>:</p>
+</div>
+<div data-bbox="375 373 892 405" data-label="Equation-Block">
+<math display="block">\Delta \mathbf{u} + \frac{1}{1-2\sigma} \operatorname{grad} \operatorname{div} \mathbf{u} = \tau \times \mathbf{b} \delta(\xi). \quad (3)</math>
+</div>
+<div data-bbox="121 411 567 426" data-label="Text">
+<p>The solution of this equation must satisfy the condition (27.1).</p>
+</div>
+<div data-bbox="138 445 837 461" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the deformation near a straight screw dislocation in an isotropic medium.</p>
+</div>
+<div data-bbox="121 471 894 538" data-label="Text">
+<p>SOLUTION. We take cylindrical polar coordinates <math>z, r, \phi</math>, with the <math>z</math>-axis along the dislocation line; the Burgers vector is <math>b_z = b_y = 0, b_z = b</math>. It is evident from symmetry that the displacement <math>\mathbf{u}</math> is parallel to the <math>z</math>-axis and is independent of the coordinate <math>z</math>. The equation of equilibrium (3), Problem 1, reduces to <math>\Delta u_z = 0</math>. The solution which satisfies the condition (27.1) is <math>\frac{1}{2} u_z = b\phi/2\pi</math>. The only non-zero components of the tensors <math>u_{ik}</math> and <math>\sigma_{ik}</math> are <math>u_{z\phi} = b/4\pi r, \sigma_{z\phi} = \mu b/2\pi r</math>, and the deformation is therefore a pure shear.</p>
+</div>
+<div data-bbox="138 535 669 550" data-label="Text">
+<p>The free energy of the dislocation (per unit length) is given by the integral</p>
+</div>
+<div data-bbox="433 554 575 625" data-label="Equation-Block">
+<math display="block">F = \frac{1}{2} \int 2u_{z\phi} \sigma_{z\phi} dV \\ = \frac{\mu b^2}{4\pi} \int \frac{dr}{r},</math>
+</div>
+<div data-bbox="121 632 894 711" data-label="Text">
+<p>which diverges logarithmically at both limits. As the lower limit we must take the order of magnitude of the interatomic distances (<math>\sim b</math>), at which the deformation is large and the macroscopic theory is inapplicable. The upper limit is determined by a dimension of the order of the length <math>L</math> of the dislocation. Then <math>F = (\mu b^2/4\pi) \log(L/b)</math>. The energy of the deformation in the "core" of the dislocation near its axis (in a region of cross-sectional area <math>\sim b^2</math>) can be estimated as <math>\sim \mu b^2</math>. When <math>\log(L/b) \gg 1</math> this energy is small in comparison with that of the elastic deformation field.§</p>
+</div>
+<div data-bbox="121 730 894 758" data-label="Text">
+<p><b>PROBLEM 3.</b> Determine the internal stresses in an anisotropic medium near a screw dislocation which is perpendicular to a plane of symmetry of the crystal.</p>
+</div>
+<div data-bbox="121 769 894 797" data-label="Text">
+<p>SOLUTION. We take coordinates <math>x, y, z</math> so that the <math>z</math>-axis is along the dislocation line, and again write <math>b_z = b</math>. The vector <math>\mathbf{u}</math> again has only the component <math>u_z = u(x, y)</math>. Since the <math>xy</math>-plane is a plane of symmetry, all the</p>
+</div>
+<div data-bbox="138 831 491 848" data-label="Footnote">
+<p><sup>†</sup> Using also the formula <math>e_{iln} e_{ikn} = \delta_{ik} \delta_{mn} - \delta_{ln} \delta_{mk}</math>.</p>
+</div>
+<div data-bbox="138 845 802 861" data-label="Footnote">
+<p><sup>‡</sup> In all the problems on straight dislocations we take the vector <math>\tau</math> in the negative <math>z</math>-direction.</p>
+</div>
+<div data-bbox="121 857 892 884" data-label="Footnote">
+<p><sup>§</sup> These estimates are general ones and are valid in order of magnitude for any dislocation (and not only for a screw dislocation).</p>
+</div>
+<div data-bbox="121 883 892 910" data-label="Footnote">
+<p>It should be noted that in practice the values of <math>\log(L/b)</math> are usually not very large, and the energy of the core is therefore a considerable fraction of the total energy of the dislocation.</p>
+</div>

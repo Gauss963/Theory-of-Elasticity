@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small]
+\tikzset{orientation/.style={postaction={decorate},decoration={markings,mark=at position .22 with {\arrow{Latex}},mark=at position .72 with {\arrow{Latex}}}}}
+\draw[profile,orientation] (1.94,.55) .. controls (1.5,1.47) and (.05,2.22) .. (-.91,1.65)
+.. controls (-1.57,1.26) and (-2.09,-.85) .. (-1.28,-1.46)
+.. controls (-.25,-2.25) and (2.38,-.98) .. (1.94,.55) --cycle;
+\node at (1.69,1.53) {$C_0$};
+\foreach \x/\y/\i in {-.28/.72/1,-.65/-.72/2,.79/-.09/3}{
+ \begin{scope}[shift={(\x,\y)}]
+  \draw[FieldTeal,orientation,rotate=39] (.47,0) arc (0:-360:.47 and .37);
+  \node {$S_{\i}$};
+ \end{scope}}
+\node at (.47,1.16) {$C_1$};
+\node at (.06,-1.13) {$C_2$};
+\node at (1.57,.12) {$C_3$};
+\end{tikzpicture}

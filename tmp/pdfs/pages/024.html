@@ -1,0 +1,68 @@
+<div data-bbox="123 67 148 84" data-label="Page-Header">§7</div>
+<div data-bbox="291 67 716 84" data-label="Page-Header">The equations of equilibrium for isotropic bodies</div>
+<div data-bbox="861 67 890 83" data-label="Page-Header">21</div>
+<div data-bbox="120 95 337 109" data-label="Text">
+<p>satisfy identically the relations</p>
+</div>
+<div data-bbox="368 113 634 146" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 u_{ik}}{\partial x_i \partial x_m} + \frac{\partial^2 u_{im}}{\partial x_i \partial x_k} = \frac{\partial^2 u_{il}}{\partial x_k \partial x_m} + \frac{\partial^2 u_{km}}{\partial x_i \partial x_l}.</math>
+</div>
+<div data-bbox="120 150 890 189" data-label="Text">
+<p>Here there are only six essentially different relations, namely those corresponding to the following values of <math>i, k, l, m</math>: 1122, 1133, 2233, 1123, 2213, 3312. All these are retained if the above tensor equation is contracted with respect to <math>l</math> and <math>m</math>:</p>
+</div>
+<div data-bbox="379 195 890 227" data-label="Equation-Block">
+<math display="block">\Delta u_{ik} + \frac{\partial^2 u_{il}}{\partial x_i \partial x_k} = \frac{\partial^2 u_{il}}{\partial x_k \partial x_l} + \frac{\partial^2 u_{kl}}{\partial x_i \partial x_l}. \quad (2)</math>
+</div>
+<div data-bbox="136 231 873 246" data-label="Text">
+<p>Substituting here <math>u_{ik}</math> in terms of <math>\sigma_{ik}</math> according to (5.12) and using (1), we obtain the required equations:</p>
+</div>
+<div data-bbox="408 253 890 283" data-label="Equation-Block">
+<math display="block">(1 + \sigma) \Delta \sigma_{ik} + \frac{\partial^2 \sigma_{il}}{\partial x_i \partial x_k} = 0. \quad (3)</math>
+</div>
+<div data-bbox="120 289 790 303" data-label="Text">
+<p>These equations remain valid in the presence of external forces constant throughout the body.</p>
+</div>
+<div data-bbox="120 302 890 341" data-label="Text">
+<p>Contracting equation (3) with respect to the suffixes <math>i</math> and <math>k</math>, we find that <math>\Delta \sigma_{il} = 0</math>, i.e. <math>\sigma_{il}</math> is a harmonic function. Taking the Laplacian of equation (3), we then find that <math>\Delta \Delta \sigma_{ik} = 0</math>, i.e. the components <math>\sigma_{ik}</math> are biharmonic functions. These results follow also from (7.6) and (7.7), since <math>\sigma_{ik}</math> and <math>u_{ik}</math> are linearly related.</p>
+</div>
+<div data-bbox="120 355 890 383" data-label="Text">
+<p><b>PROBLEM 10.</b> Express the general integral of the equations of equilibrium (in the absence of body forces) in terms of an arbitrary biharmonic vector. (B. G. Galerkin 1930).</p>
+</div>
+<div data-bbox="136 388 645 402" data-label="Text">
+<p><b>SOLUTION.</b> It is natural to seek a solution of equation (7.4) in the form</p>
+</div>
+<div data-bbox="422 406 581 420" data-label="Equation-Block">
+<math display="block">\mathbf{u} = \Delta \mathbf{f} + A \mathbf{grad div f}.</math>
+</div>
+<div data-bbox="120 425 550 440" data-label="Text">
+<p>Hence <math>\operatorname{div} \mathbf{u} = (1 + A) \operatorname{div} \Delta \mathbf{f}</math>. Substituting in (7.4), we obtain</p>
+</div>
+<div data-bbox="333 444 670 459" data-label="Equation-Block">
+<math display="block">(1 - 2\sigma) \Delta \Delta \mathbf{f} + [2(1 - \sigma)A + 1] \mathbf{grad div} \Delta \mathbf{f} = 0.</math>
+</div>
+<div data-bbox="120 464 669 479" data-label="Text">
+<p>From this we see that, if <math>\mathbf{f}</math> is an arbitrary biharmonic vector (<math>\Delta \Delta \mathbf{f} = 0</math>), then</p>
+</div>
+<div data-bbox="399 484 604 513" data-label="Equation-Block">
+<math display="block">\mathbf{u} = \Delta \mathbf{f} - \frac{1}{2(1 - \sigma)} \mathbf{grad div f}.</math>
+</div>
+<div data-bbox="120 525 890 552" data-label="Text">
+<p><b>PROBLEM 11.</b> Express the stresses <math>\sigma_{rr}</math>, <math>\sigma_{\phi\phi}</math>, <math>\sigma_{r\phi}</math> for a plane deformation (in polar coordinates <math>r, \phi</math>) as derivatives of the stress function.</p>
+</div>
+<div data-bbox="120 557 890 609" data-label="Text">
+<p><b>SOLUTION.</b> Since the required expressions cannot depend on the choice of the initial line of <math>\phi</math>, they do not contain <math>\phi</math> explicitly. Hence we can proceed as follows: we transform the Cartesian derivatives (7.10) into derivatives with respect to <math>r, \phi</math>, and use the results that <math>\sigma_{rr} = (\sigma_{xx})_\phi = 0</math>, <math>\sigma_{\phi\phi} = (\sigma_{yy})_\phi = 0</math>, <math>\sigma_{r\phi} = (\sigma_{xy})_\phi = 0</math>, the angle <math>\phi</math> being measured from the <math>x</math>-axis. Thus</p>
+</div>
+<div data-bbox="289 613 716 644" data-label="Equation-Block">
+<math display="block">\sigma_{rr} = \frac{1}{r} \frac{\partial \chi}{\partial r} + \frac{1}{r^2} \frac{\partial^2 \chi}{\partial \phi^2}, \quad \sigma_{\phi\phi} = \frac{\partial^2 \chi}{\partial r^2}, \quad \sigma_{r\phi} = -\frac{\partial}{\partial r} \left( \frac{1}{r} \frac{\partial \chi}{\partial \phi} \right).</math>
+</div>
+<div data-bbox="120 659 890 687" data-label="Text">
+<p><b>PROBLEM 12.</b> Determine the stress distribution in an infinite elastic medium containing a spherical cavity and subjected to a homogeneous deformation at infinity.</p>
+</div>
+<div data-bbox="120 691 890 731" data-label="Text">
+<p><b>SOLUTION.</b> A general homogeneous deformation can be represented as a combination of a homogeneous hydrostatic extension (or compression) and a homogeneous shear. The former has been considered in Problem 2, so that we need only consider a homogeneous shear.</p>
+</div>
+<div data-bbox="120 729 890 769" data-label="Text">
+<p>Let <math>\sigma_{ik}^{(0)}</math> be the homogeneous stress field which would be found in all space if the cavity were absent: in a pure shear <math>\sigma_{ii}^{(0)} = 0</math>. The corresponding displacement vector is denoted by <math>\mathbf{u}^{(0)}</math>, and we seek the required solution in the form <math>\mathbf{u} = \mathbf{u}^{(0)} + \mathbf{u}^{(1)}</math>, where the function <math>\mathbf{u}^{(1)}</math> arising from the presence of the cavity is zero at infinity.</p>
+</div>
+<div data-bbox="120 767 890 820" data-label="Text">
+<p>Any solution of the biharmonic equation can be written as a 

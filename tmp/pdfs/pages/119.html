@@ -1,0 +1,52 @@
+<div data-bbox="121 67 157 83" data-label="Page-Header">116</div>
+<div data-bbox="444 67 555 83" data-label="Page-Header">Dislocations</div>
+<div data-bbox="847 67 886 84" data-label="Page-Header">§28</div>
+<div data-bbox="121 95 886 121" data-label="Text">
+<p>The integrals here can be expressed in terms of integrals along <math>D</math>, i.e. along the dislocation loop. To do so, we use the formulae</p>
+</div>
+<div data-bbox="333 127 675 225" data-label="Equation-Block">
+<math display="block">\oint_D \frac{1}{R} \mathbf{b} \times d\mathbf{l}' = \int_{S_D} \frac{1}{R^2} \left\{ (\mathbf{b} \cdot \mathbf{v}) d\mathbf{f}' - \mathbf{v} (\mathbf{b} \cdot d\mathbf{f}') \right\},</math>
+<math display="block">\oint_D (\mathbf{b} \times \mathbf{v}) \cdot d\mathbf{l}' = - \int_{S_D} \frac{1}{R} \left\{ \mathbf{b} \cdot d\mathbf{f}' + (\mathbf{b} \cdot \mathbf{v}) (\mathbf{v} \cdot d\mathbf{f}') \right\}.</math>
+</div>
+<div data-bbox="119 228 886 281" data-label="Text">
+<p>The integrals on the right are derived from the contour integrals on the left by means of Stokes' theorem, according to which the transformation is made by the change <math>d\mathbf{l}' \rightarrow d\mathbf{f} \times \nabla'</math> (where <math>\nabla' = \partial/\partial \mathbf{r}'</math>); since the integrand depends only on <math>\mathbf{r} - \mathbf{r}'</math>, this transformation is equivalent to <math>d\mathbf{l}' \rightarrow d\mathbf{f}' \times \nabla</math> (where <math>\nabla = \partial/\partial \mathbf{r}</math>). We also define the solid angle <math>\Omega</math> subtended by the loop <math>D</math> at the point considered:</p>
+</div>
+<div data-bbox="437 285 561 315" data-label="Equation-Block">
+<math display="block">\Omega = \int \frac{1}{R^2} \mathbf{v} \cdot d\mathbf{f}'.</math>
+</div>
+<div data-bbox="119 314 333 330" data-label="Text">
+<p>The displacement field is then</p>
+</div>
+<div data-bbox="289 336 670 377" data-label="Equation-Block">
+<math display="block">\mathbf{u}(\mathbf{r}) = \mathbf{b} \frac{\Omega}{4\pi} + \frac{1}{4\pi} \oint_D \frac{1}{R} \mathbf{b} \times d\mathbf{l}' + \frac{1}{8\pi(1-\sigma)} \nabla \oint_D (\mathbf{b} \times \mathbf{v}) \cdot d\mathbf{l}'.</math>
+</div>
+<div data-bbox="119 381 868 397" data-label="Text">
+<p>The non-uniqueness of this function lies in the first term: the angle <math>\Omega</math> changes by <math>4\pi</math> on passing round <math>D</math>.</p>
+</div>
+<div data-bbox="135 394 464 409" data-label="Text">
+<p>Far from the loop, the expression (1) becomes</p>
+</div>
+<div data-bbox="233 413 767 444" data-label="Equation-Block">
+<math display="block">\mathbf{u}(\mathbf{r}) = \frac{1-2\sigma}{8\pi(1-\sigma)R^2} \left\{ \mathbf{S}(\mathbf{b} \cdot \mathbf{v}) + \mathbf{b}(\mathbf{S} \cdot \mathbf{v}) - \mathbf{v}(\mathbf{S} \cdot \mathbf{b}) \right\} + \frac{3}{8\pi(1-\sigma)R^2} (\mathbf{S} \cdot \mathbf{v}) (\mathbf{b} \cdot \mathbf{v}) \mathbf{v}.</math>
+</div>
+<div data-bbox="119 449 552 465" data-label="Text">
+<p>This could also be obtained directly from (27.11) and (27.12).</p>
+</div>
+<div data-bbox="121 485 556 502" data-label="Section-Header">
+<h2>§28. The action of a stress field on a dislocation</h2>
+</div>
+<div data-bbox="118 510 886 580" data-label="Text">
+<p>Let us consider a dislocation loop <math>D</math> in a field of elastic stresses <math>\sigma_{ik}^{(e)}</math> created by given external loads, and calculate the force on the loop in such a field. According to the general rules, this must be done by finding the work <math>\delta R_D</math> done on the dislocation when it undergoes an infinitesimal displacement.</p>
+</div>
+<div data-bbox="118 579 888 732" data-label="Text">
+<p>Let us return to the concept of the dislocation loop <math>D</math> (§27) as the line spanned by the displacement vector discontinuity surface <math>S_D</math>; the amount of the discontinuity is given by (27.7). The displacement of <math>D</math> changes the surface <math>S_D</math>. Let <math>\delta \mathbf{x}</math> be the displacement vector of points on <math>D</math>. Under this displacement, the line element <math>d\mathbf{l}</math> sweeps out an area <math>\delta \mathbf{f} = \delta \mathbf{x} \times d\mathbf{l} = \delta \mathbf{x} \times \tau d\mathbf{l}</math>, and this gives the increase in the area of the surface <math>S_D</math>. Since we are here considering an actual physical displacement of the dislocation, we have to take into account the fact that the operation mentioned is accompanied by a change in the physical volume of the medium. Since the displacements <math>\mathbf{u}</math> of the points in the medium on either side of the surface differ by <math>\mathbf{b}</math>, the change is given by the product</p>
+</div>
+<div data-bbox="313 739 886 757" data-label="Equation-Block">
+<math display="block">\delta V = \mathbf{b} \cdot d\mathbf{f} = (\delta \mathbf{x} \times \tau) \cdot \mathbf{b} d\mathbf{f} = \delta \mathbf{x} \cdot (\tau \times \mathbf{b}) d\mathbf{f}. \quad (28.1)</math>
+</div>
+<div data-bbox="118 765 886 867" data-label="Text">
+<p>Two physically different situations are therefore possible. In one, <math>\delta V \equiv 0</math>, and the displacement of the dislocation line involves no change in volume. This will happen if the displacement occurs in the plane defined by the vectors <math>\tau</math> and <math>\mathbf{b}</math>, called the <i>glide plane</i> or <i>slip plane</i> of the dislocation element concerned. The envelope of the family of glide planes of all the elements of length in the loop <math>D</math> is called the <i>glide surface</i> of the dislocation; it is a cylinder with its generators parallel to the Burgers vector <math>\mathbf{b}</math>. † The physically distinctive</p>
+</div>
+<div data-bbox="119 882 886 908" data-label="Footnote">
+<p>† The possible systems of glide planes in an anisotropic medium are actually governed by its crystal lattice structure.</p>
+</div>

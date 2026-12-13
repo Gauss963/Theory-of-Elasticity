@@ -1,0 +1,223 @@
+% Source PDF 82
+$X'', Y'', 1$ for the components of the vector $dt/dl$, we obtain the equations of equilibrium in the form
+\[\left. \begin{aligned} I_2 E X^{(iv)} - T X'' - K_x &= 0, \\
+I_1 E Y^{(iv)} - T Y'' - K_y &= 0. \end{aligned} \right\}\tag{20.14}\]
+The expressions (20.5) for the shearing force will now contain additional terms giving the projections of the force $T$ (along the vector $t$) on the $x$ and $y$ axes:
+\[F_x = -E I_2 X''' + T X', \quad F_y = -E I_1 Y''' + T Y'.\tag{20.15}\]
+These formulae can also, of course, be obtained directly from (19.3).
+
+In some cases a large force $T$ can result from the bending itself, even if no stretching forces are applied. Let us consider a rod with both ends clamped or hinged to fixed supports, so that no longitudinal displacement is possible. Then the bending of the rod must result in an extension of it, which leads to a force $T$ in the rod. It is easy to estimate the magnitude of the deflection for which this force becomes important. The length $L + \Delta L$ of the bent rod is given by
+\[L + \Delta L = \int_0^L \sqrt{(1 + X'^2 + Y'^2)} dz,\]
+taken along the straight line joining the points of support. For slight bending the square root can be expanded in series, and we find
+\[\Delta L = \frac{1}{2} \int_0^L (X'^2 + Y'^2) dz.\]
+The stress force in simple stretching is equal to the relative extension multiplied by Young's modulus and by the area $S$ of the cross-section of the rod. Thus the force $T$ is
+\[T = \frac{ES}{2L} \int_0^L (X'^2 + Y'^2) dz.\tag{20.16}\]
+If $\delta$ is the order of magnitude of the transverse bending, the derivatives $X'$ and $Y'$ are of the order of $\delta/L$, so that the integral in (20.16) is of the order of $\delta^2/L$, and $T \sim ES(\delta/L)^2$. The orders of magnitude of the first and second terms in (20.14) are respectively $EI\delta/L^4$ and $T\delta/L^2 \sim ES\delta^3/L^4$. The moment of inertia $I$ is of the order of $h^4$, and $S \sim h^2$, where $h$ is the thickness of the rod. Substituting, we easily find that the first and second terms in (20.14) are comparable in magnitude if $\delta \sim h$. Thus, when a rod with fixed ends is bent, the equations of equilibrium can be used in the form (20.4) only if the deflection is small in comparison with the thickness of the rod. If $\delta$ is not small compared with $h$ (but still, of course, small compared with $L$), equations (20.14) must be used. The force $T$ in these equations is not known \emph{a priori}. It must first be regarded as a parameter in the solution, and then determined by formula (20.16) from the solution obtained; this gives the relation between $T$ and the bending forces applied to the rod.
+
+The opposite limiting case is that where the resistance of the rod to bending is small compared with its resistance to stretching, so that the first terms in equations (20.14) can be neglected in comparison with the second terms. Physically this case can be realized either by a very strong tension force $T$ or by a small value of $EI$, which can result from a small
+
+% Source PDF 83
+thickness $h$. Rods under strong tension are called \emph{strings}. In such cases the equations of equilibrium are
+\[TX'' + K_x = 0, \quad TY'' + K_y = 0.\tag{20.17}\]
+The ends of the string are fixed, in the sense that their coordinates are given, i.e.
+\[X = Y = 0.\tag{20.18}\]
+The direction of the ends cannot be decided arbitrarily, but is given by the solution of the equations.
+
+In conclusion, we may show how the equations of equilibrium of a slightly bent rod may be obtained from the variational principle, using the expression (18.10) for the elastic energy:
+\[F_{\text{rod}} = \frac{1}{2} E \int \{I_1 Y''^2 + I_2 X''^2\} dz.\]
+In equilibrium the sum of this energy and the potential energy due to the external forces $\mathbf{K}$ acting on the rod must be a minimum, i.e.~we must have $\delta F_{\text{rod}} - \int (K_x \delta X + K_y \delta Y) dz = 0$, where the second term is the work done by the external forces in an infinitesimal displacement of the rod. In varying $F_{\text{rod}}$, we effect a repeated integration by parts:
+\[\begin{aligned} \frac{1}{2} \delta \int X''^2 dz &= \int X'' \delta X'' dz \\
+&= [X'' \delta X'] - \int X'' \delta X' dz \\
+&= [X'' \delta X'] - [X'' \delta X] + \int X'^{(iv)} \delta X dz, \end{aligned}\]
+and similarly for the integral of $Y''^2$. Collecting terms, we obtain
+\[\begin{aligned} &\int [(EI_1 Y^{(iv)} - K_y) \delta Y + (EI_2 X^{(iv)} - K_x) \delta X] dz + \\
+&+ EI_1 [(Y'' \delta Y - Y'' \delta Y)] + EI_2 [(X'' \delta X' - X'' \delta X)] = 0. \end{aligned}\]
+The integral gives the equilibrium equations (20.4), since the variations $\delta X$ and $\delta Y$ are arbitrary. The integrated terms give the boundary conditions on these equations; for example, at a free end the variations $\delta X$, $\delta Y$, $\delta X'$, $\delta Y'$ are arbitrary, and the corresponding conditions (20.11) are obtained. Also, the coefficients of $\delta X$ and $\delta Y$ in these terms give the expressions (20.5) for the components of the shearing force, and those of $\delta X'$ and $\delta Y'$ give the expressions (20.3) for the components of the bending moment.
+
+Finally, the equations of equilibrium (20.14) in the presence of a tension force $T$ can be obtained by the same method if we include in the energy a term $T \Delta L = \frac{1}{2} T \int (X'^2 + Y'^2) dz$, which is the work done by the force $T$ over a distance $\Delta L$ equal to the extension of the rod.
+
+\problems
+
+\problem Determine the shape of a rod (with length $l$) bent by its own weight, for various modes of support at the ends.
+
+\solution The required shape is given by a solution of the equation $\zeta^{(iv)} = q/EI$, where $q$ is the weight per unit length, with the appropriate boundary conditions at its ends, as shown in the text. The following shapes and maximum displacements are obtained for various modes of support at the ends of the rod. The origin is at one end of the rod in each case.
+
+% Source PDF 84
+(a) Both ends clamped:
+\[\zeta = qz^2(z-l)^2/24EI, \quad \zeta(\frac{1}{2}l) = ql^4/384EI.\]
+(b) Both ends supported:
+\[\zeta = qz(z^3 - 2lz^2 + l^3)/24EI, \quad \zeta(\frac{1}{2}l) = 5ql^4/384EI.\]
+(c) One end ($z = l$) clamped, the other supported:
+\[\zeta = qz(2z^3 - 3lz^2 + l^3)/48EI, \quad \zeta(0.42l) = 0.0054ql^4/EI.\]
+(d) One end ($z = 0$) clamped, the other free:
+\[\zeta = qz^2(z^2 - 4lz + 6l^2)/24EI, \quad \zeta(l) = ql^4/8EI.\]
+\problem Determine the shape of a rod bent by a force $f$ applied to its mid-point.
+
+\solution We have $\zeta^{(iv)} = 0$ everywhere except at $z = \frac{1}{2}l$. The boundary conditions at the ends of the rod ($z = 0$ and $z = l$) are determined by the mode of support; at $z = \frac{1}{2}l$, $\zeta$, $\zeta'$ and $\zeta''$ must be continuous, and the discontinuity in the shearing force $F = -EI\zeta'''$ must be equal to $f$.
+
+The shape of the rod (for $0 \leq z \leq \frac{1}{2}l$) and the maximum displacement are given by the following formulae:
+
+(a) Both ends clamped:
+\[\zeta = fz^2(3l - 4z)48EI, \quad \zeta(\frac{1}{2}l) = fl^3/192EI.\]
+(b) Both ends supported:
+\[\zeta = fz(3l^2 - 4z^2)/48EI, \quad \zeta(\frac{1}{2}l) = fl^3/48EI.\]
+The rod is symmetrical about its mid-point, so that the functions $\zeta(z)$ in $\frac{1}{2}l \leq z \leq l$ are obtained simply by replacing $z$ by $l-z$.
+
+\problem The same as Problem 2, but for a rod clamped at one end ($z = 0$) and free at the other end ($z = l$), to which a force $f$ is applied.
+
+\solution At all points of the rod $F = \text{constant} = f$, so that $\zeta''' = -f/EI$. Using the conditions $\zeta = 0$, $\zeta' = 0$ for $z = 0$, $\zeta'' = 0$ for $z = l$, we obtain
+\[\zeta = fz^2(3l-z)/6EI, \quad \zeta(l) = fl^3/3EI.\]
+\problem Determine the shape of a rod with fixed ends, bent by a couple at its mid-point.
+
+\solution At all points of the rod $\zeta^{(iv)} = 0$, and at $z = \frac{1}{2}l$ the moment $M = EI\zeta''$ has a discontinuity equal to the moment $m$ of the applied couple. The results are:
+
+(a) Both ends clamped:
+\[\zeta = mz^2(l-2z)/8EII \quad \text{for } 0 \leq z \leq \frac{1}{2}l,\]
+\[\zeta = -m(l-z)^2[l-2(l-z)]/8EII \quad \text{for } \frac{1}{2}l \leq z \leq l.\]
+(b) Both ends hinged:
+\[\zeta = mz(l^2 - 4z^2)/24EII \quad \text{for } 0 \leq z \leq \frac{1}{2}l,\]
+\[\zeta = -m(l-z)[l^2 - 4(l-z)^2]/24EII \quad \text{for } \frac{1}{2}l \leq z \leq l.\]
+The rod is bent in opposite directions on the two sides of $z = \frac{1}{2}l$.
+
+\problem The same as Problem 4, but for the case where one end is clamped and the other end free, the couple being applied at the latter end.
+
+\solution At all points of the rod $M = EI\zeta'' = m$, and at $z = 0$ we have $\zeta = 0$, $\zeta' = 0$. The shape is given by $\zeta = mz^2/2EI$.
+
+\problem Determine the shape of a circular rod with hinged ends stretched by a force $T$ and bent by a force $f$ applied at its mid-point.
+
+\solution On the segment $0 \leq z \leq \frac{1}{2}l$ the shearing force is $\frac{1}{2}f$, so that (20.15) gives the equation
+\[\zeta''' - T\zeta'/EI = -f/2EI.\]
+The boundary conditions are $\zeta = \zeta'' = 0$ for $z = 0$ and $l$; $\zeta' = 0$ for $z = \frac{1}{2}l$ (since $\zeta'$ is continuous). The shape of the rod (in the segment $0 \leq z \leq \frac{1}{2}l$) is given by
+\[\zeta = \frac{f}{2T} \left( z - \frac{\sinh kz}{k \cosh \frac{1}{2}kl} \right), \quad k = \sqrt{(T/EI)}.\]
+
+% Source PDF 85
+For small $k$ this gives the result obtained in Problem 2 (b). For large $k$ it becomes $\zeta = fz/2T$, i.e., in accordance with equations (20.17), a flexible wire under a force $f$ takes the form of two straight pieces intersecting at $z = \frac{1}{2}l$.
+
+If the force $T$ is due to the stretching of the rod by the transverse force, it must be determined by formula (20.16). Substituting the above result, we obtain the equation
+\[\frac{1}{k^6} \left[ \frac{3}{2} + \frac{1}{2} \tanh^2 \frac{1}{2} kl - \frac{3}{kl} \tanh \frac{1}{2} kl \right] = \frac{8E^2 I^3}{f^2 S},\]
+which determines $T$ as an implicit function of $f$.
+
+\problem A circular rod with infinite length lies in an elastic substance, i.e.~when it is bent a force $K = -\alpha\zeta$ proportional to the deflection acts on it. Determine the shape of the rod when a concentrated force $f$ acts on it.
+
+\solution We take the origin at the point where the force $f$ is applied. The equation $EI\zeta^{(iv)} = -\alpha\zeta$ holds everywhere except at $z = 0$. The solution must satisfy the condition $\zeta = 0$ at $z = \pm \infty$, and at $z = 0$ $\zeta'$ and $\zeta''$ must be continuous; the difference between the shearing forces $F = -EI\zeta''$ for $z \rightarrow 0$ and $z \rightarrow 0$ must be $f$. The required solution is
+\[\zeta = \frac{f}{8\beta^3 EI} e^{-\beta|z|} [\cos \beta|z| + \sin \beta|z|], \quad \beta = \left( \frac{\alpha}{4EI} \right)^{1/4}.\]
+\problem Derive the equation of equilibrium for a slightly bent thin circular rod which, in its undeformed state, is an arc of a circle and is bent in its plane by radial forces.
+
+\solution Taking the origin of polar coordinates $r, \phi$ at the centre of the circle, we write the equation of the deformed rod as $r = a + \zeta(\phi)$, where $a$ is the radius of the arc and $\zeta$ a small radial displacement. Using the expression for the radius of curvature in polar coordinates, we find as far as the first order in $\zeta$
+\[\frac{1}{R} = \frac{r^2 - rr'' + 2r'^2}{(r^2 + r'^2)^{3/2}} \cong \frac{1}{a} - \frac{\zeta + \zeta''}{a^2},\]
+where the prime denotes differentiation with respect to $\phi$. According to (18.11), the elastic bending energy is
+\[F_{\text{rod}} = \frac{1}{2} EI \int_0^{\phi_0} \left( \frac{1}{R} - \frac{1}{a} \right)^2 a d\phi = \frac{EI}{2a^3} \int_0^{\phi_0} (\zeta + \zeta'')^2 d\phi,\]
+$\phi_0$ being the angle subtended by the arc at its centre. The equation of equilibrium is obtained from the variational principle
+\[\delta F_{\text{rod}} - \int_0^{\phi_0} \delta\zeta K_r a d\phi = 0,\]
+where $K_r$ is the external radial force per unit length, with the auxiliary condition
+\[\int_0^{\phi_0} \zeta d\phi = 0,\]
+which is, in this approximation, the statement of the fact that the total length of the rod is unchanged, i.e.~it undergoes no general extension. Using Lagrange's method, we put
+\[\delta F_{\text{rod}} - \int_0^{\phi_0} a K_r \delta\zeta d\phi + a\alpha \int_0^{\phi_0} \delta\zeta d\phi = 0,\]
+where $\alpha$ is a constant. Varying the integrand in $F_{\text{rod}}$ and integrating the $\delta\zeta''$ term twice by parts, we obtain
+\[\left\{ \frac{EI}{a^3} (\zeta + 2\zeta'' + \zeta^{(iv)}) - a K_r + a\alpha \right\} \delta\zeta d\phi + \frac{EI}{a^3} [(\zeta + \zeta'')\delta\zeta'] - \frac{EI}{a^3} [(\zeta' + \zeta''')\delta\zeta] = 0.\]
+Hence we find the equation of equilibrium\fn{In the absence of external forces, $K_r = 0$ and $\alpha = 0$; the non-zero solutions of the resulting homogeneous equation correspond to a simple rotation or translation of the whole rod.}
+\[EI(\zeta^{(iv)} + 2\zeta'' + \zeta)/a^4 - K_r + \alpha = 0,\tag{1}\]
+
+% Source PDF 86
+the shearing force $F = -EI(\zeta' + \zeta''')/a^3$, and the bending moment $M = EI(\zeta + \zeta'')/a^2$; cf.~the end of \S{}20. The constant $\alpha$ is determined from the condition that the rod as a whole be not stretched.
+
+\problem Determine the deformation of a circular ring bent by two forces $f$ applied along a diameter (Fig.~18).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig18}
+  \caption{}\label{fig:18}
+\end{figure}
+
+\solution Integrating equation (1), Problem 8, along the circumference of the ring, we have $2\pi\alpha a = \int K, a d\phi = 2f$. We have equation (1) with $K, = 0$ everywhere except at $\phi = 0$ and $\phi = \pi$:
+\[\zeta^{(iv)} + 2\zeta'' + \zeta + fa^3/\pi EI = 0.\]
+The required deformation of the ring is symmetrical about the diameters $AB$ and $CD$, and so we must have $\zeta' = 0$ at $A, B, C$ and $D$. The difference in the shearing forces for $\phi \rightarrow 0 \pm$ must be $f$. The solution of the equation of equilibrium which satisfies these conditions is
+\[\zeta = \frac{fa^3}{EI} \left( \frac{1}{\pi} + \frac{1}{4} \phi \cos \phi - \frac{1}{8} \pi \cos \phi - \frac{1}{4} \sin \phi \right), \quad 0 \leq \phi \leq \pi.\]
+In particular, the points $A$ and $B$ approach through a distance
+\[|\zeta(0) + \zeta(\pi)| = \frac{fa^3}{EI} \left( \frac{\pi}{4} - \frac{2}{\pi} \right).\]
+\section{The stability of elastic systems}
+
+The behaviour of a rod subject to longitudinal compressing forces is the simplest example of the important phenomenon of \emph{elastic instability}, first discovered by L. Euler.
+
+In the absence of transverse bending forces $K_x, K_y$, the equations of equilibrium (20.14) for a compressed rod have the evident solution $X = Y = 0$, which corresponds to the rod's remaining straight under a longitudinal force $|T|$. This solution, however, gives a stable equilibrium of the rod only if the compressing force $|T|$ is less than a certain critical value $T_{cr}$. For $|T| < T_{cr}$, the straight rod is stable with respect to any small perturbation. In other words, if the rod is slightly bent by some small force, it will tend to return to its original position when that force ceases to act.
+
+If, on the other hand, $|T| > T_{cr}$, the straight rod is in unstable equilibrium. An infinitesimal bending suffices to destroy the equilibrium, and a large bending of the rod results. It is clear that, if this is so, the compressed rod cannot actually remain straight.
+
+The behaviour of the rod after it ceases to be stable must satisfy the equations for bending with large deflections. The value $T_{cr}$ of the critical load, however, can be obtained from the equations for small deflections. For $|T| = T_{cr}$, the straight rod is in neutral equilibrium. This means that, besides the solution $X = Y = 0$, there must also be states where the rod is slightly bent but still in equilibrium. Hence the critical value of $T_{cr}$ is the value of $|T|$ for which the equations
+\[EI_2 X^{(iv)} + |T| X'' = 0, \quad EI_1 Y^{(iv)} + |T| Y'' = 0\tag{21.1}\]
+
+% Source PDF 87
+have a non-zero solution. This solution gives also the nature of the deformation of the rod immediately after it ceases to be stable.
+
+The following Problems give some typical cases of the loss of stability in various elastic systems.
+
+\problems
+
+\problem Determine the critical compression force for a rod with hinged ends.
+
+\solution Since we are seeking the smallest value of $|T|$ for which equations (21.1) have a non-zero solution, it is sufficient to consider only the equation which contains the smaller of $I_1$ and $I_2$. Let $I_2 < I_1$. Then we seek a solution of the equation $EI_2 X^{(iv)} + |T| X'' = 0$ in the form $X = A + Bz + C \sin kz + D \cos kz$, where $k = \sqrt{(|T|/EI_2)}$. The non-zero solution which satisfies the conditions $X = X'' = 0$ for $z = 0$ and $z = l$ is $X = C \sin kz$, with $\sin kl = 0$. Hence we find the required critical force to be $T_{cr} = \pi^2 EI_2 / l^2$. On ceasing to be stable, the rod takes the form shown in Fig.~19a.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig19}
+  \caption{}\label{fig:19}
+\end{figure}
+
+\problem The same as Problem 1, but for a rod with clamped ends (Fig.~19b).
+
+\solution $T_{cr} = 4\pi^2 EI_2 / l^2$.
+
+\problem The same as Problem 1, but for a rod with one end clamped and the other free (Fig.~19c).
+
+\solution $T_{cr} = \pi^2 EI_2 / 4l^2$.
+
+\problem Determine the critical compression force for a circular rod with hinged ends in an elastic medium (see \S{}20, Problem 7).
+
+\solution The equations (21.1) must now be replaced by $EI X^{(iv)} + |T| X'' + \alpha X = 0$. A similar treatment gives the solution $X = A \sin n\pi z/l$,
+\[T_{cr} = \frac{\pi^2 EI}{l^2} \left( n^2 + \frac{\alpha l^4}{n^2 \pi^4 EI} \right),\]
+where $n$ is the integer for which $T_{cr}$ is least. Where $\alpha$ is large, $n > 1$, i.e.~the rod exhibits several undulations as soon as it ceases to be stable.
+
+\problem A circular rod is subjected to torsion, its ends being clamped. Determine the critical torsion beyond which the straight rod becomes unstable.
+
+\solution The critical value of the torsion angle is determined by the appearance of non-zero solutions of the equations for slight bending of a twisted rod. To derive these equations, we substitute the expression (19.7) $M = EIt \times dt/dl + C\tau t$, where $\tau$ is the constant torsion angle, in equation (19.3). This gives
+\[EIt \times \frac{d^2 t}{dl^2} + C\tau \frac{dt}{dl} - F \times t = 0.\]
+We differentiate; since the bending is not large, $t$ may be regarded as a constant vector $t_0$ along the axis of the rod
+
+% Source PDF 88
+(the z-axis) in differentiating the first and third terms. Since also $dF/dl = 0$ (there being no external forces except at the ends of the rod), we obtain
+\[EIt_0 \times \frac{d^3t}{dl^3} + C\tau \frac{d^2t}{dl^2} = 0,\]
+or, in components,
+\[Y^{(iv)} - \kappa X''' = 0,\]
+\[X^{(iv)} + \kappa Y''' = 0,\]
+where $\kappa = C\tau/EI$. Taking as the unknown function $\xi = X + iY$, we obtain $\xi^{(iv)} - i\kappa\xi''' = 0$. We seek a solution which satisfies the conditions $\xi = 0$, $\xi' = 0$ for $z = 0$ and $z = l$, in the form $\xi = a(1 + i\kappa z - e^{i\kappa l}) + bz^2$, and obtain as the compatibility condition of the equations for $a$ and $b$: the relation $e^{i\kappa l} = (2 + i\kappa l)/(2 - i\kappa l)$, whence $\frac{1}{2}\kappa l = \tan \frac{1}{2}\kappa l$. The smallest root of this equation is $\frac{1}{2}\kappa l = 4.49$, so that $\tau_{cr} = 8.98EI/Cl$.
+
+\problem The same as Problem 5, but for a rod with hinged ends.
+
+\solution In this case we have $\xi = a(1 - e^{i\kappa l} - \frac{1}{2}\kappa^2 z^2) + bz$, where $\kappa$ is given by
+\[e^{i\kappa l} = 1, \text{ i.e. } \kappa l = 2\pi.\]
+Hence the required critical torsion angle is $\tau_{cr} = 2\pi EI/Cl$.
+
+\problem Determine the limit of stability of a vertical rod under its own weight, the lower end being clamped.
+
+\solution If the longitudinal stress $F_z \equiv T$ varies along the rod, $dF_z/dl \neq 0$ in the first term of (20.1), and equations (20.14) are replaced by
+\[I_2 EX^{(iv)} - (TX') - K_x = 0,\]
+\[I_1 EY^{(iv)} - (TY') - K_y = 0.\]
+In the case considered, there are no transverse bending forces anywhere in the rod, and $T = -q(l-z)$, where $q$ is the weight of the rod per unit length and $z$ is measured from the lower end. Assuming that $I_2 < I_1$, we consider the equation
+\[I_2 EX''' = TX' = -q(l-z)X';\]
+for $z = l$, $X''' = 0$ automatically. The general integral of this equation for the function $u = X'$ is
+\[u = \eta^3 [aJ_{-3}(\eta) + bJ_3(\eta)],\]
+where
+\[\eta = \frac{1}{3} \sqrt{[q(l-z)^3/EI_2]}.\]
+The boundary conditions $X' = 0$ for $z = 0$ and $X'' = 0$ for $z = l$ give for the function $u(\eta)$ the conditions $u = 0$ for $\eta = \eta_0 \equiv \frac{1}{3} \sqrt{(ql^3/EI_2)}$, $u' \eta^{1/3} = 0$ for $\eta = 0$. In order to satisfy these conditions we must put $b = 0$ and $J_{-3}(\eta_0) = 0$. The smallest root of this equation is $\eta_0 = 1.87$, and so the critical length is $l_{cr} = 1.98(EI_2/q)^{1/3}$.
+
+\problem A rod has an elongated cross-section, so that $I_2 \gg I_1$. One end is clamped and a force $f$ is applied to the other end, which is free, so as to bend it in the principal $xz$-plane (in which the flexural rigidity is $EI_2$). Determine the critical force $f_{cr}$ at which the rod bent in a plane becomes unstable and the rod is bent sideways (in the $yz$-plane), at the same time undergoing torsion.
+
+\solution Since the rigidity $EI_2$ is large compared with $EI_1$ (and with the torsional rigidity $C$), $\uparrow$ the instability as regards sideways bending occurs while the deflection in the $xz$-plane is still small. To determine the point where instability sets in, we must form the equations for slight sideways bending of the rod, retaining the terms proportional to the products of the force $f$ in the $xz$-plane and the small displacements. Since there is a concentrated force only at the free end of the rod, we have $F = f$ at all points, and at the free end ($z = l$) the moment $M = 0$; from
+
+% Source PDF 89
+comparing, we obtain the equations of equilibrium
+\[\begin{aligned} EI_2 X'' &= (l-z)f, & EI_1 Y'' &= -\phi(l-z)f, \\
+C\phi' &= (l-z)fY' + (Y-Y_0)f. \end{aligned}\]
+The first of these equations gives the main bending of the rod, in the $xz$-plane; we require the value of $f$ for which non-zero solutions of the second and third equations appear. Eliminating $Y$, we find
+\[\phi'' + k^2(l-z)^2\phi = 0, \quad k^2 = f^2/EI_1C.\]
+The general integral of this equation is
+\[\phi = a\sqrt{(l-z)J_{\frac{1}{4}}[\frac{1}{2}k(l-z)^2]} + b\sqrt{(l-z)J_{-\frac{1}{4}}[\frac{1}{2}k(l-z)^2]}.\]
+At the clamped end ($z = 0$) we must have $\phi = 0$, and at the free end the twisting moment $C\phi' = 0$. From the second condition we have $a = 0$, and then the first gives $J_{-\frac{1}{4}}(\frac{1}{2}kl^2) = 0$. The smallest root of this equation is $\frac{1}{2}kl^2 = 2.006$, whence $f_{cr} = 4.01\sqrt{(EI_1C)/l^2}$.

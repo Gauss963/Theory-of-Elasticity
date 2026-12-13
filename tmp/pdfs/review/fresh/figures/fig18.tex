@@ -1,0 +1,10 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small]
+\draw[profile] (0,0) circle (1.85);
+\draw[construction] (-1.85,0) node[above right] {$A$}--(1.85,0) node[above left] {$B$}
+  (0,1.85) node[above] {$C$}--(0,-1.85) node[below] {$D$}
+  (0,0)--(35:1.85);
+\draw[angle arc] (.72,0) arc(0:35:.72);
+\node[AngleInk] at (17.5:1.1) {$\phi$};
+\draw[load arrow] (-3.07,0)--node[below] {$f$} (-1.85,0);
+\draw[load arrow] (3.07,0)--node[below] {$f$} (1.85,0);
+\end{tikzpicture}

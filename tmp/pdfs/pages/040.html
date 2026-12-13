@@ -1,0 +1,71 @@
+<div data-bbox="121 67 156 84" data-label="Page-Header">§10</div>
+<div data-bbox="358 67 645 84" data-label="Page-Header">The elastic properties of crystals</div>
+<div data-bbox="860 68 889 83" data-label="Page-Header">37</div>
+<div data-bbox="453 95 553 108" data-label="Section-Header">PROBLEMS</div>
+<div data-bbox="121 114 889 141" data-label="Text">
+<p>PROBLEM 1. Express the elastic energy of a hexagonal crystal in terms of the elastic moduli <math>\lambda_{iklm}</math> in the coordinates <math>x, y, z</math> (the <math>x</math>-axis being the sixth-order axis).</p>
+</div>
+<div data-bbox="121 145 889 198" data-label="Text">
+<p>SOLUTION. For a general (not orthogonal) transformation of the coordinates, we have to distinguish the contravariant and covariant components of vectors and tensors, which are respectively transformed as the coordinates <math>x^i</math> themselves (and denoted by superscripts) and as the differentiation operators <math>\partial/\partial x^i</math> (and denoted by subscripts). The scalar (10.1) is then to be written as</p>
+</div>
+<div data-bbox="440 202 564 217" data-label="Equation-Block">
+<math display="block">F = \frac{1}{2} \lambda_{iklm} u^{ik} u^{lm}.</math>
+</div>
+<div data-bbox="121 223 889 263" data-label="Text">
+<p>In the expressions (10.8) and (10.9), the components <math>u_{ik}</math> are transformed as contravariant ones. To establish the relation between the components <math>\lambda_{iklm}</math> in the coordinates <math>\xi, \eta, z</math> and <math>x, y, z</math>, they are to be regarded as covariant; in Cartesian coordinates the two sets are of course the same. For the transformation of (10.7),</p>
+</div>
+<div data-bbox="372 265 631 296" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial x} = \frac{\partial}{\partial \xi} + \frac{\partial}{\partial \eta}, \quad \frac{\partial}{\partial y} = i \left( \frac{\partial}{\partial \xi} - \frac{\partial}{\partial \eta} \right).</math>
+</div>
+<div data-bbox="121 298 540 313" data-label="Text">
+<p>Transforming the <math>\lambda_{iklm}</math> as products of these operators gives</p>
+</div>
+<div data-bbox="396 314 607 330" data-label="Equation-Block">
+<math display="block">\lambda_{xxxx} = \lambda_{yyyy} = 4\lambda_{\xi\eta\xi\eta} + 2\lambda_{\xi\xi\eta\eta},</math>
+</div>
+<div data-bbox="396 333 501 349" data-label="Equation-Block">
+<math display="block">\lambda_{xyxy} = 2\lambda_{\xi\xi\eta\eta},</math>
+</div>
+<div data-bbox="396 353 557 368" data-label="Equation-Block">
+<math display="block">\lambda_{xxyy} = 4\lambda_{\xi\eta\xi\eta} - 2\lambda_{\xi\xi\eta\eta},</math>
+</div>
+<div data-bbox="396 372 552 387" data-label="Equation-Block">
+<math display="block">\lambda_{xxzz} = \lambda_{yyzz} = 2\lambda_{\xi\etazz},</math>
+</div>
+<div data-bbox="396 392 552 406" data-label="Equation-Block">
+<math display="block">\lambda_{xxzx} = \lambda_{yxyz} = 2\lambda_{\xiz\eta z}.</math>
+</div>
+<div data-bbox="121 410 473 425" data-label="Text">
+<p>The free energy (10.8) in terms of these moduli is</p>
+</div>
+<div data-bbox="133 428 875 445" data-label="Equation-Block">
+<math display="block">F = \frac{1}{2} \lambda_{xxxx} (u_{xx} + u_{yy})^2 + \frac{1}{2} \lambda_{xxzz} u_{zz}^2 + \lambda_{xxzz} (u_{xx} + u_{yy}) u_{zz} + 2\lambda_{xxzz} (u_{xx}^2 + u_{yz}^2) + (\lambda_{xxxx} - \lambda_{xxyy}) (u_{xy}^2 - u_{xx} u_{yy}).</math>
+</div>
+<div data-bbox="139 455 758 470" data-label="Text">
+<p>PROBLEM 2. Find the conditions for the elastic energy of a cubic crystal to be positive.</p>
+</div>
+<div data-bbox="121 475 892 515" data-label="Text">
+<p>SOLUTION. The first two terms in (10.9) constitute a quadratic form in the three independent variables <math>u_{xx}, u_{yy}, u_{zz}</math>. The conditions for this to be positive are that the determinant of its coefficients, one of the minors, and <math>\lambda_{xxxx}</math> be positive. The third term in (10.9) must be positive also. These conditions give the inequalities</p>
+</div>
+<div data-bbox="374 519 630 533" data-label="Equation-Block">
+<math display="block">\lambda_1 &gt; 0, \quad \lambda_3 &gt; 0, \quad -\frac{1}{2}\lambda_1 &lt; \lambda_2 &lt; \lambda_1,</math>
+</div>
+<div data-bbox="121 534 407 549" data-label="Text">
+<p>where <math>\lambda_1 = \lambda_{xxxx}, \lambda_2 = \lambda_{xxyy}, \lambda_3 = \lambda_{xyxy}</math>.</p>
+</div>
+<div data-bbox="139 554 884 568" data-label="Text">
+<p>PROBLEM 3. Determine the dependence of the Young's modulus of a cubic crystal on the direction in it.</p>
+</div>
+<div data-bbox="121 572 892 651" data-label="Text">
+<p>SOLUTION. We take coordinate axes along the edges of the cube. Let the axis of a rod cut from the crystal be along a unit vector <math>\mathbf{n}</math>. The stress tensor in the stretched rod must satisfy the following conditions: (1) <math>\sigma_{ik} n_k = p n_i</math>, where <math>p</math> is the tensile force on unit area of the ends of the rod (condition at the ends of the rod); (2) for direction, perpendicular to <math>\mathbf{n}</math>, <math>\sigma_{ik} t_k = 0</math> (condition on the sides of the rod). Such a tensor must have the form <math>\sigma_{ik} = p n_i n_k</math>. Calculating the components <math>\sigma_{ik}</math> by differentiating (10.9), <math>\dagger</math> and comparing them with <math>\sigma_{ik} = p n_i n_k</math>, we find the components of the strain tensor to be</p>
+</div>
+<div data-bbox="353 650 653 682" data-label="Equation-Block">
+<math display="block">u_{xx} = p \frac{(\lambda_1 + 2\lambda_2) n_x^2 - \lambda_2}{(\lambda_1 - \lambda_2)(\lambda_1 + 2\lambda_2)}, \quad u_{xy} = p \frac{n_x n_y}{2\lambda_3},</math>
+</div>
+<div data-bbox="121 687 439 701" data-label="Text">
+<p>and similarly for the remaining components.</p>
+</div>
+<div data-bbox="121 699 892 740" data-label="Text">
+<p>The relative elongation of the rod is <math>u = (dl' - dl)/dl</math>, where <math>dl'</math> is given by (1.2) and <math>dx_i/dl = n_i</math>. For small deformations this gives <math>u = u_{ik} n_i n_k</math>. The Young's modulus is determined as the proportionality factor in <math>p = Eu</math>, and is found to be given by</p>
+</div>
+<div data-bbox="262 738 745 770

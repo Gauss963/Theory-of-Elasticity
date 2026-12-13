@@ -1,0 +1,48 @@
+<div data-bbox="118 67 146 83" data-label="Page-Header">92</div>
+<div data-bbox="436 65 562 81" data-label="Page-Header">Elastic Waves</div>
+<div data-bbox="843 65 882 82" data-label="Page-Header">§23</div>
+<div data-bbox="118 93 881 121" data-label="Text">
+<p><math>K \gg \mu</math>, this emission is weak, and we can speak of the characteristic frequencies of oscillations with a small coefficient of damping.</p>
+</div>
+<div data-bbox="118 119 881 160" data-label="Text">
+<p>We seek a solution of equation (1), Problem 3, in the form of an outgoing spherical wave <math>\phi = Ae^{ikr}/r</math>, <math>k = \omega/c_l</math> and, using (2), obtain from the boundary condition <math>\sigma_{\mu}(R) = 0</math> the result <math>(kRc_l/c_l)^2 = 4(1 - ikR)</math>. Hence, when <math>c_l \gg c_l</math>,</p>
+</div>
+<div data-bbox="428 164 568 194" data-label="Equation-Block">
+<math display="block">\omega = \frac{2c_l}{R} \left( 1 - i \frac{c_l}{c_l} \right).</math>
+</div>
+<div data-bbox="118 200 882 278" data-label="Text">
+<p>The real part of <math>\omega</math> gives the characteristic frequency of oscillation; the imaginary part gives the damping coefficient. In an incompressible medium (<math>c_l \rightarrow \alpha</math>) there would of course be no damping. These vibrations are specifically due to the shear resistance of the medium (<math>\mu \neq 0</math>). It should be noticed that they have <math>kR = 2c_l/c_l \ll 1</math>, i.e. the corresponding wavelength is large compared with <math>R</math>; it is interesting to compare this with the result for vibrations of an elastic sphere, where with <math>c_l \gg c_l</math> the first characteristic frequency is given by (3): <math>kR = \pi</math>.</p>
+</div>
+<div data-bbox="122 316 387 333" data-label="Section-Header">
+<h3>§23. Elastic waves in crystals</h3>
+</div>
+<div data-bbox="119 342 884 427" data-label="Text">
+<p>The propagation of elastic waves in anisotropic media, i.e. in crystals, is more complicated than for the case of isotropic media. To investigate such waves, we must return to the general equations of motion <math>\rho \ddot{u}_i = \partial \sigma_{ik} / \partial x_k</math> and use for <math>\sigma_{ik}</math> the general expression (10.3) <math>\sigma_{ik} = \dot{\lambda}_{iklm} u_{lm}</math>. According to what was said at the beginning of §22, <math>\dot{\lambda}_{iklm}</math> always denotes the adiabatic moduli of elasticity.</p>
+</div>
+<div data-bbox="142 427 652 444" data-label="Text">
+<p>Substituting for <math>\sigma_{ik}</math> in the equations of motion, we obtain</p>
+</div>
+<div data-bbox="317 452 683 534" data-label="Equation-Block">
+<math display="block">\begin{aligned} \rho \ddot{u}_i &amp;= \dot{\lambda}_{iklm} \frac{\partial u_{lm}}{\partial x_k} = \frac{1}{2} \dot{\lambda}_{iklm} \frac{\partial}{\partial x_k} \left( \frac{\partial u_l}{\partial x_m} + \frac{\partial u_m}{\partial x_l} \right) \\ &amp;= \frac{1}{2} \dot{\lambda}_{iklm} \frac{\partial^2 u_l}{\partial x_k \partial x_m} + \frac{1}{2} \dot{\lambda}_{iklm} \frac{\partial^2 u_m}{\partial x_k \partial x_l}. \end{aligned}</math>
+</div>
+<div data-bbox="120 543 884 594" data-label="Text">
+<p>Since the tensor <math>\dot{\lambda}_{iklm}</math> is symmetrical with respect to the suffixes <math>l</math> and <math>m</math> we can interchange these in the first term, which then becomes identical with the second term. Thus the equations of motion are</p>
+</div>
+<div data-bbox="417 595 884 630" data-label="Equation-Block">
+<math display="block">\rho \ddot{u}_i = \dot{\lambda}_{iklm} \frac{\partial^2 u_m}{\partial x_k \partial x_l}. \quad (23.1)</math>
+</div>
+<div data-bbox="120 640 884 757" data-label="Text">
+<p>Let us consider a monochromatic elastic wave in a crystal. We can seek a solution of the equations of motion in the form <math>u_i = u_{0i} e^{i(\mathbf{k} \cdot \mathbf{r} - \omega t)}</math>, where the <math>u_{0i}</math> are constants, the relation between the wave vector <math>\mathbf{k}</math> and the frequency <math>\omega</math> being such that this function actually satisfies equation (23.1). Differentiation of <math>u_i</math> with respect to time results in multiplication by <math>-i\omega</math>, and differentiation with respect to <math>x_k</math> leads to multiplication by <math>ik_k</math>. Hence the above substitution converts equation (23.1) into <math>\rho \omega^2 u_i = \dot{\lambda}_{iklm} k_k k_l u_m</math>. Putting <math>u_i = \delta_{im} u_m</math>, we can write this as</p>
+</div>
+<div data-bbox="382 757 884 775" data-label="Equation-Block">
+<math display="block">(\rho \omega^2 \delta_{im} - \dot{\lambda}_{iklm} k_k k_l) u_m = 0. \quad (23.2)</math>
+</div>
+<div data-bbox="121 782 884 832" data-label="Text">
+<p>This is a set of three homogeneous equations of the first degree for the unknowns <math>u_x</math>, <math>u_y</math>, <math>u_z</math>. Such equations have non-zero solutions only if the determinant of the coefficients is zero. Thus we must have</p>
+</div>
+<div data-bbox="393 833 884 851" data-label="Equation-Block">
+<math display="block">|\dot{\lambda}_{iklm} k_k k_l - \rho \omega^2 \delta_{im}| = 0. \quad (23.3)</math>
+</div>
+<div data-bbox="121 858 884 910" data-label="Text">
+<p>This equation (the <i>dispersion equation</i>) determines the relation between the wave frequency and the wave vector, called the <i>dispersion relation</i>. The equation (23.3) is cubic in <math>\omega^2</math>, and has three roots <math>\omega^2 = \omega_j^2(\mathbf{k})</math>, which are in general different; the dispersion relation</p>
+</div>

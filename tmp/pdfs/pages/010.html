@@ -1,0 +1,54 @@
+<div data-bbox="123 67 148 84" data-label="Page-Header">§3</div>
+<div data-bbox="345 66 662 83" data-label="Page-Header">The thermodynamics of deformation</div>
+<div data-bbox="871 67 890 82" data-label="Page-Header">7</div>
+<div data-bbox="120 91 890 143" data-label="Text">
+<p>integral, we find <math>\oint P_i x_k \, df = \int \sigma_{ik} \, dV = V \bar{\sigma}_{ik}</math>, where <math>V</math> is the volume of the body and <math>\bar{\sigma}_{ik}</math> the mean value of the stress tensor. Since <math>\sigma_{ik} = \sigma_{ki}</math>, this formula can be written in the symmetrical form</p>
+</div>
+<div data-bbox="364 137 890 176" data-label="Equation-Block">
+<math display="block">\bar{\sigma}_{ik} = (1/2V) \oint (P_i x_k + P_k x_i) \, df. \quad (2.10)</math>
+</div>
+<div data-bbox="120 184 890 219" data-label="Text">
+<p>Thus the mean value of the stress tensor can be found immediately from the external forces acting on the body, without solving the equations of equilibrium.</p>
+</div>
+<div data-bbox="120 218 890 303" data-label="Text">
+<p>Let us now go back to the proof given above that the stress tensor is symmetrical, since it is in need of refinement. The physical condition imposed, that the tensor <math>M_{ik}</math> be representable as an integral over the surface alone, is satisfied not only if the antisymmetrical part of the tensor <math>\sigma_{ik}</math> (that is, the integrand in the volume integral in (2.3)) is zero, but also if it is a divergence, i.e. if</p>
+</div>
+<div data-bbox="338 311 890 329" data-label="Equation-Block">
+<math display="block">\sigma_{ik} - \sigma_{ki} = 2\partial\phi_{ikl}/\partial x_l, \quad \phi_{ikl} = -\phi_{kil}, \quad (2.11)</math>
+</div>
+<div data-bbox="120 336 890 422" data-label="Text">
+<p>where <math>\phi_{ikl}</math> is any tensor antisymmetrical in the first pair of suffixes. In the present case, this tensor is to be expressed in terms of the derivatives <math>\partial u_i/\partial x_k</math>, and accordingly the stress tensor contains terms in higher derivatives of the displacement vector. Within the theory of elasticity as described here, all such terms should be regarded as higher-order small quantities and omitted.</p>
+</div>
+<div data-bbox="120 422 890 474" data-label="Text">
+<p>It is, however, important in principle that the stress tensor can be reduced to a symmetrical form even if these terms are not neglected.† The reason is that the definition (2.1) of this tensor is not unique: any transformation is possible that is of the form</p>
+</div>
+<div data-bbox="349 482 890 500" data-label="Equation-Block">
+<math display="block">\bar{\sigma}_{ik} - \sigma_{ik} = \partial\chi_{ikl}/\partial x_l, \quad \chi_{ikl} = -\chi_{ilk}, \quad (2.12)</math>
+</div>
+<div data-bbox="120 508 890 576" data-label="Text">
+<p>where <math>\chi_{ikl}</math> is any tensor antisymmetrical in the last pair of suffixes. Evidently, the derivatives <math>\partial\sigma_{ik}/\partial x_k</math> and <math>\partial\bar{\sigma}_{ik}/\partial x_k</math>, which determine the force <math>F</math>, are identically equal. If the antisymmetrical part of <math>\sigma_{ik}</math> has the form (2.11), then an unsymmetrical <math>\sigma_{ik}</math> can be made symmetrical by a transformation of this type. The symmetrical tensor is</p>
+</div>
+<div data-bbox="343 583 890 602" data-label="Equation-Block">
+<math display="block">\bar{\sigma}_{ik} = \frac{1}{2}(\sigma_{ik} + \sigma_{ki}) + \partial(\phi_{ilk} + \phi_{kli})/\partial x_l; \quad (2.13)</math>
+</div>
+<div data-bbox="120 609 594 628" data-label="Text">
+<p>it is easy to see that <math>\bar{\sigma}_{ik} - \sigma_{ik}</math> has the form (2.12) with</p>
+</div>
+<div data-bbox="407 636 890 653" data-label="Equation-Block">
+<math display="block">\chi_{ikl} = \phi_{kli} + \phi_{ilk} - \phi_{ikl} \quad (2.14)</math>
+</div>
+<div data-bbox="120 663 566 681" data-label="Text">
+<p>(P. C. Martin, O. Parodi and P. S. Pershan 1972).</p>
+</div>
+<div data-bbox="123 706 489 724" data-label="Section-Header">
+<h3>§3. The thermodynamics of deformation</h3>
+</div>
+<div data-bbox="120 731 892 834" data-label="Text">
+<p>Let us consider some deformed body, and suppose that the deformation is changed in such a way that the displacement vector <math>u_i</math> changes by a small amount <math>\delta u_i</math>; and let us determine the work done by the internal stresses in this change. Multiplying the force <math>F_i = \partial\sigma_{ik}/\partial x_k</math> by the displacement <math>\delta u_i</math> and integrating over the volume of the body, we have <math>\int \delta R \, dV = \int (\partial\sigma_{ik}/\partial x_k) \delta u_i \, dV</math>, where <math>\delta R</math> denotes the work done by the internal stresses per unit volume. We integrate by parts, obtaining</p>
+</div>
+<div data-bbox="338 839 670 878" data-label="Equation-Block">
+<math display="block">\int \delta R \, dV = \oint \sigma_{ik} \delta u_i \, df_k - \int \sigma_{ik} \frac{\partial \delta u_i}{\partial x_k} \, dV.</math>
+</div>
+<div data-bbox="140 896 710 913" data-label="Footnote">
+<p>† In accordance with the general results of the microscopic theory (Fields, §32).</p>
+</div>

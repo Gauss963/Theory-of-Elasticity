@@ -1,0 +1,75 @@
+<div data-bbox="122 67 158 84" data-label="Page-Header">
+<p>§42</p>
+</div>
+<div data-bbox="349 67 654 84" data-label="Page-Header">
+<p><i>Dissipative coefficients of nematics</i></p>
+</div>
+<div data-bbox="850 67 890 84" data-label="Page-Header">
+<p>163</p>
+</div>
+<div data-bbox="122 92 889 144" data-label="Text">
+<p><math>(\nabla E_d)_{\rho,S} = \nabla E_d</math>, and <math>\mathbf{F} = -\nabla(p + E_d)</math>.† In equilibrium, we must also have <math>\mathbf{F} = 0</math>. It follows that (on the assumption stated) the pressure distribution in a nematic medium in equilibrium is</p>
+</div>
+<div data-bbox="418 138 890 154" data-label="Equation-Block">
+<math display="block">p = \text{constant} - E_d. \quad (41.22)</math>
+</div>
+<div data-bbox="122 163 890 215" data-label="Text">
+<p>Let us now carry out explicitly the above-mentioned operation of symmetrizing the tensor <math>\sigma_{ik}^{(r)}</math>. First, we calculate explicitly the antisymmetrical part of this tensor. To calculate the difference <math>\sigma_{ik}^{(r)} - \sigma_{ki}^{(r)}</math>, we have to use the fact that</p>
+</div>
+<div data-bbox="362 222 643 258" data-label="Equation-Block">
+<math display="block">B_{ik} = \frac{\partial E_d}{\partial n_i} n_k + \Pi_{ii} \partial_l n_k - \Pi_{kl} \partial_i n_l</math>
+</div>
+<div data-bbox="122 267 890 336" data-label="Text">
+<p>is symmetrical in the suffixes <math>i</math> and <math>k</math>. It is not easy to verify this symmetry directly. A simpler method is an indirect one using the fact that the energy <math>E_d</math> is a scalar and therefore invariant under any rotations of the coordinates. With an infinitesimal rotation through an angle <math>\delta\phi</math>, the coordinates are transformed according to</p>
+</div>
+<div data-bbox="391 344 613 361" data-label="Equation-Block">
+<math display="block">\mathbf{r}' = \mathbf{r} + \delta\mathbf{r}, \quad \delta\mathbf{r} = \delta\phi \times \mathbf{r},</math>
+</div>
+<div data-bbox="122 361 183 377" data-label="Text">
+<p>that is</p>
+</div>
+<div data-bbox="346 362 657 380" data-label="Equation-Block">
+<math display="block">\delta x_i = \varepsilon_{ik} x_k, \quad \varepsilon_{ik} = e_i e_k \delta\phi_l = -\varepsilon_{ki}.</math>
+</div>
+<div data-bbox="122 387 721 405" data-label="Text">
+<p>The changes in the vector <math>\mathbf{n}</math> and the tensor <math>\partial_k n_i</math> are correspondingly</p>
+</div>
+<div data-bbox="329 413 674 431" data-label="Equation-Block">
+<math display="block">\delta n_i = \varepsilon_{il} n_l, \quad \delta(\partial_k n_i) = \varepsilon_{il} \partial_k n_l + \varepsilon_{kl} \partial_l n_i.</math>
+</div>
+<div data-bbox="122 438 890 474" data-label="Text">
+<p>The invariance of <math>E_d</math> under this rotation signifies that <math>B_{ik} \varepsilon_{ik} = 0</math>. Since <math>\varepsilon_{ik}</math> is any antisymmetrical tensor, it follows that <math>B_{ik}</math> is symmetrical.</p>
+</div>
+<div data-bbox="122 473 890 506" data-label="Text">
+<p>We can then easily bring the antisymmetrical part of the tensor <math>\sigma_{ik}^{(r)}</math> to the form (2.11), with</p>
+</div>
+<div data-bbox="408 494 600 511" data-label="Equation-Block">
+<math display="block">\phi_{ikl} = n_i \Pi_{lk} - n_k \Pi_{li}.</math>
+</div>
+<div data-bbox="122 518 890 553" data-label="Text">
+<p>The symmetrized tensor <math>\sigma_{ik}^{(r)}</math> is then found immediately from (2.13). After some simplification, the result is</p>
+</div>
+<div data-bbox="292 560 890 605" data-label="Equation-Block">
+<math display="block">\begin{aligned} \sigma_{ik}^{(r)} &amp;= -\frac{1}{2}\lambda(n_i h_k + n_k h_i) - \frac{1}{2}(\Pi_{kl} \partial_i n_l + \Pi_{il} \partial_k n_i) - \\ &amp;\quad -\frac{1}{2}\partial_l [(\Pi_{ik} + \Pi_{kl})n_l - \Pi_{kl}n_i - \Pi_{il}n_k]. \end{aligned} \quad (41.23)</math>
+</div>
+<div data-bbox="122 612 890 647" data-label="Text">
+<p>This actually involves only the transverse (relative to the subscript <math>k</math>) components of the tensor <math>\Pi_{ik}</math>. If the latter is written as</p>
+</div>
+<div data-bbox="408 649 595 667" data-label="Equation-Block">
+<math display="block">\Pi_{ik} = \Pi_{ik}^{(i)} + \Pi_{il} n_k n_l,</math>
+</div>
+<div data-bbox="122 675 634 694" data-label="Text">
+<p>so that <math>\Pi_{ik}^{(i)} n_k = 0</math>, only the <math>\Pi_{ik}^{(i)}</math> terms remain in (41.23).</p>
+</div>
+<div data-bbox="122 692 890 744" data-label="Text">
+<p>Lastly, let us consider the total divergence terms, which so far have not been written out. Comparison of (41.18) and (41.11) shows that the argument of div in all these terms determines the energy flux density. The final result thus obtained is</p>
+</div>
+<div data-bbox="237 750 890 795" data-label="Equation-Block">
+<math display="block">\begin{aligned} Q_i &amp;= (W + \frac{1}{2}v^2)v_i - \Pi_{ik} \{ -v_l \partial_l n_k + \Omega_{li} n_l + \lambda n_l (v_{kl} - n_k n_m v_{lm}) \} + \\ &amp;\quad + \frac{1}{2}(n_i h_k - n_k h_i)v_k + \frac{1}{2}\lambda(n_i h_k + n_k h_i)v_k - \sigma_{ik}' v_k - \kappa_{ik} \partial_k T, \end{aligned} \quad (41.24)</math>
+</div>
+<div data-bbox="122 802 890 837" data-label="Text">
+<p>where <math>W = p + E</math> is the heat function. The first term is the same as the energy flux in ordinary fluid dynamics.</p>
+</div>
+<div data-bbox="122 855 890 911" data-label="Footnote">
+<p>† If these assumptions are not made, the force <math>\mathbf{F}</math> at constant temperature can be written as <math>\mathbf{F} = -\rho\nabla\mu</math>, and the equilibrium condition thus reduces to the usual <math>\mu = \text{constant}</math>: by differentiating the expression (41.20) for the pressure and using the thermodynamic relation <math>dE = TdS + \mu d\rho + (dE_d)_{\rho,S}</math>, we find <math>-\nabla p = -\rho\nabla\mu - S\nabla T + (\nabla E_d)_{\rho,S}</math>, whence, if <math>T = \text{constant}</math>, we get the above expression for <math>\mathbf{F}</math>.</p>
+</div>

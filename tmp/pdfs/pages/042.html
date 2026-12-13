@@ -1,0 +1,48 @@
+<div data-bbox="122 67 157 85" data-label="Page-Header">§11</div>
+<div data-bbox="381 67 623 85" data-label="Page-Header">The energy of a bent plate</div>
+<div data-bbox="861 67 892 84" data-label="Page-Header">39</div>
+<div data-bbox="120 94 892 249" data-label="Text">
+<p>to bend it. These forces are always considerably less than the internal stresses caused in the deformed plate by the extension and compression of its parts. We can therefore neglect the forces <math>P_i</math> in the boundary condition (2.8), leaving <math>\sigma_{ik}n_k = 0</math>. Since the plate is only slightly bent, we can suppose that the normal vector <math>\mathbf{n}</math> is along the z-axis. Thus we must have on both surfaces of the plate <math>\sigma_{xz} = \sigma_{yz} = \sigma_{zz} = 0</math>. Since the plate is thin, however, these quantities must be small within the plate if they are zero on each surface. We therefore conclude that the components <math>\sigma_{xz}</math>, <math>\sigma_{yz}</math>, <math>\sigma_{zz}</math> are small compared with the remaining components of the stress tensor everywhere in the plate. We can therefore equate them to zero and use this condition to determine the components of the strain tensor.</p>
+</div>
+<div data-bbox="142 248 493 265" data-label="Text">
+<p>By the general formulae (5.13), we have</p>
+</div>
+<div data-bbox="285 257 892 368" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \sigma_{zz} &amp;= \frac{E}{1+\sigma} u_{zx}, &amp; \sigma_{zy} &amp;= \frac{E}{1+\sigma} u_{zy}, \\ \sigma_{zz} &amp;= \frac{E}{(1+\sigma)(1-2\sigma)} \{ (1-\sigma)u_{zz} + \sigma(u_{xx} + u_{yy}) \}. \end{aligned} \right\} \quad (11.2)</math>
+</div>
+<div data-bbox="120 371 892 425" data-label="Text">
+<p>Equating these expressions to zero, we obtain <math>\partial u_x / \partial z = -\partial u_z / \partial x</math>, <math>\partial u_y / \partial z = -\partial u_z / \partial y</math>, <math>u_{zz} = -\sigma(u_{xx} + u_{yy})/(1-\sigma)</math>. In the first two of these equations <math>u_z</math> can, with sufficient accuracy, be replaced by <math>\zeta(x, y)</math>: <math>\partial u_x / \partial z = -\partial \zeta / \partial x</math>, <math>\partial u_y / \partial z = -\partial \zeta / \partial y</math>, whence</p>
+</div>
+<div data-bbox="341 431 892 449" data-label="Equation-Block">
+<math display="block">u_x = -z\partial\zeta/\partial x, \quad u_y = -z\partial\zeta/\partial y. \quad (11.3)</math>
+</div>
+<div data-bbox="120 457 723 475" data-label="Text">
+<p>The constants of integration are put equal to zero in order to make</p>
+</div>
+<div data-bbox="389 483 613 500" data-label="Equation-Block">
+<math display="block">u_x = u_y = 0 \quad \text{for } z = 0.</math>
+</div>
+<div data-bbox="120 508 817 526" data-label="Text">
+<p>Knowing <math>u_x</math> and <math>u_y</math>, we can determine all the components of the strain tensor:</p>
+</div>
+<div data-bbox="204 533 892 596" data-label="Equation-Block">
+<math display="block">\begin{aligned} u_{xx} &amp;= -z\partial^2\zeta/\partial x^2, &amp; u_{yy} &amp;= -z\partial^2\zeta/\partial y^2, &amp; u_{xy} &amp;= -z\partial^2\zeta/\partial x\partial y, \\ u_{xz} &amp;= u_{yz} = 0, &amp; u_{zz} &amp;= \frac{\sigma}{1-\sigma} z \left( \frac{\partial^2\zeta}{\partial x^2} + \frac{\partial^2\zeta}{\partial y^2} \right). \end{aligned} \quad (11.4)</math>
+</div>
+<div data-bbox="120 603 892 639" data-label="Text">
+<p>We can now calculate the free energy <math>F</math> per unit volume of the plate, using the general formula (5.10). A simple calculation gives the expression</p>
+</div>
+<div data-bbox="213 645 892 685" data-label="Equation-Block">
+<math display="block">F = z^2 \frac{E}{1+\sigma} \left\{ \frac{1}{2(1-\sigma)} \left( \frac{\partial^2\zeta}{\partial x^2} + \frac{\partial^2\zeta}{\partial y^2} \right)^2 + \left[ \left( \frac{\partial^2\zeta}{\partial x\partial y} \right)^2 - \frac{\partial^2\zeta}{\partial x^2} \frac{\partial^2\zeta}{\partial y^2} \right] \right\}. \quad (11.5)</math>
+</div>
+<div data-bbox="120 691 892 760" data-label="Text">
+<p>The total free energy of the plate is obtained by integrating over the volume. The integration over <math>z</math> is from <math>-\frac{1}{2}h</math> to <math>+\frac{1}{2}h</math>, where <math>h</math> is the thickness of the plate, and that over <math>x, y</math> is over the surface of the plate. The result is that the total free energy <math>F_{pl} = \int F dV</math> of a deformed plate is</p>
+</div>
+<div data-bbox="157 766 892 822" data-label="Equation-Block">
+<math display="block">F_{pl} = \frac{Eh^3}{24(1-\sigma^2)} \iint \left[ \left( \frac{\partial^2\zeta}{\partial x^2} + \frac{\partial^2\zeta}{\partial y^2} \right)^2 + 2(1-\sigma) \left\{ \left( \frac{\partial^2\zeta}{\partial x\partial y} \right)^2 - \frac{\partial^2\zeta}{\partial x^2} \frac{\partial^2\zeta}{\partial y^2} \right\} \right] dx dy; \quad (11.6)</math>
+</div>
+<div data-bbox="120 829 892 863" data-label="Text">
+<p>the element of area can with sufficient accuracy be written as <math>dx dy</math> simply, since the deformation is small.</p>
+</div>
+<div data-bbox="120 862 892 914" data-label="Text">
+<p>Having obtained the expression for the free energy, we can regard the plate as being of infinitesimal thickness, i.e. as being a geometrical surface, since we are interested only in the form which it takes under the action of the applied forces, and not in the distribution of</p>
+</div>

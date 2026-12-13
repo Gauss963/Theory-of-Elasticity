@@ -1,0 +1,105 @@
+% Source PDF 117
+components of the tensor $\lambda_{iklm}$ are zero which contain the suffix $z$ an odd number of times. Thus only two components of the tensor $\sigma_{ik}$ are non-zero:
+\[\sigma_{xx} = \lambda_{xxxx} \pd{u}{x} + \lambda_{xxyx} \pd{u}{y},\]
+\[\sigma_{yx} = \lambda_{yxxx} \pd{u}{x} + \lambda_{yxyx} \pd{u}{y}.\]
+We define a two-dimensional vector $\sigma$ and a two-dimensional tensor $\lambda_{ab}$: $\sigma_a = \sigma_{ax}$, $\lambda_{ab} = \lambda_{axbx}$ ($\alpha = 1, 2$). Then $\sigma_a = \lambda_{ab} \partial u / \partial x_b$, and the equation of equilibrium becomes $\text{div } \sigma = 0$. The required solution of this equation must satisfy the condition (27.1): $\oint \text{grad } u \cdot dl = b$.
+
+In this form, the problem is the same as that of finding the magnetic induction and magnetic field (represented by $\sigma$ and $\text{grad } u$) is an anisotropic medium with magnetic permeability $\lambda_{ab}$ near a straight current of strength $I = cb/4\pi$. Using the solution derived in electrodynamics, we obtain (see ECM, \S{}30, Problem 5)
+\[\sigma_{ax} = -\frac{b}{2\pi} \frac{\lambda_{ab} e_{\beta \gamma z} x_\gamma}{\sqrt{|\lambda| \cdot \lambda_{a'\beta'}^{-1} x_a \cdot x_\beta'}},\]
+where $|\lambda|$ is the determinant of the tensor $\lambda_{ab}$.
+
+\problem Determine the deformation near a straight edge dislocation in an isotropic medium.
+
+\solution Let the $z$-axis be along the dislocation line, and the Burgers vector be $b_x = b$, $b_y = b_z = 0$. It is evident from the symmetry of the problem that the displacement vector lies in the $xy$-plane and is independent of $z$, so that the problem is a two-dimensional one. In the rest of this solution all vectors and vector operations are two-dimensional in the $xy$-plane.
+
+We shall seek a solution of the equation
+\[\Delta u + \frac{1}{1-2\sigma} \text{grad div } u = -bj\delta(r)\]
+(see Problem 1; $j$ is a unit vector along the $y$-axis) in the form $u = u^{(0)} + w$, where $u^{(0)}$ is a vector with components $u^{(0)_x} = b\phi/2\pi$, $u^{(0)_y} = (b/2\pi) \log r$; these are the imaginary and real parts of $(b/2\pi) \log(x + iy)$, $r$ and $\phi$ being polar coordinates in the $xy$-plane. This vector satisfies the condition (27.1). The problem therefore reduces to finding the single-valued function $w$. Since, as is easily verified, $\text{div } u^{(0)} = 0$, $\Delta u^{(0)} = bj\delta(r)$, it follows that $w$ satisfies the equation
+\[\Delta w + \frac{1}{1-2\sigma} \text{grad div } w = -2bj\delta(r).\]
+This is the equation of equilibrium under forces concentrated along the $z$-axis with volume density $Ebj\delta(r)/(2(1+\sigma))$; cf.~\S{}8, Problem, equation (1). By means of the Green's tensor found in that problem for an infinite medium, the calculation of $w$ is reduced to that of the integral
+\[w = \frac{b}{8\pi(1-\sigma)} \cdot 2 \int_0^\infty \left[ \frac{(3-4\sigma)j}{R} + \frac{ry}{R^3} \right] dz',\]
+\[R = \sqrt{(r^2 + z'^2)}.\]
+The result is
+\[u_x = \frac{b}{2\pi} \left\{ \tan^{-1} \frac{y}{x} + \frac{1}{2(1-\sigma)} \frac{xy}{x^2 + y^2} \right\},\]
+\[u_y = -\frac{b}{2\pi} \left\{ \frac{1-2\sigma}{2(1-\sigma)} \log \sqrt{(x^2 + y^2)} + \frac{1}{2(1-\sigma)} \frac{x^2}{x^2 + y^2} \right\}.\]
+The stress tensor calculated from this has Cartesian components
+\[\sigma_{xx} = -bB \frac{y(3x^2 + y^2)}{(x^2 + y^2)^2},\]
+\[\sigma_{yy} = bB \frac{y(x^2 - y^2)}{(x^2 + y^2)^2},\]
+\[\sigma_{xy} = bB \frac{x(x^2 - y^2)}{(x^2 + y^2)^2},\]
+
+% Source PDF 118
+and polar components
+\[\begin{aligned}\sigma_{rr} &= \sigma_{\phi\phi} = -(bB/r)\sin\phi, \\
+\sigma_{r\phi} &= (bB/r)\cos\phi,\end{aligned}\]
+where $B \equiv \mu/2\pi(1-\sigma)$.
+
+\problem An infinity of identical parallel straight edge dislocations in an isotropic medium lie in one plane perpendicular to their Burgers vectors and at equal distances $h$ apart. Find the shear stresses due to such a "dislocation wall" at distances large compared with $h$.
+
+\solution Let the dislocations be in the $yz$-plane and parallel to the $z$-axis. According to the results of Problem 4, the total stress due to all the dislocations at the point $(x, y)$ is given by the sum
+\[\sigma_{xy}(x, y) = bBx \sum_{n=-\infty}^{\infty} \frac{x^2 - (y-nh)^2}{[x^2 + (y-nh)^2]^2}.\]
+This may be written in the form
+\[\sigma_{xy} = -bB \frac{\alpha}{h} \left[ J(\alpha, \beta) + \alpha \frac{\partial J(\alpha, \beta)}{\partial \alpha} \right],\]
+where
+\[J(\alpha, \beta) = \sum_{n=-\infty}^{\infty} \frac{1}{\alpha^2 + (\beta-n)^2}, \quad \alpha = x/h, \beta = y/h.\]
+According to Poisson's summation formula
+\[\sum_{n=-\infty}^{\infty} f(n) = \sum_{k=-\infty}^{\infty} \int_{-\infty}^{\infty} f(x) e^{2\pi i kx} dx,\]
+we find
+\[\begin{aligned}J(\alpha, \beta) &= \int_{-\infty}^{\infty} \frac{d\xi}{\alpha^2 + \xi^2} + 2re \sum_{k=1}^{\infty} e^{2\pi i k\beta} \int_{-\infty}^{\infty} \frac{e^{2\pi i k\xi} d\xi}{\alpha^2 + \xi^2} \\
+&= \frac{\pi}{\alpha} + \frac{2\pi}{\alpha} \sum_{k=1}^{\infty} e^{-2\pi k k \alpha} \cos 2\pi k \beta.\end{aligned}\]
+When $\alpha = x/h \gg 1$ only the first term need be retained in the sum over $k$, and the result is
+\[\sigma_{xy} = 4\pi^2 B \frac{bx}{h^2} e^{-2\pi x/h} \cos(2\pi y/h).\]
+Thus the stresses decrease exponentially away from the wall.
+
+\problem Determine the deformation of an isotropic medium around a dislocation loop (J. M. Burgers 1939).
+
+\solution We start from (27.10). The tensor $\lambda_{iklm}$ for an isotropic medium may be written as
+\[\lambda_{iklm} = \mu \left\{ \frac{2\sigma}{1-2\sigma} \delta_{ik} \delta_{lm} + \delta_{il} \delta_{km} + \delta_{lm} \delta_{kl} \right\}.\]
+The Green's tensor for an isotropic medium has been derived in \S{}8, Problem, and may be written as
+\[G_{ik}(\mathbf{R}) = \frac{1}{16\pi\mu(1-\sigma)R} \left\{ (3-4\sigma)\delta_{ik} + v_i v_k \right\}.\]
+Here $\mathbf{R} = \mathbf{r} - \mathbf{r}'$ is the radius vector from the element $d\mathbf{r}'$ at $\mathbf{r}'$ to the point $\mathbf{r}$ at which the deformation is considered; $\mathbf{v} = \mathbf{R}/R$ is a unit vector in that direction. Substituting these expressions in (27.11) and carrying out the differentiations in the integral, we obtain finally
+\[\mathbf{u}(\mathbf{r}) = \frac{1-2\sigma}{8\pi(1-\sigma)} \int_{S_D} \frac{1}{R^2} \{ \mathbf{b}(\mathbf{v} \cdot d\mathbf{r}') + (\mathbf{b} \cdot \mathbf{v}) d\mathbf{r}' - \mathbf{v}(\mathbf{b} \cdot d\mathbf{r}') \} + \frac{3}{8\pi(1-\sigma)} \int_{S_D} \frac{1}{R^2} \mathbf{v}(\mathbf{b} \cdot \mathbf{v}) (\mathbf{v} \cdot d\mathbf{r}').\tag{1}\]
+
+% Source PDF 119
+The integrals here can be expressed in terms of integrals along $D$, i.e.~along the dislocation loop. To do so, we use the formulae
+\[\oint_D \frac{1}{R} \mathbf{b} \times d\mathbf{l}' = \int_{S_D} \frac{1}{R^2} \left\{ (\mathbf{b} \cdot \mathbf{v}) d\mathbf{f}' - \mathbf{v} (\mathbf{b} \cdot d\mathbf{f}') \right\},\]
+\[\oint_D (\mathbf{b} \times \mathbf{v}) \cdot d\mathbf{l}' = - \int_{S_D} \frac{1}{R} \left\{ \mathbf{b} \cdot d\mathbf{f}' + (\mathbf{b} \cdot \mathbf{v}) (\mathbf{v} \cdot d\mathbf{f}') \right\}.\]
+The integrals on the right are derived from the contour integrals on the left by means of Stokes' theorem, according to which the transformation is made by the change $d\mathbf{l}' \rightarrow d\mathbf{f} \times \nabla'$ (where $\nabla' = \partial/\partial \mathbf{r}'$); since the integrand depends only on $\mathbf{r} - \mathbf{r}'$, this transformation is equivalent to $d\mathbf{l}' \rightarrow d\mathbf{f}' \times \nabla$ (where $\nabla = \partial/\partial \mathbf{r}$). We also define the solid angle $\Omega$ subtended by the loop $D$ at the point considered:
+\[\Omega = \int \frac{1}{R^2} \mathbf{v} \cdot d\mathbf{f}'.\]
+The displacement field is then
+\[\mathbf{u}(\mathbf{r}) = \mathbf{b} \frac{\Omega}{4\pi} + \frac{1}{4\pi} \oint_D \frac{1}{R} \mathbf{b} \times d\mathbf{l}' + \frac{1}{8\pi(1-\sigma)} \nabla \oint_D (\mathbf{b} \times \mathbf{v}) \cdot d\mathbf{l}'.\]
+The non-uniqueness of this function lies in the first term: the angle $\Omega$ changes by $4\pi$ on passing round $D$.
+
+Far from the loop, the expression (1) becomes
+\[\mathbf{u}(\mathbf{r}) = \frac{1-2\sigma}{8\pi(1-\sigma)R^2} \left\{ \mathbf{S}(\mathbf{b} \cdot \mathbf{v}) + \mathbf{b}(\mathbf{S} \cdot \mathbf{v}) - \mathbf{v}(\mathbf{S} \cdot \mathbf{b}) \right\} + \frac{3}{8\pi(1-\sigma)R^2} (\mathbf{S} \cdot \mathbf{v}) (\mathbf{b} \cdot \mathbf{v}) \mathbf{v}.\]
+This could also be obtained directly from (27.11) and (27.12).
+
+\section{The action of a stress field on a dislocation}
+
+Let us consider a dislocation loop $D$ in a field of elastic stresses $\sigma_{ik}^{(e)}$ created by given external loads, and calculate the force on the loop in such a field. According to the general rules, this must be done by finding the work $\delta R_D$ done on the dislocation when it undergoes an infinitesimal displacement.
+
+Let us return to the concept of the dislocation loop $D$ (\S{}27) as the line spanned by the displacement vector discontinuity surface $S_D$; the amount of the discontinuity is given by (27.7). The displacement of $D$ changes the surface $S_D$. Let $\delta \mathbf{x}$ be the displacement vector of points on $D$. Under this displacement, the line element $d\mathbf{l}$ sweeps out an area $\delta \mathbf{f} = \delta \mathbf{x} \times d\mathbf{l} = \delta \mathbf{x} \times \tau d\mathbf{l}$, and this gives the increase in the area of the surface $S_D$. Since we are here considering an actual physical displacement of the dislocation, we have to take into account the fact that the operation mentioned is accompanied by a change in the physical volume of the medium. Since the displacements $\mathbf{u}$ of the points in the medium on either side of the surface differ by $\mathbf{b}$, the change is given by the product
+\[\delta V = \mathbf{b} \cdot d\mathbf{f} = (\delta \mathbf{x} \times \tau) \cdot \mathbf{b} d\mathbf{f} = \delta \mathbf{x} \cdot (\tau \times \mathbf{b}) d\mathbf{f}.\tag{28.1}\]
+Two physically different situations are therefore possible. In one, $\delta V \equiv 0$, and the displacement of the dislocation line involves no change in volume. This will happen if the displacement occurs in the plane defined by the vectors $\tau$ and $\mathbf{b}$, called the \emph{glide plane} or \emph{slip plane} of the dislocation element concerned. The envelope of the family of glide planes of all the elements of length in the loop $D$ is called the \emph{glide surface} of the dislocation; it is a cylinder with its generators parallel to the Burgers vector $\mathbf{b}$. \fn{The possible systems of glide planes in an anisotropic medium are actually governed by its crystal lattice structure.} The physically distinctive
+
+% Source PDF 120
+feature of the glide plane is that it is the only one in which a comparatively easy mechanical movement of the dislocation is possible (usually referred to in this case as a \emph{glide}).\fn{For example, for the movement of the edge dislocation shown in Fig.~22 in its glide plane (the $xz$-plane), comparatively slight atomic displacements are sufficient, which make crystal half-planes farther and farther from the $yz$-plane into "extra" half-planes.}
+
+As the area of the surface $S_D$ changes during the movement of the dislocation, so does the deformation singularity (27.8) concentrated on the line $D$. This change may be expressed as
+\[\delta u_{ik}^{(pl)} = \frac{1}{2} \{b_i(\delta \mathbf{x} \times \boldsymbol{\tau})_k + b_k(\delta \mathbf{x} \times \boldsymbol{\tau})_i\} \delta(\xi),\tag{28.2}\]
+where $\delta(\xi)$ is the two-dimensional delta function defined in \S{}27. We must emphasize that this value is uniquely determined by the shape of $D$ and the displacement $\delta \mathbf{x}$, in contrast to (27.8), which depends on the arbitrary choice of the surface $S_D$.
+
+The expression (28.2) describes a local inelastic residual or \emph{plastic} strain not associated with elastic stresses. The corresponding work done ultimately by external sources is given by the integral
+\[\int \sigma_{ik}^{(e)} \delta u_{ik} dV\]
+(cf.~(3.2)), where $\delta u_{ik}$ is the total geometrical change in the deformation. This consists of elastic and plastic parts; we are concerned here only with the work related to the plastic part.\fn{In deriving the equations of motion, virtual plastic and elastic strains are to be regarded as independent variables. Since the equation of motion of the dislocation is under consideration, only the plastic strain need be taken into account.} After substituting $\delta u_{ik}^{(pl)}$ from (28.2), there remains (because of the delta function) only an integration along the dislocation loop $D$:
+\[\delta R_D = \oint_D \sigma_{ik}^{(e)} e_{ilm} \delta x_l \tau_m dl.\tag{28.3}\]
+The coefficient of $\delta x_l$ in the integrand is the force $f_l$ acting on unit length of the dislocation line. Thus
+\[f_i = e_{ikl} \tau_k \sigma_{lm}^{(e)} b_m\tag{28.4}\]
+(M. O. Peach and J. S. Koehler 1950). This force $\mathbf{f}$ is perpendicular to $\boldsymbol{\tau}$, i.e.~to the dislocation line.
+
+Formula (28.3) has an intuitive interpretation. From the above discussion, the displacement of the dislocation line element amounts to the cutting of an area $d\mathbf{f}$ and a shift of the upper edge through $\mathbf{b}$ relative to the lower edge. The internal stress force applied to $d\mathbf{f}$ is $\sigma_{ik}^{(e)} df_k$, and the work done by this force in the shift is $b_i \sigma_{ik}^{(e)} df_k$.
+
+Since (28.4) in that form relates only to movement in the glide plane, the component of the force $\mathbf{f}$ in that plane may be introduced immediately. Let $\boldsymbol{\kappa}$ be a unit vector along the normal to the dislocation line in the glide plane. Then
+\[f_\perp = \mathbf{f} \cdot \boldsymbol{\kappa} = e_{ikl} \kappa_i \tau_k b_m \sigma_{lm}^{(e)}\]
+or
+\[f_\perp = v_l \sigma_{lm}^{(e)} b_m,\tag{28.5}\]
+where $\mathbf{v} = \boldsymbol{\kappa} \times \boldsymbol{\tau}$ is a vector normal to the glide plane. Since $\mathbf{b}$ and $\mathbf{v}$ are at right angles, we

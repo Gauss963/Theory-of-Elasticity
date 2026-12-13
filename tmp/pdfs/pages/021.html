@@ -1,0 +1,72 @@
+<div data-bbox="118 69 144 85" data-label="Page-Header">18</div>
+<div data-bbox="392 67 600 84" data-label="Page-Header">Fundamental Equations</div>
+<div data-bbox="856 68 886 85" data-label="Page-Header">§7</div>
+<div data-bbox="118 95 156 110" data-label="Text">
+<p>But</p>
+</div>
+<div data-bbox="280 111 714 146" data-label="Equation-Block">
+<math display="block">\sigma_{xx} + \sigma_{yy} = \Delta\chi, \quad u_{xx} + u_{yy} = \frac{\partial u_x}{\partial x} + \frac{\partial u_y}{\partial y} \equiv \text{div } \mathbf{u},</math>
+</div>
+<div data-bbox="118 156 886 174" data-label="Text">
+<p>and, since by (7.6) <math>\text{div } \mathbf{u}</math> is harmonic, we conclude that the function <math>\chi</math> satisfies the equation</p>
+</div>
+<div data-bbox="449 183 886 199" data-label="Equation-Block">
+<math display="block">\Delta\Delta\chi = 0, \quad (7.11)</math>
+</div>
+<div data-bbox="118 207 888 257" data-label="Text">
+<p>i.e. it is biharmonic. This function is called the <i>stress function</i>. When the plane problem has been solved and the function <math>\chi</math> is known, the longitudinal stress <math>\sigma_{zz}</math> is determined at once from the formula</p>
+</div>
+<div data-bbox="282 267 713 285" data-label="Equation-Block">
+<math display="block">\sigma_{zz} = \sigma E(u_{xx} + u_{yy})/(1 + \sigma)(1 - 2\sigma) = \sigma(\sigma_{xx} + \sigma_{yy}),</math>
+</div>
+<div data-bbox="118 286 143 300" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="444 302 886 318" data-label="Equation-Block">
+<math display="block">\sigma_{zz} = \sigma \Delta\chi. \quad (7.12)</math>
+</div>
+<div data-bbox="448 345 547 359" data-label="Section-Header">
+<h3>PROBLEMS</h3>
+</div>
+<div data-bbox="118 364 888 392" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the deformation of a long rod (with length <math>l</math>) standing vertically in a gravitational field.</p>
+</div>
+<div data-bbox="118 406 889 511" data-label="Text">
+<p><b>SOLUTION.</b> We take the <math>z</math>-axis along the axis of the rod, and the <math>xy</math>-plane in the plane of its lower end. The equations of equilibrium are <math>\partial\sigma_{xi}/\partial x_i = \partial\sigma_{yi}/\partial x_i = 0</math>, <math>\partial\sigma_{zi}/\partial x_i = \rho g</math>. On the sides of the rod all the components <math>\sigma_{ik}</math> except <math>\sigma_{zz}</math> must vanish, and on the upper end (<math>z = l</math>) <math>\sigma_{xz} = \sigma_{yz} = \sigma_{zz} = 0</math>. The solution of the equations of equilibrium satisfying these conditions is <math>\sigma_{zz} = -\rho g(l-z)</math>, with all other <math>\sigma_{ik}</math> zero. From <math>\sigma_{ik}</math> we find <math>u_{ik}</math> to be <math>u_{xx} = u_{yy} = \sigma\rho g(l-z)/E</math>, <math>u_{zz} = -\rho g(l-z)/E</math>, <math>u_{xy} = u_{xz} = u_{yz} = 0</math>, and hence by integration we have the components of the displacement vector, <math>u_z = \sigma\rho g(l-z)x/E</math>, <math>u_y = \sigma\rho g(l-z)y/E</math>, <math>u_z = -(\rho g/2E)\{l^2 - (l-z)^2 - \sigma(x^2 + y^2)\}</math>. The expression for <math>u_z</math> satisfies the boundary condition <math>u_z = 0</math> only at one point on the lower end of the rod. Hence the solution obtained is not valid near the lower end.</p>
+</div>
+<div data-bbox="118 534 888 563" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the deformation of a hollow sphere (with external and internal radii <math>R_2</math> and <math>R_1</math>) with a pressure <math>p_1</math> inside and <math>p_2</math> outside.</p>
+</div>
+<div data-bbox="118 579 889 619" data-label="Text">
+<p><b>SOLUTION.</b> We use spherical polar coordinates, with the origin at the centre of the sphere. The displacement vector <math>\mathbf{u}</math> is everywhere radial, and is a function of <math>r</math> alone. Hence <math>\text{curl } \mathbf{u} = 0</math>, and equation (7.5) becomes <math>\text{grad } \text{div } \mathbf{u} = 0</math>. Hence</p>
+</div>
+<div data-bbox="375 623 620 653" data-label="Equation-Block">
+<math display="block">\text{div } \mathbf{u} = \frac{1}{r^2} \frac{d(r^2 u)}{dr} = \text{constant} \equiv 3a,</math>
+</div>
+<div data-bbox="118 659 886 687" data-label="Text">
+<p>or <math>u = ar + b/r^2</math>. The components of the strain tensor are (see formulae (1.7)) <math>u_{rr} = a - 2b/r^3</math>, <math>u_{\theta\theta} = u_{\phi\phi} = a + b/r^3</math>. The radial stress is</p>
+</div>
+<div data-bbox="277 691 719 722" data-label="Equation-Block">
+<math display="block">\sigma_{rr} = \frac{E}{(1 + \sigma)(1 - 2\sigma)} \{(1 - \sigma)u_{rr} + 2\sigma u_{\theta\theta}\} = \frac{E}{1 - 2\sigma} a - \frac{2E}{1 + \sigma} \frac{b}{r^3}.</math>
+</div>
+<div data-bbox="118 727 888 755" data-label="Text">
+<p>The constants <math>a</math> and <math>b</math> are determined from the boundary conditions: <math>\sigma_{rr} = -p_1</math> at <math>r = R_1</math>, and <math>\sigma_{rr} = -p_2</math> at <math>r = R_2</math>. Hence we find</p>
+</div>
+<div data-bbox="285 760 712 792" data-label="Equation-Block">
+<math display="block">a = \frac{p_1 R_1^3 - p_2 R_2^3}{R_2^3 - R_1^3} \cdot \frac{1 - 2\sigma}{E}, \quad b = \frac{R_1^3 R_2^3 (p_1 - p_2)}{R_2^3 - R_1^3} \cdot \frac{1 + \sigma}{2E}.</math>
+</div>
+<div data-bbox="118 796 888 824" data-label="Text">
+<p>For example, the stress distribution in a spherical shell with a pressure <math>p_1 = p</math> inside and <math>p_2 = 0</math> outside is given by</p>
+</div>
+<div data-bbox="261 820 736 853" data-label="Equation-Block">
+<math display="block">\sigma_{rr} = \frac{p R_1^3}{R_2^3 - R_1^3} \left(1 - \frac{R_2^3}{r^3}\right), \quad \sigma_{\theta\theta} = \sigma_{\phi\phi} = \frac{p R_1^3}{R_2^3 - R_1^3} \left(1 + \frac{R_2^3}{2r^3}\right).</math>
+</div>
+<div data-bbox="118 856 694 873" data-label="Text">
+<p>For a thin spherical shell with thickness <math>h = R_2 - R_1 \ll R</math> we have approximately</p>
+</div>
+<div data-bbox="297 875 700 892" data-label="Equation-Block">
+<math display="block">u = p R^2 (1 - \sigma)/2Eh, \quad \sigma_{\theta\theta} = \sigma_{\phi\phi} = \frac{1}{2} p R/h, \quad \bar{\sigma}_{rr} = \frac{1}{2} p,</math>
+</div>
+<div data-bbox="118 894 669 910" data-label="Text">
+<p>where <math>\bar{\sigma}_{rr}</math> is the mean value of the radial stress over the thickness of the shell.</p>
+</div>

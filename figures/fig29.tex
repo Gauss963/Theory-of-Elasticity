@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small]
+\foreach \i/\lab/\ang in {0/a/0,1/b/{\pi/2}}{
+  \begin{scope}[xshift=5*\i cm]
+    \draw (0,0) circle (1.42);
+    \foreach \a in {0,7.5,...,352.5}
+      \draw[thin,Guide] (\a:1.42)--++({\a+36}:.17);
+    \ifnum\i=0
+      \foreach \a in {0,15,...,345}\draw[FieldTeal,dashed,semithick] (\a:.16)--(\a:1.42);
+    \else
+      \foreach \r in {.26,.55,.84,1.13}\draw[FieldTeal,dashed,semithick] (0,0) circle (\r);
+    \fi
+    \node at (0,-1.94) {$\psi=\ang$};
+    \node at (0,-2.55) {(\lab)};
+  \end{scope}}
+\end{tikzpicture}

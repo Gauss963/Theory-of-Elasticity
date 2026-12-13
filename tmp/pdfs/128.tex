@@ -1,0 +1,147 @@
+% Source PDF 128
+Let $\Omega(z)$ denote a function defined throughout the complex $z$-plane (cut from $a_1$ to $a_2$) as the integral
+\[\Omega(z) = \int_{a_1}^{a_2} \frac{\rho(\xi) d\xi}{\xi - z}.\tag{30.3}\]
+Let $\Omega^+(x)$ and $\Omega^-(x)$ denote the limiting values $\Omega(z)$ on the upper and lower edges of the cut. They are equal to similar integrals along the segment $(a_1, a_2)$ with an indentation in the form of an infinitesimal semicircle below or above the point $z = x$ respectively, i.e.
+\[\Omega^\pm(x) = P \int_{a_1}^{a_2} \frac{\rho(\xi) d\xi}{\xi - x} \pm i\pi\rho(x).\tag{30.4}\]
+If $\rho(\xi)$ satisfies equation (30.2), the principal value of the integral is $\omega(x)$, and we therefore have
+\[\Omega^+(x) + \Omega^-(x) = 2\omega(x),\tag{30.5}\]
+\[\Omega^+(x) - \Omega^-(x) = 2i\pi\rho(x).\tag{30.6}\]
+Thus the problem of solving equation (30.2) is equivalent to that of finding an analytic function $\Omega(z)$ with the property (30.5); $\rho(x)$ is then given by (30.6). The physical conditions of the problem in question also require that $\Omega(\infty) = 0$; this follows because far from the dislocations ($x \rightarrow \pm \infty$) the stresses $\sigma_{xy}$ must be zero (by the definition (30.3), $\sigma_{xy}(x) = -D\Omega(x)$ outside the segment $(a_1, a_2)$).
+
+Let us first consider the case where there are no external stresses ($p(x) \equiv 0$), and the dislocations are constrained by some obstacles (lattice defects) at the ends of the segment $(a_1, a_2)$. When $\omega(x) = 0$ we have from (30.5) $\Omega^+(x) = -\Omega^-(x)$, i.e.~the function $\Omega(z)$ must change sign in a passage round each of the points $a_1, a_2$. This condition is satisfied by any function of the form
+\[\Omega(z) = \frac{P(z)}{\sqrt{[(a_2 - z)(z - a_1)]}},\tag{30.7}\]
+where $P(z)$ is a polynomial. The condition $\Omega(\infty) = 0$ means that we must take $P(z) = 1$ (apart from a constant coefficient), so that
+\[\Omega(z) = \frac{1}{\sqrt{[(a_2 - z)(z - a_1)]}}.\tag{30.8}\]
+The required function $\rho(x)$ will, according to (30.6), have the same form. The coefficient is determined from the condition
+\[\int_{a_1}^{a_2} \rho(\xi) d\xi = B,\tag{30.9}\]
+where $B$ is the sum of the Burgers vectors of all the dislocations, and so we have
+\[\rho(x) = \frac{B}{\pi\sqrt{[(a_2 - x)(x - a_1)]}}.\tag{30.10}\]
+We see that the dislocations pile up towards the obstacles at the ends of the segment, with density inversely proportional to the square root of the distance from the obstacle. The
+
+% Source PDF 129
+stress outside the segment $(a_1, a_2)$ increases in the same manner as the ends of the segment are approached, e.g.~for $x > a_2$
+\[\sigma_{xy} \cong \frac{BD}{\sqrt{[(x-a_2)(a_2-a_1)]}}.\]
+In other words, the concentration of dislocations at the boundary leads to a stress concentration beyond the boundary.
+
+Let us now suppose that under the same conditions (obstacles at the fixed ends of the segment) there is also an external stress field $p(x)$. Let $\Omega_0(z)$ denote a function of the form (30.7), and let us rewrite equation (30.5) divided by $\Omega_0^+ = -\Omega_0^-$ as
+\[\frac{\Omega^+(x)}{\Omega_0^+(x)} - \frac{\Omega^-(x)}{\Omega_0^-(x)} = \frac{2\omega(x)}{\Omega_0^+(x)}.\]
+A comparison of this with (30.6) shows that
+\[\frac{\Omega(z)}{\Omega_0(z)} = \frac{1}{i\pi} \int_{a_1}^{a_2} \frac{\omega(\xi)}{\Omega_0^+(\xi)} \frac{d\xi}{\xi-z} + i\pi P(z),\tag{30.11}\]
+where $P(z)$ is a polynomial. A solution which satisfies the condition $\Omega(\infty) = 0$ is obtained by taking as $\Omega_0(z)$ the function (30.8) and putting $P(z) = C$, a constant. The required function $\rho(x)$ is hence found by means of (30.6), and the result is
+\[\begin{aligned} \rho(x) = & -\frac{1}{\pi^2 \sqrt{[(a_2-x)(x-a_1)]}} P \int_{a_1}^{a_2} \omega(\xi) \sqrt{[(a_2-\xi)(\xi-a_1)]} \frac{d\xi}{\xi-x} + \\
+& + \frac{C}{\sqrt{[(a_2-x)(x-a_1)]}}. \end{aligned}\tag{30.12}\]
+The constant $C$ is determined by the condition (30.9). Here also $\rho(x)$ increases as $(a_2-x)^{-1/2}$ when $x \rightarrow a_2$ (and similarly when $x \rightarrow a_1$), and a similar concentration of stresses occurs on the other side of the boundary.
+
+If there is an obstacle only on one side (at $a_2$, say) the required solution must satisfy the condition of finite stress for all $x < a_2$, including the point $x = a_1$; the position of the latter point is not known beforehand and must be determined by solving the problem. With respect to $\Omega(z)$ this means that $\Omega(a_1)$ must be finite. Such a function (satisfying also the condition $\Omega(\infty) = 0$) is obtained from the same formula (30.11) by taking for $\Omega_0(z)$ the function $\sqrt{[(z-a_1)/(a_2-z)]}$, which is also of the form (30.7), and putting $P(z) = 0$ in (30.11). The result is
+\[\rho(x) = -\frac{1}{\pi^2} \sqrt{\frac{x-a_1}{a_2-x}} P \int_{a_1}^{a_2} \sqrt{\frac{a_2-\xi}{\xi-a_1}} \frac{\omega(\xi) d\xi}{\xi-x}.\tag{30.13}\]
+When $x \rightarrow a_1$, $\rho(x)$ tends to zero as $\sqrt{(x-a_1)}$. The total stress $\sigma_{xy}(x) + p(x)$ tends to zero according to a similar law on the other side of the point $a_1$.
+
+Finally, let there be no obstacle at either end of the segment, and let the dislocations be constrained only by external stresses $p(x)$. The corresponding $\Omega(z)$ is obtained by putting in (30.11) $\Omega_0(z) = \sqrt{[(a_2-z)(z-a_1)]}$, $P(z) = 0$. The condition $\Omega(\infty) = 0$, however, here
+
+% Source PDF 130
+requires the fulfilment of a further condition: taking the limit as $z \rightarrow \infty$ in (30.11), we find
+\[\int_{a_1}^{a_2} \frac{\omega(\xi) d\xi}{\sqrt{[(a_2 - \xi)(\xi - a_1)]}} = 0.\tag{30.14}\]
+The function $\rho(x)$ is given by
+\[\rho(x) = -\frac{1}{\pi^2} \sqrt{[(a_2 - x)(x - a_1)]} P \int_{a_1}^{a_2} \frac{\omega(\xi)}{\sqrt{[(a_2 - \xi)(\xi - a_1)]}} \frac{d\xi}{\xi - x},\tag{30.15}\]
+the coordinates $a_1$ and $a_2$ of the ends of the segment being determined by the conditions (30.9) and (30.14).
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the distribution of dislocations in a uniform stress field $p(x) = p_0$ over a segment with obstacles at one or both ends.
+
+\solution When there is an obstacle at one end ($a_2$) the calculation of the integral (30.13) gives
+\[\rho(x) = \frac{p_0}{\pi D} \sqrt{\frac{x - a_1}{a_2 - x}}.\]
+The condition (30.9) determines the length of the segment occupied by dislocations: $a_2 - a_1 = 2BD/P_0$. Beyond the obstacle there is a concentration of stresses near it according to
+\[\sigma_{xy} \cong p_0 \sqrt{\frac{a_2 - a_1}{x - a_2}}.\]
+For a segment of length $2L$ bounded by two obstacles we take the origin of $x$ at the midpoint and obtain from (30.12)
+\[\rho(x) = \frac{1}{\pi \sqrt{(L^2 - x^2)}} \left( \frac{p_0}{D} x + B \right).\]
+\section{Equilibrium of a crack in an elastic medium}
+
+The problem of the equilibrium of a crack is somewhat distinctive among the problems of elasticity theory. From the point of view of that theory, a crack is a cavity in an elastic medium, which exists when internal stresses are present in the medium and closes up when the load is removed. The shape and size of the crack depend considerably on the stresses acting on it. The mathematical feature of the problem is therefore that the boundary conditions are given on a surface which is initially unknown and must itself be determined in solving the problem.\fn{The quantitative theory of cracks discussed here is due to G. I. Barenblatt (1959).}
+
+Let us consider a crack in an isotropic medium, with infinite length and uniform in the $z$-direction and in a plane stress field $\sigma_{ik}^{(e)}(x, y)$; this is a two-dimensional problem of elasticity theory. We shall suppose that the stresses are symmetrical about the centre of the cross-section of the crack. Then the outline of the cross-section will also be symmetrical (Fig.~27). Let its length be $2L$ and its variable width $h(x)$; since the crack is symmetrical, $h(-x) = h(x)$.
+
+% Source PDF 131
+\begin{figure}[htbp]
+  \centering\input{figures/fig27}
+  \caption{}\label{fig:27}
+\end{figure}
+
+We shall assume the crack to be thin ($h \ll L$). Then the boundary conditions on its surface can be applied to the corresponding segment of the $x$-axis. Thus the crack is regarded as a line of discontinuity (in the $xy$-plane) on which the normal component of the displacement $u_y = \pm \frac{1}{2}h$ is discontinuous.
+
+Instead of $h(x)$ we define a new unknown function $\rho(x)$ by the formulae
+\[h(x) = \int_x^L \rho(x) dx, \quad \rho(-x) = -\rho(x).\tag{31.1}\]
+The function $\rho(x)$ may be conveniently, though purely formally, interpreted as a density of straight dislocations lying in the $z$-direction and continuously distributed along the $x$-axis, with their Burgers vectors in the $y$-direction.$^{\fn{$^{ }$ It is for this reason that the theory of cracks is described here in the chapter on dislocations, although physically the phenomena are quite different.}}$ It has been shown in \S{}27 that a dislocation line may be regarded as the edge of a surface of discontinuity on which the displacement $u$ has a discontinuity $b$. In the form (31.1) the discontinuity $h$ of the normal displacement at the point $x$ is regarded as the sum of the Burgers vectors of all the dislocations lying to the right of that point; the equation $\rho(-x) = -\rho(x)$ signifies that the dislocations to the right and to the left of the point $x = 0$ have opposite signs.
+
+By means of this representation we can write down immediately an expression for the normal stresses $(\sigma_{yy})$ on the $x$-axis. These consist of the stresses $\sigma_{yy}^{(e)}(x, 0)$ resulting from the external loads (which for brevity we denote by $p(x)$) and the stresses $\sigma_{yy}^{(er)}(x)$ due to the deformation caused by the crack. Regarding the latter stresses as being due to dislocations distributed over the segment $(-L, L)$, we obtain (similarly to (30.1))
+\[\sigma_{yy}^{(er)}(x) = -D \int_{-L}^L \frac{\rho(\xi) d\xi}{\xi - x};\tag{31.2}\]
+for points in the segment $(-L, L)$ itself, the integral must be taken as a principal value. For an isotropic medium,
+\[D = \frac{\mu}{2\pi(1-\sigma)} = \frac{E}{4\pi(1-\sigma^2)};\tag{31.3}\]
+see \S{}28, Problem 3. The stresses $\sigma_{xy}$ due to such dislocations in an isotropic medium are zero on the $x$-axis.
+
+The boundary condition on the free surface of the crack, applied (as already mentioned) to the corresponding segment of the $x$-axis, requires that the normal stresses $\sigma_{yy} =$
+
+% Source PDF 132
+$\sigma_{yy}^{(cr)} + p(x)$ be zero. This condition, however, needs to be made more precise, for the following reason.
+
+Let us make the assumption (which will be confirmed by the result) that the edges of the crack join smoothly near its ends, so that the surfaces approach very closely. Then it is necessary to take into account the forces of molecular attraction between the surfaces; the action of these forces extends to a distance $r_0$ large compared with interatomic distances. These forces will be of importance in a narrow region near the end of the crack where $h \lesssim r_0$; the length of this region will be denoted by $d$ in order of magnitude, and will be estimated later.
+
+Let $G$ be the force of molecular cohesion per unit area of the crack; it depends on the distance $h$ between the surfaces. \fn{In the macroscopic theory, the function $G(x)$ is to be regarded as increasing smoothly, as $L - x$ decreases, up to a maximum value at the end of the crack.} When these forces are taken into account, the boundary condition becomes
+\[\sigma_{yy}^{(cr)} + p(x) - G = 0.\tag{31.4}\]
+It is reasonable to suppose that the shape of the crack near its end is determined by the nature of the cohesion forces and does not depend on the external loads applied to the body. Then, in finding the shape of the main part of the crack from the external forces $p(x)$, the quantity $G$ becomes a given function $G(x)$ independent of $p(x)$ (over the region $d$, outside which it is unimportant).
+
+Substituting $\sigma_{yy}^{(cr)}$ from (31.2) in (31.4), we thus obtain the following integral equation for $\rho(x)$:
+\[P \int_{-L}^L \frac{\rho(\xi) d\xi}{\xi - x} = \frac{1}{D} p(x) - \frac{1}{D} g(x) \equiv \omega(x).\tag{31.5}\]
+Since the ends of the crack are assumed not fixed, the stresses must remain finite there. This means that, in solving the integral equation (31.5), we now have the last of the cases discussed in \S{}30, for which the solution is given by (30.15). With the origin at the midpoint of the segment $(-L, L)$ this formula becomes
+\[\rho(x) = -\frac{1}{\pi^2} \sqrt{(L^2 - x^2)} P \int_{-L}^L \frac{\omega(\xi)}{\sqrt{(L^2 - \xi^2)}} \frac{d\xi}{\xi - x}.\tag{31.6}\]
+The condition (30.14) must be satisfied, which in this case gives
+\[\int_0^L \frac{p(x) dx}{\sqrt{(L^2 - x^2)}} - \int_0^L \frac{G(x) dx}{\sqrt{(L^2 - x^2)}} = 0\tag{31.7}\]
+(where the integrals from $-L$ to $L$ have been replaced by integrals from 0 to $L$, using the symmetry of the problem). Since $G(x)$ is zero except in the range $L - x \sim d$, in the second integral we can put $L^2 - x^2 \cong 2L(L - x)$; the condition (31.7) then becomes
+\[\int_0^L \frac{p(x) dx}{\sqrt{(L^2 - x^2)}} = \frac{M}{\sqrt{(2L)}},\tag{31.8}\]
+
+% Source PDF 133
+where $M$ denotes the constant
+\[M = \int_0^d \frac{G(\xi) d\xi}{\sqrt{\xi}},\tag{31.9}\]
+which depends on the medium concerned. This constant can be expressed in terms of the ordinary macroscopic properties of the body, its elastic moduli and surface tension $\alpha$; as will be shown later, the relation is
+\[M = \sqrt{[\pi\alpha E/(1 - \sigma^2)]}.\tag{31.10}\]
+The equation (31.8) determines the length $2L$ of the crack from the given stress distribution $p(x)$. For example, for a crack widened by concentrated forces $f$ applied to the midpoints of the sides ($p(x) = f\delta(x)$) we find
+\[\begin{aligned} 2L &= f^2/M^2 \\
+&= f^2(1 - \sigma^2)/\pi\alpha E. \end{aligned}\tag{31.11}\]
+It must be remembered, however, that stable equilibrium of a crack is not possible for every distribution $p(x)$. For instance, with uniform widening stresses ($p(x) = \text{constant} \equiv p_0$) (31.8) gives
+\[\begin{aligned} 2L &= 4M^2/\pi^2 p_0^2 \\
+&= 4\alpha E/\pi(1 - \sigma^2)p_0^2. \end{aligned}\tag{31.12}\]
+This inverse relation ($L$ decreasing when $p_0$ increases) shows that the state is unstable. The value of $L$ determined by (31.12) corresponds to unstable equilibrium and gives the "critical" crack length: longer cracks grow spontaneously, but shorter ones close up, a result first derived by A. A. Griffith (1920).
+
+Let us now return to the consideration of the shape of the crack. When $L - x \lesssim d$, the region $L - \xi \sim d$ is the most important in the integral in (31.6). The integral can then be replaced by its limiting value as $x \rightarrow L$; the result is $\rho = \text{constant} \times \sqrt{(L - x)}$, whence \fn{In order to proceed to the limit we must first divide the integral in (31.6) into two integrals with numerators $\omega(\xi) - \omega(L)$ and $\omega(L)$; the second integral makes no contribution to the limiting value.}
+\[h(x) = \text{constant} \times (L - x)^{3/2} \quad (L - x \sim d).\tag{31.13}\]
+We see that over the terminal region $d$ the two sides of the crack in fact join smoothly. The value of the coefficient in (31.13) depends on the properties of the cohesion forces and can not be expressed in terms of the ordinary macroscopic parameters. \fn{An estimate of the coefficient in (31.13) gives a value of the order of $\sqrt{a/d}$, where $a$ is the dimension of an atom (using $\alpha \sim aE$, $M \sim E\sqrt{a}$). An estimate of the length $d$ is obtained from the condition $h(d) \sim r_0$, whence $d \sim r_0^2/a \gg r_0$. It should be mentioned, however, that in practice the required inequalities are satisfied only by a small margin, so that the resulting shape of the terminal projection of the crack is not to be taken as exact.}
+
+For the part farther from the end, where $d \ll L - x \ll L$, the region $L - \xi \sim d$ is again the most important in the integral in (31.6), and $\omega(\xi) \cong -G(\xi)/D$. In addition to putting $L^2 - x^2 \cong 2L(L - x)$, $L^2 - \xi^2 \cong 2L(L - \xi)$, we can here replace $\xi - x$ by $L - x$, obtaining $\rho = M/\pi^2 D \sqrt{(L - x)}$, where $M$ is the same constant as in (31.9), (31.10). Hence
+\[h(x) = 2M \sqrt{(L - x)/\pi^2 D} \quad (d \ll L - x \ll L).\tag{31.14}\]
+Thus the end of the crack has a shape independent of the applied forces (and therefore of
+
+% Source PDF 134
+the length of the crack) throughout the range $L - x \ll L$: when $L - x \gg d$ the shape is given by (31.14), and when $L - x \sim d$ it has an infinitely sharp projection (31.13) (Fig.~28). The shape of the remainder of the crack does depend on the applied forces.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig28}
+  \caption{}\label{fig:28}
+\end{figure}
+
+If we ignore details, of the order of the radius of action of the cohesion forces, the crack therefore has a smooth outline with ends rounded according to the parabolas (31.14), and this shape is entirely determined by the applied forces and the ordinary macroscopic parameters. The small ($\sim d$) terminal projections which actually occur are of fundamental significance, however, since they ensure that the stresses remain finite at the ends of the crack.
+
+The stresses caused by the crack on the continuation of the $x$-axis are given by formula (31.2). At distances $x - L$ such that $d \ll x - L \ll L$, we have\fn{The integral is easily calculated directly, but it is not necessary to do this if we use the relation between the functions $\rho(x)$ for $x < L$ and $\sigma_{yy}^{(cr)}$ for $x > L$, which is evident from the results of \S{}30.}
+\[\sigma_{yy} \cong \sigma_{yy}^{(cr)} \cong M/\pi\sqrt{(x - L)}.\tag{31.15}\]
+The increase in the stresses as the edge of the crack is approached continues according to this law up to distances $x - L \sim d$, and $\sigma_{yy}$ then drops to zero at the point $x = L$.
+
+It remains to derive the formula (31.10) already given above, which relates the constant $M$ to the ordinary macroscopic quantities. To do this, we write down the condition for the total free energy to be a minimum by equating to zero its variation under a change in the length $L$.
+
+Firstly, when the length of the crack increases by $\delta L$ the surface energy at its two free surfaces increases by $\delta F_{surf} = 2\alpha\delta L$. Secondly, the "opening" of the crack end reduces the elastic energy $F_{el}$ by $\frac{1}{2} \int \sigma_{yy}(x)\eta(x) dx$, where $\eta(x)$ is the difference in width between the displaced and undisplaced crack shapes. Since the shape of the crack end is independent of its length, $\eta(x) = h(x - \delta L) - h(x)$. The stress $\sigma_{yy} = 0$ for $x < L$, and $h(x) = 0$ for $x > L$. Hence
+\[\delta F_{el} = -\frac{1}{2} \int_L^{L+\delta L} \sigma_{yy}(x)h(x - \delta L) dx.\]
+
+% Source PDF 135
+Substituting (31.14) and (31.15), we find
+\[\begin{aligned}\delta F_{el} &= -\frac{M^2}{\pi^3 D} \int_L^{L+\delta L} \sqrt{\frac{L+\delta L-x}{x-L}} dx \\
+&= -\frac{M^2}{\pi^3 D} \int_0^{\delta L} \frac{\sqrt{y} dy}{\sqrt{(\delta L-y)}} \\
+&= -\frac{M^2}{2\pi^2 D} \delta L.\end{aligned}\]
+Finally, the condition $\delta F_{surf} + \delta F_{el} = 0$ gives the relation $M^2 = 4\pi^2 \alpha D$, and hence we have (31.10).\fn{It may be noted that the theory described above, including the relation (31.10), is in fact applicable as it stands only to ideally brittle bodies, i.e.~those which remain linearly elastic up to fracture, such as glass and fused quartz. In bodies which exhibit plasticity the formation of the crack may be accompanied by plastic deformation at its ends.}

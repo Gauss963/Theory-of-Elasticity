@@ -1,0 +1,19 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small]
+\draw[thin,Guide] (0,0) circle (2.34);
+\draw[BodyBlue,dashed,thin] (2.34,0) arc (0:180:2.34 and .5);
+\draw[profile] (-2.34,0) arc (180:360:2.34 and .5);
+\node[BodyBlue] at (.29,-.92) {$\Gamma_{1/2}$};
+\begin{scope}[shift={(-1.10,1.13)},rotate=52]
+  \draw[FieldTeal,postaction={decorate},decoration={markings,
+     mark=at position .2 with {\arrow{Latex}},mark=at position .7 with {\arrow{Latex}}}]
+     (0,0) ellipse (.69 and .32);
+\end{scope}
+\node[FieldTeal] at (-.23,1.36) {$\Gamma_1$};
+\begin{scope}[shift={(.88,1.14)},rotate=54]
+  \draw[ForceRed] (.61,.08) .. controls (.77,.66) and (-.84,.81) .. (-.63,-.02)
+    .. controls (-.45,-.74) and (.88,-.47) .. (.61,.08)
+    .. controls (.38,.54) and (-.58,.43) .. (-.40,-.04)
+    .. controls (-.25,-.39) and (.59,-.21) .. (.61,.08);
+\end{scope}
+\node[ForceRed] at (1.72,.72) {$\Gamma_2$};
+\end{tikzpicture}

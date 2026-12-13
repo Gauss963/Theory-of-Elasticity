@@ -1,0 +1,54 @@
+<div data-bbox="118 67 145 83" data-label="Page-Header">52</div>
+<div data-bbox="341 66 657 83" data-label="Page-Header">The Equilibrium of Rods and Plates</div>
+<div data-bbox="845 66 884 83" data-label="Page-Header">§14</div>
+<div data-bbox="117 92 884 128" data-label="Text">
+<p>The derivatives of the free energy per unit volume with respect to <math>u_{\alpha\beta}</math> are <math>\sigma_{\alpha\beta}</math>; hence <math>\partial\Psi_2/\partial u_{\alpha\beta} = h\sigma_{\alpha\beta}</math>. Substituting also for <math>u_{\alpha\beta}</math> the expression (14.1), we obtain</p>
+</div>
+<div data-bbox="251 142 772 226" data-label="Equation-Block">
+<math display="block">\begin{aligned} \delta \int \Psi_2 \, df &amp;= h \int \sigma_{\alpha\beta} \delta u_{\alpha\beta} \, df \\ &amp;= \frac{1}{2} h \int \sigma_{\alpha\beta} \left\{ \frac{\partial \delta u_\alpha}{\partial x_\beta} + \frac{\partial \delta u_\beta}{\partial x_\alpha} + \frac{\partial \zeta}{\partial x_\alpha} \frac{\partial \delta \zeta}{\partial x_\beta} + \frac{\partial \delta \zeta}{\partial x_\alpha} \frac{\partial \zeta}{\partial x_\beta} \right\} df, \end{aligned}</math>
+</div>
+<div data-bbox="117 243 361 261" data-label="Text">
+<p>or, by the symmetry of <math>\sigma_{\alpha\beta}</math>,</p>
+</div>
+<div data-bbox="325 274 676 313" data-label="Equation-Block">
+<math display="block">\delta \int \Psi_2 \, df = h \int \sigma_{\alpha\beta} \left\{ \frac{\partial \delta u_\alpha}{\partial x_\beta} + \frac{\partial \delta \zeta}{\partial x_\beta} \frac{\partial \zeta}{\partial x_\alpha} \right\} df.</math>
+</div>
+<div data-bbox="117 328 395 346" data-label="Text">
+<p>Integrating by parts, we obtain</p>
+</div>
+<div data-bbox="272 357 728 396" data-label="Equation-Block">
+<math display="block">\delta \int \Psi_2 \, df = -h \int \left\{ \frac{\partial \sigma_{\alpha\beta}}{\partial x_\beta} \delta u_\alpha + \frac{\partial}{\partial x_\beta} \left( \sigma_{\alpha\beta} \frac{\partial \zeta}{\partial x_\alpha} \right) \delta \zeta \right\} df.</math>
+</div>
+<div data-bbox="117 411 803 429" data-label="Text">
+<p>The contour integrals along the circumference of the plate are again omitted.</p>
+</div>
+<div data-bbox="139 429 468 446" data-label="Text">
+<p>Collecting the above results, we have</p>
+</div>
+<div data-bbox="184 459 815 500" data-label="Equation-Block">
+<math display="block">\delta F_{p1} + \delta U = \iint \left[ \left\{ D \cdot \Delta^2 \zeta - h \frac{\partial}{\partial x_\beta} \left( \sigma_{\alpha\beta} \frac{\partial \zeta}{\partial x_\alpha} \right) - P \right\} \delta \zeta - h \frac{\partial \sigma_{\alpha\beta}}{\partial x_\beta} \delta u_\alpha \right] df = 0.</math>
+</div>
+<div data-bbox="117 511 886 546" data-label="Text">
+<p>In order that this relation should be satisfied identically, the coefficients of <math>\delta \zeta</math> and <math>\delta u_\alpha</math> must each be zero. Thus we obtain the equations</p>
+</div>
+<div data-bbox="369 559 886 597" data-label="Equation-Block">
+<math display="block">D \cdot \Delta^2 \zeta - h \frac{\partial}{\partial x_\beta} \left( \sigma_{\alpha\beta} \frac{\partial \zeta}{\partial x_\alpha} \right) = P, \quad (14.4)</math>
+</div>
+<div data-bbox="438 611 886 630" data-label="Equation-Block">
+<math display="block">\partial \sigma_{\alpha\beta} / \partial x_\beta = 0. \quad (14.5)</math>
+</div>
+<div data-bbox="117 645 886 730" data-label="Text">
+<p>The unknown functions here are the two components <math>u_x</math>, <math>u_y</math> of the vector <math>\mathbf{u}</math> and the transverse displacement <math>\zeta</math>. The solution of the equations gives both the form of the bent plate (i.e. the function <math>\zeta(x, y)</math>) and the extension resulting from the bending. Equations (14.4) and (14.5) can be somewhat simplified by introducing the function <math>\chi</math> related to <math>\sigma_{\alpha\beta}</math> by (13.7). Equation (14.4) then becomes</p>
+</div>
+<div data-bbox="276 747 886 786" data-label="Equation-Block">
+<math display="block">D \cdot \Delta^2 \zeta - h \left( \frac{\partial^2 \chi}{\partial y^2} \frac{\partial^2 \zeta}{\partial x^2} + \frac{\partial^2 \chi}{\partial x^2} \frac{\partial^2 \zeta}{\partial y^2} - 2 \frac{\partial^2 \chi}{\partial x \partial y} \frac{\partial^2 \zeta}{\partial x \partial y} \right) = P. \quad (14.6)</math>
+</div>
+<div data-bbox="117 802 886 852" data-label="Text">
+<p>Equations (14.5) are satisfied automatically by the expressions (13.7). Hence another equation is needed; this can be obtained by eliminating <math>u_\alpha</math> from the relations (13.7) and (13.2).</p>
+</div>
+<div data-bbox="139 852 886 872" data-label="Text">
+<p>To do this, we proceed as follows. We express <math>u_{\alpha\beta}</math> in terms of <math>\sigma_{\alpha\beta}</math>, obtaining from (13.2)</p>
+</div>
+<div data-bbox="190 888 808 907" data-label="Equation-Block">
+<math display="block">u_{xx} = (\sigma_{xx} - \sigma \sigma_{yy})/E, \quad u_{yy} = (\sigma_{yy} - \sigma \sigma_{xx})/E, \quad u_{xy} = (1 + \sigma) \sigma_{xy}/E.</math>
+</div>

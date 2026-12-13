@@ -1,0 +1,63 @@
+<div data-bbox="122 65 158 82" data-label="Page-Header">§24</div>
+<div data-bbox="438 65 566 82" data-label="Page-Header">Surface waves</div>
+<div data-bbox="857 65 887 82" data-label="Page-Header">95</div>
+<div data-bbox="119 90 887 143" data-label="Text">
+<p>If <math>k^2 - \omega^2/c^2 &lt; 0</math>, this equation gives a periodic function <math>f</math>, i.e. we obtain an ordinary plane wave which is not damped inside the body. We must therefore suppose that <math>k^2 - \omega^2/c^2 &gt; 0</math>. Then the solutions for <math>f</math> are</p>
+</div>
+<div data-bbox="308 150 693 189" data-label="Equation-Block">
+<math display="block">f(z) = \text{constant} \times \exp\left(\pm \sqrt{\left[k^2 - \frac{\omega^2}{c^2}\right]z}\right).</math>
+</div>
+<div data-bbox="119 197 887 247" data-label="Text">
+<p>The solution with the minus sign would correspond to an unlimited increase in the deformation for <math>z \rightarrow -\infty</math>. This solution is clearly impossible, and so the plus sign must be taken.</p>
+</div>
+<div data-bbox="141 248 717 266" data-label="Text">
+<p>Thus we have the following solution of the equations of motion:</p>
+</div>
+<div data-bbox="376 272 887 291" data-label="Equation-Block">
+<math display="block">u = \text{constant} \times e^{i(kx - \omega t)} e^{\kappa z}, \quad (24.2)</math>
+</div>
+<div data-bbox="119 291 177 307" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="411 305 887 326" data-label="Equation-Block">
+<math display="block">\kappa = \sqrt{(k^2 - \omega^2/c^2)}. \quad (24.3)</math>
+</div>
+<div data-bbox="119 332 887 385" data-label="Text">
+<p>It corresponds to a wave which is exponentially damped towards the interior of the medium, i.e. is propagated only near the surface. The quantity <math>\kappa</math> determines the rapidity of the damping.</p>
+</div>
+<div data-bbox="119 385 887 521" data-label="Text">
+<p>The true displacement vector <math>\mathbf{u}</math> in the wave is the sum of the vectors <math>\mathbf{u}_i</math> and <math>\mathbf{u}_r</math>, the components of each of which satisfy the equation (24.1) with <math>c = c_i</math> for <math>\mathbf{u}_i</math> and <math>c_r</math> for <math>\mathbf{u}_r</math>. For volume waves in an infinite medium, the two parts are independently propagated waves. For surface waves, however, this division into two independent parts is not possible, on account of the boundary conditions. The displacement vector <math>\mathbf{u}</math> must be a definite linear combination of the vectors <math>\mathbf{u}_i</math> and <math>\mathbf{u}_r</math>. It should also be mentioned that these latter vectors have no longer the simple significance of the displacement components parallel and perpendicular to the direction of propagation.</p>
+</div>
+<div data-bbox="119 520 887 607" data-label="Text">
+<p>To determine the linear combination of the vectors <math>\mathbf{u}_i</math> and <math>\mathbf{u}_r</math> which gives the true displacement <math>\mathbf{u}</math>, we must use the conditions at the boundary of the body. These give a relation between the wave vector <math>\mathbf{k}</math> and the frequency <math>\omega</math>, and therefore the velocity of propagation of the wave. At the free surface we must have <math>\sigma_{ik} n_k = 0</math>. Since the normal vector <math>\mathbf{n}</math> is parallel to the <math>z</math>-axis, it follows that <math>\sigma_{xz} = \sigma_{yz} = \sigma_{zz} = 0</math>, whence</p>
+</div>
+<div data-bbox="264 613 887 633" data-label="Equation-Block">
+<math display="block">u_{xz} = 0, \quad u_{yz} = 0, \quad \sigma(u_{xx} + u_{yy}) + (1 - \sigma)u_{zz} = 0. \quad (24.4)</math>
+</div>
+<div data-bbox="119 640 887 675" data-label="Text">
+<p>Since all quantities are independent of the coordinate <math>y</math>, the second of these conditions gives</p>
+</div>
+<div data-bbox="337 674 666 712" data-label="Equation-Block">
+<math display="block">u_{yz} = \frac{1}{2} \left( \frac{\partial u_y}{\partial z} + \frac{\partial u_z}{\partial y} \right) = \frac{1}{2} \partial u_y / \partial z = 0.</math>
+</div>
+<div data-bbox="119 720 399 737" data-label="Text">
+<p>Using (24.2), we therefore have</p>
+</div>
+<div data-bbox="470 729 887 747" data-label="Equation-Block">
+<math display="block">u_y = 0. \quad (24.5)</math>
+</div>
+<div data-bbox="119 754 887 789" data-label="Text">
+<p>Thus the displacement vector <math>\mathbf{u}</math> in a surface wave is in a plane through the direction of propagation perpendicular to the surface.</p>
+</div>
+<div data-bbox="141 788 863 807" data-label="Text">
+<p>The transverse part <math>\mathbf{u}_r</math> of the wave must satisfy the condition (22.8) <math>\text{div } \mathbf{u}_r = 0</math>, or</p>
+</div>
+<div data-bbox="428 812 575 847" data-label="Equation-Block">
+<math display="block">\frac{\partial u_{tx}}{\partial x} + \frac{\partial u_{tz}}{\partial z} = 0.</math>
+</div>
+<div data-bbox="119 851 887 888" data-label="Text">
+<p>The dependence of <math>u_{tx}</math> and <math>u_{tz}</math> on <math>x</math> and <math>z</math> is determined by the factor <math>e^{ikx + \kappa t}</math>, where <math>\kappa_r</math> is given by the expression (24.3) with <math>c = c_r</math>, i.e.</p>
+</div>
+<div data-bbox="409 892 593 913" data-label="Equation-Block">
+<math display="block">\kappa = \sqrt{(k^2 - \omega^2/c_r^2)}.</math>
+</div>

@@ -1,0 +1,52 @@
+% Source PDF 111
+\section{Elastic deformations in the presence of a dislocation}
+
+ELASTIC deformations in a crystal may arise not only by the action of external forces on it but also because of internal structural defects present in the crystal. The principal type of defect that influences the mechanical properties of crystals is called a \emph{dislocation}. The study of the properties of dislocations on the atomic or microscopic scale is not, of course, within the scope of this book; we shall here consider only purely macroscopic aspects of the phenomenon as it affects elasticity theory. For a better understanding of the physical significance of the relations obtained, however, we shall first give two simple examples to show what is the nature of dislocation defects as regards the structure of the crystal lattice.
+
+Let us imagine that an ``extra'' half-plane is put into a crystal lattice of which a cross-section is shown in Fig.~22; in this diagram, the added half-plane is the upper half of the $yz$-plane. The edge of this half-plane (the $z$-axis, at right angles to the plane of the diagram) is then called an \emph{edge dislocation}. In the immediate neighbourhood of the dislocation the crystal lattice is greatly distorted, but even at a distance of a few lattice periods the crystal planes fit together in an almost regular manner. The deformation nevertheless exists even far from the dislocation. It is clearly seen on going round a closed circuit of lattice points in the $xy$-plane, with the origin within the circuit: if the displacement of each point from its position in the ideal lattice is denoted by the vector $\mathbf{u}$, the total increment of this vector around the circuit will not be zero, but equals one lattice period in the $x$-direction.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig22}
+  \caption{}\label{fig:22}
+\end{figure}
+
+Another type of dislocation may be visualized as the result of ``cutting'' the lattice along a half-plane and then shifting the parts of the lattice on either side of the cut in opposite directions to a distance of one lattice period parallel to the edge of the cut (then called a\fn{This chapter was written jointly with A. M. Kosevich.}
+
+% Source PDF 112
+screw dislocation). Such a dislocation converts the lattice planes into a helicoidal surface, like a spiral staircase without the steps. In a complete circuit round the dislocation line (the axis of the helicoidal surface) the lattice point displacement vector increment is one lattice period along that axis. Figure 23 shows a diagram of such a cut.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig23}
+  \caption{}\label{fig:23}
+\end{figure}
+
+Macroscopically, a dislocation deformation of a crystal regarded as a continuous medium has the following general property; after a passage round any closed contour $L$ which encloses the dislocation line $D$, the elastic displacement vector $\mathbf{u}$ receives a certain finite increment $\mathbf{b}$ which is equal to one of the lattice vectors in magnitude and direction; the constant vector $\mathbf{b}$ is called the \emph{Burgers vector} of the dislocation concerned. This property may be expressed as
+\[\oint_L d\mathbf{u}_i = \oint_L \frac{\partial u_i}{\partial x_k} dx_k = -b_i,\tag{27.1}\]
+where the direction in which the contour is traversed and the chosen direction of the tangent vector $\tau$ to the dislocation line are assumed to be related by the corkscrew rule (Fig.~24). The dislocation line itself is a line of singularities of the deformation field.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig24}
+  \caption{}\label{fig:24}
+\end{figure}
+
+The simple cases of edge and screw dislocations mentioned above correspond to straight lines $D$ with $\tau \perp \mathbf{b}$ and $\tau \parallel \mathbf{b}$. We may also note that in the representation given by Fig.~22 edge dislocations with opposite directions of $\mathbf{b}$ differ in that the ``extra'' crystal half-plane lies above or below the $xy$-plane; such dislocations are said to have opposite \emph{signs}.
+
+In the general case, the dislocation is a curve, along which the angle between $\tau$ and $\mathbf{b}$ varies. The Burgers vector $\mathbf{b}$ itself is always constant along the dislocation line. It is also
+
+% Source PDF 113
+evident that this line cannot simply terminate within the crystal (see the next-but-one footnote): it must either reach the surface of the crystal at both ends or (as usually happens in actual cases) form a closed loop.
+
+The condition (27.1) thus signifies that in the presence of a dislocation the displacement vector is not a single-valued function of the coordinates, but receives a certain increment in a passage round the dislocation line. Physically, of course, there is no ambiguity: the increment $b$ denotes an additional displacement of the lattice points equal to a lattice vector, and this does not affect the lattice itself.
+
+In the subsequent discussion it is convenient to use the notation
+\[w_{ik} = \partial u_k / \partial x_i,\tag{27.2}\]
+so that the condition (27.1) becomes
+\[\oint_L w_{ik} dx_i = -b_k.\tag{27.3}\]
+The (unsymmetrical) tensor $w_{ik}$ is called the \emph{distortion tensor}. Its symmetrical part gives the ordinary strain tensor:
+\[u_{ik} = \frac{1}{2} (w_{ik} + w_{ki}).\tag{27.4}\]
+According to the foregoing discussion the tensors $w_{ik}$ and $u_{ik}$, and therefore the stress tensor $\sigma_{ik}$, are single-valued functions of the coordinates, unlike the function $u(r)$.
+
+The condition (27.3) may also be written in a differential form. To do so, we transform the integral round the contour $L$ into one over a surface $S_L$ spanning this contour:\fn{The transformation is made, according to Stokes' theorem, by replacing $dx_m$ by the operator $df_i e_{ilm} \partial / \partial x_l$, where $e_{ilm}$ is the antisymmetric unit tensor. It should be recalled also that any expression have the form $e_{ilm} a_i b_l$ is the $m$ component of the vector product $a \times b$. If the dislocation line ended at some point within the body, the surface $S_L$ could be chosen so as to enclose that point and thus nowhere intersect the line $D$. The integral (27.5) would then be zero, contrary to the condition stated.}
+\[\oint_L w_{mk} dx_m = \int_{S_L} e_{ilm} \frac{\partial w_{mk}}{\partial x_l} df_i.\tag{27.5}\]
+Since the tensor $e_{ilm}$ is antisymmetrical in the suffixes $l$ and $m$, and the tensor $\partial w_{mk} / \partial x_l = \partial^2 u_k / \partial x_l \partial x_m$ is symmetrical in them, the integrand is identically zero everywhere except where the line $D$ meets the surface $S_L$; on the dislocation line itself, which is a line of singularities, the representation of the $w_{mk}$ as the derivatives (27.2) is no longer meaningful.† At these points, the $w_{ik}$ are to be determined by means of the appropriate delta function so that the integral (27.5) has the required value $-b_k$. Let $\xi$ be a two-dimensional position vector from a given point on the dislocation axis, in a plane perpendicular to $\tau$. The element of area in this plane is expressed in terms of the element $df$ of the surface $S_L$ as $\tau \cdot df$. From this definition of the two-dimensional delta function $\delta(\xi)$,
+\[\int \delta(\xi) \tau \cdot df = \tau_i \int_{S_L} \delta(\xi) df_i = 1.\]

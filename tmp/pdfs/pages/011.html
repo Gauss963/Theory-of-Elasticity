@@ -1,0 +1,45 @@
+<div data-bbox="119 67 136 83" data-label="Page-Header">8</div>
+<div data-bbox="395 66 603 83" data-label="Page-Header">Fundamental Equations</div>
+<div data-bbox="859 66 887 83" data-label="Page-Header">§3</div>
+<div data-bbox="120 92 887 160" data-label="Text">
+<p>By considering an infinite medium which is not deformed at infinity, we make the surface of integration in the first integral tend to infinity; then <math>\sigma_{ik} = 0</math> on the surface, and the integral is zero. The second integral can, by virtue of the symmetry of the tensor <math>\sigma_{ik}</math>, be written</p>
+</div>
+<div data-bbox="344 158 684 289" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int \delta R \, dV &amp;= -\frac{1}{2} \int \sigma_{ik} \left( \frac{\partial \delta u_i}{\partial x_k} + \frac{\partial \delta u_k}{\partial x_i} \right) dV \\ &amp;= -\frac{1}{2} \int \sigma_{ik} \delta \left( \frac{\partial u_i}{\partial x_k} + \frac{\partial u_k}{\partial x_i} \right) dV \\ &amp;= - \int \sigma_{ik} \delta u_{ik} dV. \end{aligned}</math>
+</div>
+<div data-bbox="121 297 240 313" data-label="Text">
+<p>Thus we find</p>
+</div>
+<div data-bbox="392 307 889 325" data-label="Equation-Block">
+<math display="block">\delta R = -\sigma_{ik} \delta u_{ik}. \quad (3.1)</math>
+</div>
+<div data-bbox="122 332 790 351" data-label="Text">
+<p>This formula gives the work <math>\delta R</math> in terms of the change in the strain tensor.</p>
+</div>
+<div data-bbox="121 350 890 470" data-label="Text">
+<p>If the deformation of the body is fairly small, it returns to its original undeformed state when the external forces causing the deformation cease to act. Such deformations are said to be <i>elastic</i>. For large deformations, the removal of the external forces does not result in the total disappearance of the deformation; a <i>residual deformation</i> remains, so that the state of the body is not that which existed before the forces were applied. Such deformations are said to be <i>plastic</i>. In what follows (except in Chapter IV) we shall consider only elastic deformations.</p>
+</div>
+<div data-bbox="121 470 890 539" data-label="Text">
+<p>We shall also suppose that the process of deformation occurs so slowly that thermodynamic equilibrium is established in the body at every instant, in accordance with the external conditions. This assumption is almost always justified in practice. The process will then be thermodynamically reversible.</p>
+</div>
+<div data-bbox="121 538 890 590" data-label="Text">
+<p>In what follows we shall take all such thermodynamic quantities as the entropy <math>S</math>, the internal energy <math>\mathcal{E}</math>, etc., relative to unit volume of the body, and not relative to unit mass as in fluid mechanics, and denote them by the corresponding capital letters.</p>
+</div>
+<div data-bbox="121 589 890 708" data-label="Text">
+<p>The following remark should be made here. Strictly speaking, the unit volumes before and after the deformation should be distinguished, since they in general contain different amounts of matter. We shall always (except in Chapter VI) relate the thermodynamic quantities to unit volume of the undeformed body, i.e. to the amount of matter therein, which may occupy a different volume after the deformation. Accordingly, the total energy of the body, for example, is obtained by integrating <math>\mathcal{E}</math> over the volume of the undeformed body.</p>
+</div>
+<div data-bbox="121 707 892 776" data-label="Text">
+<p>An infinitesimal change <math>d\mathcal{E}</math> in the internal energy is equal to the difference between the heat acquired by the unit volume considered and the work <math>dR</math> done by the internal stresses. The amount of heat is, for a reversible process, <math>TdS</math>, where <math>T</math> is the temperature. Thus <math>d\mathcal{E} = TdS - dR</math>; with <math>dR</math> given by (3.1), we obtain</p>
+</div>
+<div data-bbox="412 783 892 802" data-label="Equation-Block">
+<math display="block">d\mathcal{E} = TdS + \sigma_{ik} du_{ik}. \quad (3.2)</math>
+</div>
+<div data-bbox="125 809 746 827" data-label="Text">
+<p>This is the fundamental thermodynamic relation for deformed bodies.</p>
+</div>
+<div data-bbox="125 825 892 910" data-label="Text">
+<p>In hydrostatic compression, the stress tensor is <math>\sigma_{ik} = -p\delta_{ik}</math> (2.6). Then <math>\sigma_{ik} du_{ik} = -p\delta_{ik} du_{ik} = -p du_{ii}</math>. We have seen, however (cf. (1.6)), that the sum <math>u_{ii}</math> is the relative volume change due to the deformation. If we consider unit volume, therefore, <math>u_{ii}</math> is simply the change in that volume, and <math>du_{ii}</math> is the volume element <math>dV</math>. The thermodynamic relation then takes its usual form</p>
+</div>
+<div data-bbox="428 909 892 927" data-label="Equation-Block">
+<math display="block">d\mathcal{E} = TdS - pdV. \quad (3.2a)</math>
+</div>

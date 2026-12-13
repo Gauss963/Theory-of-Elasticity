@@ -1,0 +1,54 @@
+<div data-bbox="124 67 160 84" data-label="Page-Header">§30</div>
+<div data-bbox="335 67 674 85" data-label="Page-Header">Distribution of interacting dislocations</div>
+<div data-bbox="853 67 894 84" data-label="Page-Header">125</div>
+<div data-bbox="120 93 894 127" data-label="Text">
+<p>Let <math>\Omega(z)</math> denote a function defined throughout the complex <math>z</math>-plane (cut from <math>a_1</math> to <math>a_2</math>) as the integral</p>
+</div>
+<div data-bbox="420 128 894 187" data-label="Equation-Block">
+<math display="block">\Omega(z) = \int_{a_1}^{a_2} \frac{\rho(\xi) d\xi}{\xi - z}. \quad (30.3)</math>
+</div>
+<div data-bbox="120 192 894 246" data-label="Text">
+<p>Let <math>\Omega^+(x)</math> and <math>\Omega^-(x)</math> denote the limiting values <math>\Omega(z)</math> on the upper and lower edges of the cut. They are equal to similar integrals along the segment <math>(a_1, a_2)</math> with an indentation in the form of an infinitesimal semicircle below or above the point <math>z = x</math> respectively, i.e.</p>
+</div>
+<div data-bbox="368 254 894 311" data-label="Equation-Block">
+<math display="block">\Omega^\pm(x) = P \int_{a_1}^{a_2} \frac{\rho(\xi) d\xi}{\xi - x} \pm i\pi\rho(x). \quad (30.4)</math>
+</div>
+<div data-bbox="120 317 894 352" data-label="Text">
+<p>If <math>\rho(\xi)</math> satisfies equation (30.2), the principal value of the integral is <math>\omega(x)</math>, and we therefore have</p>
+</div>
+<div data-bbox="395 352 894 370" data-label="Equation-Block">
+<math display="block">\Omega^+(x) + \Omega^-(x) = 2\omega(x), \quad (30.5)</math>
+</div>
+<div data-bbox="395 377 894 395" data-label="Equation-Block">
+<math display="block">\Omega^+(x) - \Omega^-(x) = 2i\pi\rho(x). \quad (30.6)</math>
+</div>
+<div data-bbox="120 403 894 490" data-label="Text">
+<p>Thus the problem of solving equation (30.2) is equivalent to that of finding an analytic function <math>\Omega(z)</math> with the property (30.5); <math>\rho(x)</math> is then given by (30.6). The physical conditions of the problem in question also require that <math>\Omega(\infty) = 0</math>; this follows because far from the dislocations (<math>x \rightarrow \pm \infty</math>) the stresses <math>\sigma_{xy}</math> must be zero (by the definition (30.3), <math>\sigma_{xy}(x) = -D\Omega(x)</math> outside the segment <math>(a_1, a_2)</math>).</p>
+</div>
+<div data-bbox="120 489 894 574" data-label="Text">
+<p>Let us first consider the case where there are no external stresses (<math>p(x) \equiv 0</math>), and the dislocations are constrained by some obstacles (lattice defects) at the ends of the segment <math>(a_1, a_2)</math>. When <math>\omega(x) = 0</math> we have from (30.5) <math>\Omega^+(x) = -\Omega^-(x)</math>, i.e. the function <math>\Omega(z)</math> must change sign in a passage round each of the points <math>a_1, a_2</math>. This condition is satisfied by any function of the form</p>
+</div>
+<div data-bbox="376 573 894 609" data-label="Equation-Block">
+<math display="block">\Omega(z) = \frac{P(z)}{\sqrt{[(a_2 - z)(z - a_1)]}}, \quad (30.7)</math>
+</div>
+<div data-bbox="120 617 894 653" data-label="Text">
+<p>where <math>P(z)</math> is a polynomial. The condition <math>\Omega(\infty) = 0</math> means that we must take <math>P(z) = 1</math> (apart from a constant coefficient), so that</p>
+</div>
+<div data-bbox="376 662 894 698" data-label="Equation-Block">
+<math display="block">\Omega(z) = \frac{1}{\sqrt{[(a_2 - z)(z - a_1)]}}. \quad (30.8)</math>
+</div>
+<div data-bbox="120 706 894 740" data-label="Text">
+<p>The required function <math>\rho(x)</math> will, according to (30.6), have the same form. The coefficient is determined from the condition</p>
+</div>
+<div data-bbox="437 741 894 799" data-label="Equation-Block">
+<math display="block">\int_{a_1}^{a_2} \rho(\xi) d\xi = B, \quad (30.9)</math>
+</div>
+<div data-bbox="120 807 842 825" data-label="Text">
+<p>where <math>B</math> is the sum of the Burgers vectors of all the dislocations, and so we have</p>
+</div>
+<div data-bbox="367 833 894 870" data-label="Equation-Block">
+<math display="block">\rho(x) = \frac{B}{\pi\sqrt{[(a_2 - x)(x - a_1)]}}. \quad (30.10)</math>
+</div>
+<div data-bbox="120 877 894 912" data-label="Text">
+<p>We see that the dislocations pile up towards the obstacles at the ends of the segment, with density inversely proportional to the square root of the distance from the obstacle. The</p>
+</div>

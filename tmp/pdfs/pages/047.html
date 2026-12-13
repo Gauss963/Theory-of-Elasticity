@@ -1,0 +1,51 @@
+<div data-bbox="120 66 147 81" data-label="Page-Header">44</div>
+<div data-bbox="344 65 660 83" data-label="Page-Header">The Equilibrium of Rods and Plates</div>
+<div data-bbox="848 66 887 83" data-label="Page-Header">§12</div>
+<div data-bbox="120 91 887 175" data-label="Text">
+<p>virtue of the conditions (12.8). Since <math>\zeta</math> and <math>\partial\zeta/\partial n</math> are zero everywhere on the edge of the plate, their tangential derivatives of all orders are zero also. Using this and converting the derivatives with respect to <math>x</math> and <math>y</math> in (12.6) and (12.7) into those in the directions of <math>\mathbf{n}</math> and <math>\mathbf{l}</math>, we obtain the following simple expressions for the reaction force <math>F</math> and the reaction moment <math>M</math>:</p>
+</div>
+<div data-bbox="379 184 887 222" data-label="Equation-Block">
+<math display="block">F = -D \left[ \frac{\partial^3 \zeta}{\partial n^3} + \frac{d\theta}{dl} \frac{\partial^2 \zeta}{\partial n^2} \right], \quad (12.9)</math>
+</div>
+<div data-bbox="444 242 887 278" data-label="Equation-Block">
+<math display="block">M = D \frac{\partial^2 \zeta}{\partial n^2}. \quad (12.10)</math>
+</div>
+<div data-bbox="118 286 887 458" data-label="Text">
+<p>Another important case is that where the plate is supported (Fig. 4b), i.e. the edge rests on a fixed support, but is not clamped to it. In this case there is again no vertical displacement at the edge of the plate (i.e. on the line where it rests on the support), but its direction can vary. Accordingly, we have in (12.3) <math>\delta\zeta = 0</math> in the contour integral, but <math>\partial\delta\zeta/\partial n \neq 0</math>. Hence only the condition (12.7) remains valid, and not (12.6). The expression on the left of (12.6) gives as before the reaction force at the points where the plate is supported; the moment of this force is zero in equilibrium. The boundary condition (12.7) can be simplified by converting to the derivatives in the direction of <math>\mathbf{n}</math> and <math>\mathbf{l}</math> and using the fact that, since <math>\zeta = 0</math> everywhere on the edge, the derivatives <math>\partial\zeta/\partial l</math> and <math>\partial^2\zeta/\partial l^2</math> are also zero. We then have the boundary conditions in the form</p>
+</div>
+<div data-bbox="371 473 887 509" data-label="Equation-Block">
+<math display="block">\zeta = 0, \quad \frac{\partial^2 \zeta}{\partial n^2} + \sigma \frac{d\theta}{dl} \frac{\partial \zeta}{\partial n} = 0. \quad (12.11)</math>
+</div>
+<div data-bbox="451 550 550 564" data-label="Section-Header">
+<h3>PROBLEMS</h3>
+</div>
+<div data-bbox="118 568 884 596" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the deflection of a circular plate (with radius <math>R</math>) with clamped edges, placed horizontally in a gravitational field.</p>
+</div>
+<div data-bbox="118 600 884 694" data-label="Text">
+<p><b>SOLUTION.</b> We take polar coordinates, with the origin at the centre of the plate. The force on unit area of the surface of the plate is <math>P = \rho g</math>. Equation (12.5) becomes <math>\Delta^2 \zeta = 64\beta</math>, where <math>\beta = 3\rho g(1 - \sigma^2)/16h^2E</math>; positive values of <math>\zeta</math> correspond to displacements downward. Since <math>\zeta</math> is a function of <math>r</math> only, we can put <math>\Delta = r^{-1} d(rd/dr)/dr</math>. The general integral is <math>\zeta = \beta r^4 + ar^2 + b + cr^2 \log(r/R) + d \log(r/R)</math>. In the case in question we must put <math>d = 0</math>, since <math>\log(r/R)</math> becomes infinite at <math>r = 0</math>, and <math>c = 0</math>, since this term gives a singularity in <math>\Delta\zeta</math> at <math>r = 0</math> (corresponding to a force applied at the centre of the plate; see Problem 3). The constants <math>a</math> and <math>b</math> are determined from the boundary conditions <math>\zeta = 0</math>, <math>d\zeta/dr = 0</math> for <math>r = R</math>. The result is <math>\zeta = \beta(R^2 - r^2)^2</math>.</p>
+</div>
+<div data-bbox="134 701 668 718" data-label="Text">
+<p><b>PROBLEM 2.</b> The same as Problem 1, but for a plate with supported edges.</p>
+</div>
+<div data-bbox="134 721 613 737" data-label="Text">
+<p><b>SOLUTION.</b> The boundary conditions (12.11) for a circular plate are</p>
+</div>
+<div data-bbox="401 741 594 774" data-label="Equation-Block">
+<math display="block">\zeta = 0, \quad \frac{d^2 \zeta}{dr^2} + \frac{\sigma d\zeta}{r dr} = 0.</math>
+</div>
+<div data-bbox="118 778 554 795" data-label="Text">
+<p>The solution is similar to that of Problem 1, and the result is</p>
+</div>
+<div data-bbox="383 799 613 832" data-label="Equation-Block">
+<math display="block">\zeta = \beta(R^2 - r^2) \left( \frac{5 + \sigma}{1 + \sigma} R^2 - r^2 \right).</math>
+</div>
+<div data-bbox="116 843 883 868" data-label="Text">
+<p><b>PROBLEM 3.</b> Determine the deflection of a circular plate with clamped edges when a force <math>f</math> is applied to its centre.</p>
+</div>
+<div data-bbox="133 874 698 891" data-label="Text">
+<p><b>SOLUTION.</b> We have <math>\Delta^2 \zeta = 0</math> everywhere except at the origin. Integration gives</p>
+</div>
+<div data-bbox="402 893 591 909" data-label="Equation-Block">
+<math display="block">\zeta = ar^2 + b + cr^2 \log(r/R),</math>
+</div>

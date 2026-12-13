@@ -1,0 +1,197 @@
+% Source PDF 147
+\chapter{Mechanics of Liquid Crystals\fn{This chapter was written jointly with L. P. Pitaevskii.}}
+
+\section{Static deformations of nematics}
+
+LIQUID crystals are, macroscopically, anisotropic fluids. The mechanics of these substances has features characteristic of ordinary liquids and of elastic media, and is in this respect intermediate between fluid mechanics and elasticity theory.
+
+There are various types of liquid crystals. The \emph{nematic liquid crystals} or \emph{nematics} are substances which in the undeformed state are both macroscopically and microscopically homogeneous; the anisotropy of the medium is due only to the anisotropic spatial orientation of the molecules (see \emph{SP 1}, \S{}\S{} 139, 140). The great majority of known nematics belong to the simplest type, in which the anisotropy is fully defined by specifying at each point in the medium a unit vector $\mathbf{n}$ along one particular direction; $\mathbf{n}$ is called the \emph{director}. The quantities $\mathbf{n}$ and $-\mathbf{n}$ are physically equivalent, and so only a particular axis is distinguished, the two opposite directions along it being equivalent. The properties of these nematics in each volume element are invariant under inversion (a change in sign of all three coordinates).\fn{Nematics not invariant under inversion are unstable with respect to a deformation which converts them into cholesterics; see \emph{SP 1}, \S{}140, and \S{}44 below.} Only this type of nematic liquid crystals will be discussed here.
+
+The state of a nematic substance is thus described by specifying at each point, together with the usual quantities for a liquid (density $\rho$, pressure $p$ and velocity $v$), the director $\mathbf{n}$. All these appear as unknown functions of coordinates and time, in the equation of motion of a nematic.
+
+In equilibrium, a nematic at rest under no external forces (which includes forces exerted by the boundary walls) is homogeneous, with $\mathbf{n}$ constant throughout its volume. In a deformed nematic, the direction of $\mathbf{n}$ varies slowly in space, the word "slowly" being taken in the sense usual in macroscopic theory: the characteristic dimensions of the deformation are much greater than molecular dimensions, so that the derivatives $\partial n_i/\partial x_k$ are to be regarded as small quantities.
+
+In this chapter, it will be more convenient to relate all thermodynamic quantities to unit volume of the deformed body, not of the undeformed body as in previous chapters. Then the free energy density $F$ of a nematic substance is made up of the free energy $F_0(\rho, T)$ of the undeformed nematic and the deformation energy $F_d$. The latter is given by an expression quadratic in the derivatives of $\mathbf{n}$, its general form being
+\[\begin{aligned} F_d &= F - F_0 \\
+&= \frac{1}{2} K_1 (\text{div } \mathbf{n})^2 + \frac{1}{2} K_2 (\mathbf{n} \cdot \text{curl } \mathbf{n})^2 + \frac{1}{2} K_3 (\mathbf{n} \times \text{curl } \mathbf{n})^2; \end{aligned}\tag{37.1}\]
+see \emph{SP 1}, \S{}140. For the unit vector $\mathbf{n}(\mathbf{r})$, since $\nabla \mathbf{n}^2 \equiv 0$,
+
+% Source PDF 148
+\[\mathbf{n} \times \curl  \mathbf{n} = -(\mathbf{n} \cdot \nabla) \mathbf{n},\tag{37.2}\]
+and so the last term in (37.1) can be written in the equivalent form $\frac{1}{2} K_3 [(\mathbf{n} \cdot \nabla) \mathbf{n}]^2$.
+
+The energy (37.1) in nematic mechanics has a role similar to the elastic energy of a deformed solid, and its presence gives this mechanics some of the features of elasticity theory.\fn{Deformation of a liquid crystal causes in general dielectric polarization of it and accordingly the presence of an electric field (the \emph{piezoelectric} or \emph{flexoelectric effect}; see ECM, \S{}17). This effect is usually weak, and its influence on the mechanical properties of the substance will here be neglected. We shall also ignore the influence of an external magnetic field on the properties of liquid crystals; because of the anisotropy of the magnetic (in practice diamagnetic) susceptibility of the nematic, a magnetic field has an orientin}
+
+The three quadratic combinations of derivatives in (37.1) are independent; each can be different from zero when the other two are not. The condition for the undeformed state to be stable is therefore that all three coefficients $K_1$, $K_2$, $K_3$ (functions of density and temperature) be positive. We call these the \emph{elastic moduli} or \emph{Frank's moduli} of the nematic.
+
+Deformations in which only one of the quantities div $\mathbf{n}$, $\mathbf{n} \cdot \curl  \mathbf{n}$ and $\mathbf{n} \times \curl  \mathbf{n}$ is not zero are called respectively \emph{splays}, \emph{twists} and \emph{bends}. In general, of course, the deformation of a nematic includes all three kinds simultaneously. To illustrate their nature, some simple examples will be given. Let a nematic medium occupy the space between two coaxial cylindrical surfaces; $r$, $\phi$, $z$ be cylindrical polar coordinates with the $z$-axis along the axis of the cylinders. If the director $\mathbf{n}$ is radial at every point in the medium ($n_r = 1$, $n_\phi = n_z = 0$), the deformation is a splay ($\text{div } \mathbf{n} = 1/r$). If it is everywhere along a circle whose centre is on the $z$-axis ($n_\phi = 1$, $n_r = n_z = 0$), we have a pure bend ($\text{curl}_z \mathbf{n} = 1/r$). If the director changes across a plane parallel slab of nematic at right angles to the $z$-axis according to $n_x = \cos \phi(z)$, $n_y = \sin \phi(z)$, $n_z = 0$, we have a pure twist ($\mathbf{n} \cdot \curl  \mathbf{n} = -\phi'(z)$).
+
+The walls which form the boundary of the volume occupied by a liquid crystal, and the free surface, tend to orient the medium, as will be discussed more fully below. Hence the mere presence of a boundary causes in general a deformation of a liquid crystal at rest. The question arises of finding the equations which describe this deformation, that is, which determine the equilibrium distribution $\mathbf{n}(\mathbf{r})$ for given boundary conditions (J. L. Ericksen 1966).
+
+To do so, we start from the general thermodynamic condition of equilibrium: a minimum of the total free energy $\int F dV$, which is a functional of $\mathbf{n}(\mathbf{r})$. Since $\mathbf{n}$ is a unit vector, this functional is to be minimized with the auxiliary condition $\mathbf{n}^2 = 1$. With the familiar method of undetermined Lagrange multipliers, we must equate to zero the variation
+\[\delta \int \{F - \frac{1}{2} \lambda(\mathbf{r}) \mathbf{n}^2\} dV,\tag{37.3}\]
+where $\lambda(\mathbf{r})$ is an arbitrary function.
+
+The integrand depends on the functions $n_i(\mathbf{r})$ and on their derivatives. We have†
+\[\begin{aligned} \delta \int F dV &= \int \left\{ \frac{\partial F}{\partial n_i} \delta n_i + \frac{\partial F}{\partial (\partial_k n_i)} \partial_k \delta n_i \right\} dV \\
+&= \int \left\{ \frac{\partial F}{\partial n_i} - \partial_k \frac{\partial F}{\partial (\partial_k n_i)} \right\} \delta n_i dV + \oint \frac{\partial F}{\partial (\partial_k n_i)} \delta n_i df_k. \end{aligned}\tag{37.4}\]
+
+% Source PDF 149
+The second term, an integral over the surface of the body, is important only in determining the boundary conditions. Putting at present $\delta \mathbf{n} = 0$ at the boundaries, we thus find as the variation of the total free energy
+\[\delta \int F \, dV = - \int \mathbf{H} \cdot \delta \mathbf{n} \, dV,\tag{37.5}\]
+where $\mathbf{H}$ is a vector whose components are
+\[H_i = \partial_k \Pi_{ki} - \partial F / \partial n_i, \quad \Pi_{ki} = \partial F / \partial (\partial_k n_i).\tag{37.6}\]
+This $\mathbf{H}$ acts as a field which tends to ``straighten out'' the direction of $\mathbf{n}$ throughout the liquid crystal, and is called the \emph{molecular field}.
+
+Equation (37.3) becomes
+\[\int (\mathbf{H} + \lambda \mathbf{n}) \cdot \delta \mathbf{n} \, dV = 0,\]
+from which, since the variation $\delta \mathbf{n}$ is arbitrary, we find the equilibrium equation $\mathbf{H} = -\lambda \mathbf{n}$. Hence $\lambda = -\mathbf{H} \cdot \mathbf{n}$, so that the longitudinal component of this equation is satisfied by choosing $\lambda$. The equilibrium equation thus reduces in practice to the condition that $\mathbf{H}$ and $\mathbf{n}$ be collinear at every point in the medium; the longitudinal component of $\mathbf{H}$ has no physical significance. The equilibrium condition may therefore be written as
+\[\mathbf{h} \equiv \mathbf{H} - \mathbf{n} (\mathbf{n} \cdot \mathbf{H}) = 0,\tag{37.7}\]
+with a vector $\mathbf{h}$ which is such that $\mathbf{n} \cdot \mathbf{h} = 0$.
+
+An explicit expression can be found for the molecular field corresponding to the free energy (37.1). To differentiate with respect to $\partial_k n_i$, we note that
+\[\text{div } \mathbf{n} = \partial_i n_i, \quad \text{curl}_l \mathbf{n} = e_{lki} \partial_k n_i\]
+(where $e_{iki}$ is the antisymmetric unit tensor), and so
+\[\frac{\partial \text{div } \mathbf{n}}{\partial (\partial_k n_i)} = \delta_{ik}, \quad \frac{\partial}{\partial (\partial_k n_i)} \text{curl}_l \mathbf{n} = e_{lki}.\]
+The resulting expression for the tensor $\Pi_{ki}$ is
+\[\Pi_{ki} = K_1 \delta_{ik} \text{div } \mathbf{n} + K_2 (\mathbf{n} \cdot \text{curl } \mathbf{n}) n_l e_{lki} + K_3 [(\mathbf{n} \times \text{curl } \mathbf{n}) \times \mathbf{n}]_l e_{lki}.\tag{37.8}\]
+The further differentiation in accordance with the definition (37.6) yields the following fairly complicated formula for the molecular field:
+\[\mathbf{H} = \nabla (K_1 \text{div } \mathbf{n}) - \{K_2 (\mathbf{n} \cdot \text{curl } \mathbf{n}) \text{curl } \mathbf{n} + \text{curl} [K_2 (\mathbf{n} \cdot \text{curl } \mathbf{n}) \mathbf{n}]\} + K_3 [(\mathbf{n} \times \text{curl } \mathbf{n}) \times \text{curl } \mathbf{n}] + \text{curl} [K_3 \mathbf{n} \times (\mathbf{n} \times \text{curl } \mathbf{n})].\tag{37.9}\]
+The boundary conditions on the equations of equilibrium cannot be derived in a general form: they depend not only on the elastic energy (37.1) but also on the specific form of interaction between the liquid and the boundary wall. This surface energy would have to be included in the free energy which is minimized in order to obtain the equilibrium conditions. In practice, the surface forces are usually so great as to determine the direction of $\mathbf{n}$ at the boundary regardless of the type of deformation within the sample. If the solid boundary surface is anisotropic, this direction is entirely definite or is one of the few such directions. If it is isotropic, however, including the case of a free surface, only the angle
+
+% Source PDF 150
+between $\mathbf{n}$ and the normal to the surface is specified. If this angle is zero, the direction of $\mathbf{n}$ is definite, along the normal to the surface. If the angle is not zero, the possible directions form a conical surface with a definite vertex angle.
+
+In the latter case, an additional boundary condition has to be imposed. This is determined by the requirement that the surface integral in (37.4) be zero for variations $\delta\mathbf{n}$ that are rotations of $\mathbf{n}$ about the normal at each point on the surface without change in the angle to the normal (that is, variations which do not affect the surface energy). Such variations have the form $\delta\mathbf{n} = \mathbf{v} \times \mathbf{n} \delta\phi$, where $\mathbf{v}$ is a unit vector along the normal, and $\delta\phi$ is the angle of rotation, which is arbitrary (at each point on the surface). Writing the surface element as $d\mathbf{f} = \mathbf{v} df$, we find
+\[\oint \Pi_{ki} e_{imn} n_n v_m v_k \delta\phi df = 0,\]
+from which, since $\delta\phi$ is arbitrary, we get the boundary condition
+\[\Pi_{ki} e_{imn} n_n v_m v_k = 0,\tag{37.10}\]
+or, if the z-axis is along $\mathbf{v}$,
+\[\Pi_{zx} n_y - \Pi_{zy} n_x = 0.\tag{37.11}\]
+Lastly, the following comment may be made regarding the elastic moduli occurring in (37.1). Since they are defined as coefficients in the free energy, they determine the isothermal deformations of the body. It is easy to see, however, that the same coefficients in nematics determine the adiabatic deformations also. We have seen in \S{}6 that for a solid the difference between the isothermal and adiabatic moduli results from a term in the free energy that is linear in the strain tensor. A term linear in the derivatives $\partial_k n_i$ might play a similar role for nematics. Such a term would have to be a scalar and also invariant under a change in the sign of $\mathbf{n}$. It is evident that no such term can be constructed: the product $\mathbf{n} \cdot \curl  \mathbf{n}$ is a pseudoscalar, and the only true scalar is $div \mathbf{n}$, which changes sign with $\mathbf{n}$. For this reason, the isothermal and adiabatic moduli of a nematic are the same, just as for the shear modulus of an isotropic solid (\S{}6). These arguments can also be expressed in a slightly different manner. In the absence of a linear term, the quadratic elastic energy (37.1) is a first "small correction" to the thermodynamic quantities for an undeformed body. The theorem of small increments (SP 1, \S{}15) shows that, when expressed in terms of the corresponding thermodynamic variables (temperature or entropy), this correction is the same for the free energy and the internal energy.
+
+\section{Straight disclinations in nematics}
+
+The equilibrium state of a nematic substance with given boundary conditions does not necessarily have at all points a continuous distribution $\mathbf{n}(\mathbf{r})$ with a definite direction of the vector $\mathbf{n}$ everywhere. In the mechanics of nematics, it is necessary to consider also deformations where $\mathbf{n}(\mathbf{r})$ may have singular points or lines at which the direction of $\mathbf{n}$ is not definite. The linear singularities are called \emph{disclinations}.
+
+The necessary occurrence of disclinations may be illustrated by means of simple examples. Let us consider a nematic in a long cylindrical vessel, the boundary conditions requiring $\mathbf{n}$ to be perpendicular to the surface of the vessel. It is reasonable to expect that in equilibrium the vector $\mathbf{n}$ at each point lies radially in the cross-section of the cylinder (Fig.~29a); the direction of $\mathbf{n}$ is then obviously indeterminate on the cylinder axis, which is
+
+% Source PDF 151
+\begin{figure}[htbp]
+  \centering\input{figures/fig29}
+  \caption{}\label{fig:29}
+\end{figure}
+
+therefore a disclination. If, on the other hand, the boundary conditions require $\mathbf{n}$ to be parallel to the vessel wall and in the cross-section plane, we get a distribution in which the vectors $\mathbf{n}$ are everywhere along concentric circles in the cross-section planes, with the centre on the cylinder axis (Fig.~29b); here again, the direction of $\mathbf{n}$ on the axis is indeterminate.
+
+These are two simple cases of straight disclinations. Let us now take the general problem of the possible distributions $\mathbf{n}(\mathbf{r})$ in straight disclinations in an infinite nematic medium. The distribution $\mathbf{n}(\mathbf{r})$ in such a disclination is evidently independent of the coordinate along its length, and we need therefore consider the distribution only in planes perpendicular to the disclination axis. We shall suppose that $\mathbf{n}$ itself is everywhere in such a plane. Thus we have a two-dimensional problem in the mechanics of nematics. Some general properties of the solution can be derived from general arguments without looking at any specific equilibrium equations.
+
+We use cylindrical polar coordinates $r, \phi, z$, with the $z$-axis along the disclination axis. As already noted, the distribution $\mathbf{n}(\mathbf{r})$ is independent of $z$. It also cannot depend on $r$, since in the problem as formulated (a disclination in an infinite medium) there are no parameters having the dimensions of length from which a dimensionless function of $r$, such as $\mathbf{n}(\mathbf{r})$ is, could be constructed. The required distribution therefore depends only on the angle variable: $\mathbf{n} = \mathbf{n}(\phi)$.
+
+Let $\psi$ be the angle between $\mathbf{n}$ and the position vector in the plane $z = \text{constant}$ through a given point (Fig.~30); the components of the two-dimensional (in this plane) vector $\mathbf{n}$ are
+\[n_r = \cos \psi, \quad n_\phi = \sin \psi.\]
+\begin{figure}[htbp]
+  \centering\input{figures/fig30}
+  \caption{}\label{fig:30}
+\end{figure}
+
+The polar angle $\phi$ is measured from some chosen polar axis in the plane. We shall use also the angle $\vartheta$ between $\mathbf{n}$ and the polar axis; evidently $\vartheta = \phi + \psi$.
+
+The required solution is given by the function $\psi(\phi)$. It must satisfy the condition of physical uniqueness: when $\phi$ changes by $2\pi$ (that is, in a passage round the origin), $\mathbf{n}$ must
+
+% Source PDF 152
+be unchanged apart from sign (a change of sign is permissible, since the directions $\mathbf{n}$ and $-\mathbf{n}$ are physically equivalent). This means that we must have
+\[\vartheta(\phi + 2\pi) = \vartheta(\phi) + 2\pi n,\]
+where $n$ is a positive or negative integer or half-integer; $n = 0$ corresponds to the "undeformed" state $\mathbf{n} = \text{constant}$. Hence $\psi(\phi) = \vartheta - \phi$ is such that
+\[\psi(\phi + 2\pi) = 2\pi(n - 1) + \psi(\phi).\tag{38.1}\]
+The number $n$ is called the \emph{Frank index} of the disclination.
+
+The equation of equilibrium (to be written out below) determines the derivative $d\psi/d\phi$:
+\[d\psi/d\phi = 1/f(\psi);\tag{38.2}\]
+the right-hand side does not contain the independent variable $\phi$, because the equation must be invariant under any rotation of the whole nematic system about the $z$-axis (i.e.~a transformation $\phi \rightarrow \phi + \phi_0$). The function $f(\psi)$ is periodic, with period $\pi$, since the values $\psi$ and $\psi + \pi$ are physically identical. Hence
+\[\phi = \int_0^\psi f(x) dx,\tag{38.3}\]
+the constant of integration being chosen so that $\psi = 0$ when $\phi = 0$. Substitution in (38.1) gives
+\[\bar{f} \equiv \frac{1}{\pi} \int_0^\pi f(x) dx = \frac{1}{n-1},\tag{38.4}\]
+if $n \neq 1$; the bar denotes averaging over the period of the function.
+
+From this, we can draw an important conclusion as to the symmetry of the disclination: when the whole picture is rotated through $\phi_0 = 2\pi/2(n-1)$ about the $z$-axis, the angle $\psi$ changes by $\pi$, the distribution thus remaining unchanged: when the periodicity of $f(\psi)$ is taken into account, this transformation gives the identity
+\[\phi + \frac{\pi}{n-1} = \int_0^{\psi+\pi} f(x) dx = \int_0^\psi f(x) dx + \int_0^{\psi+\pi} f(x) dx = \phi + \bar{f}\pi.\]
+Thus, simply from the condition of uniqueness, the $z$-axis is necessarily a symmetry axis $C_m$ whose order is
+\[m = 2|n-1|, \quad n \neq 1.\tag{38.5}\]
+The "streamlines" of the director are such that at each point the element of length $dl$ ($dl_r = dr$, $dl_\phi = r d\phi$) is parallel to $\mathbf{n}$. The differential equation of these lines is
+\[dl_\phi/dl_r = n_\phi/n_r,\]
+or
+\[d\phi/d \log r = \tan \psi.\tag{38.6}\]
+From this we see, in particular, that the streamlines include some that are straight, with $\psi = p\pi$ and $p$ an integer. These are $2|n-1|$ radii
+\[\phi = \frac{\pi}{|n-1|} p \equiv \phi_p, \quad \psi = p\pi, \quad p = 0, 1, 2, \dots, m-1.\tag{38.7}\]
+
+% Source PDF 153
+The cross-section plane of the disclination is divided by these radii into $m$ equal sectors.
+
+Let us now go on to the specific solution for a nematic whose deformation energy is given by (37.1).\fn{This problem was solved by C. W. Oseen (1933) and F. C. Frank (1958) for the particular case of a nematic with $K_1 = K_3$. The general solution given below is due to I. E. Dzyaloshinskii (1970).}
+
+For a two-dimensional distribution,
+\[\text{div } \mathbf{n} = \frac{1}{r} \frac{dn_\phi}{d\phi} + \frac{n_r}{r} = \frac{1}{r} \cos \psi \cdot (1 + \psi'),\]
+\[\text{curl}_z \mathbf{n} = -\frac{1}{r} \frac{dn_\phi}{d\phi} + \frac{n_\phi}{r} = \frac{1}{r} \sin \psi \cdot (1 + \psi'),\]
+\[\mathbf{n} \cdot \text{curl } \mathbf{n} = 0,\]
+with $\psi' \equiv d\psi/d\phi$. In the free energy only the $K_1$ and $K_3$ terms remain:†
+\[\int F_d r dr d\phi = \frac{1}{2} (K_1 + K_3) \int (1 - \alpha \cos 2\psi) (1 + \psi'^2) d\phi dr/r,\]
+\[\alpha = (K_3 - K_1)/(K_3 + K_1).\]
+The integral with respect to $r$ is logarithmically divergent. In actual problems it is cut off above at some distance $R$ that is of the order of the dimensions of the sample, and below at distances of the order of the molecular dimensions $a$, where the macroscopic theory ceases to be valid. To determine the required solution at distances $a \ll r \ll R$, we can take the factor
+\[L = \int dr/r \cong \log(R/a)\]
+to be a constant simply, so that the equilibrium distribution $\psi(\phi)$ is found by minimizing the functional
+\[\int_0^{2\pi} (1 - \alpha \cos 2\psi) (1 + \psi'^2) d\phi = \text{minimum}.\tag{38.8}\]
+Euler's equation for this variational problem is
+\[(1 - \alpha \cos 2\psi) \psi'' = \alpha \sin 2\psi (1 - \psi'^2).\tag{38.9}\]
+This has, first of all, the two obvious solutions
+\[\psi = 0\tag{38.10}\]
+and
+\[\psi = \frac{1}{2}\pi.\tag{38.11}\]
+These are axially symmetrical solutions corresponding to Figs. 29a and 29b respectively. \S{} They are single-valued; that is, the Frank index for these disclinations is $n = 1$ (cf.~(38.1)).\fn{The integrand does not include the total derivative $(1 - \alpha \cos 2\psi) 2\psi' = (2\psi - \alpha \sin 2\psi)$; this does not affect the formulation of the variational problem. We shall here derive the equation of equilibrium afresh, without reverting to the general equations (37.7), (37.8), which would in practice call for a more laborious calculation. \S{} In the "degenerate" case $K_1 = K_3$, $\alpha = 0$, there are solutions with $\psi = \text{any constant}$.}
+
+% Source PDF 154
+To find solutions with $n \neq 1$, we note that (38.9) has a first integral\fn{If the integrand in (38.8) is regarded as the Lagrangian of a one-dimensional mechanical system (with $\psi$ as the generalized coordinate and $\phi$ as the time), then (38.12) is the energy integral.}
+\[(1 - \alpha \cos 2\psi) (\psi'^2 - 1) = \text{constant} \equiv \frac{1}{q^2} - 1.\tag{38.12}\]
+From this, the solution has the form (38.3), with
+\[f(x) = q \left[ \frac{1 - \alpha \cos 2\psi}{1 - \alpha q^2 \cos 2\psi} \right]^{\frac{1}{2}}.\tag{38.13}\]
+The constant $q$ is found from the condition (38.4):
+\[(n-1) q \int_0^\pi \left[ \frac{1 - \alpha \cos 2\psi}{1 - \alpha q^2 \cos 2\psi} \right]^{\frac{1}{2}} d\psi = \pi;\tag{38.14}\]
+here, we must have $|\alpha|q^2 < 1$. These formulae give the required solution. The solution is unique for each $n$; since the left-hand side of (38.14) increases monotonically with $q$, the equation is satisfied by only one value of $q$. Since $f(x)$ is even, $\phi(\psi)$ is odd. The plane $\phi = 0$ is therefore a plane of symmetry for the distribution; since there is a symmetry axis $C_m$, there are consequently another $m-1$ planes of symmetry passing through the $z$-axis. Lastly, $z = 0$ is evidently a plane of symmetry. Thus a disclination with index $n$ has the full symmetry of the point group $D_{mn}$.
+
+When $n = 2$, it is obvious from (38.14) that $q = 1$, and the corresponding solution is simply
+\[\psi = \phi = \frac{1}{2} 9.\tag{38.15}\]
+To determine the qualitative nature of the solutions found, let us examine the behaviour of the streamlines near the radii $\phi = \phi_p$ (38.7). On these radii, $\psi = p\pi$, and near them $\psi \cong p\pi$; the function (38.13) becomes a constant:
+\[\frac{d\phi}{d\psi} = f(\psi) \cong q \left( \frac{1 - \alpha}{1 - \alpha q^2} \right)^{\frac{1}{2}} \equiv \lambda.\tag{38.16}\]
+Hence
+\[\psi - \pi p \cong (\phi - \phi_p)/\lambda.\]
+The differential equation of the streamlines is
+\[\frac{d \log r}{d\phi} = \cot \psi \cong \frac{1}{\psi - \psi_p} \cong \frac{\lambda}{\phi - \phi_p},\]
+from which we find the streamlines near the radius:
+\[r = \text{constant} \times |\phi - \phi_p|^\lambda.\tag{38.17}\]
+With Cartesian coordinates and the $x$-axis along the radius, we have near the latter $r \cong x$, $\phi - \phi_p \cong y/x$; the streamline equation becomes
+\[y = \text{constant} \times x^{1+1/\lambda}.\tag{38.18}\]
+
+% Source PDF 155
+Various cases have now to be considered. When $n \geq \frac{3}{2}$, $n - 1 > 0$, and from (38.14) $q > 0$, so that $\lambda > 0$. In this case, the streamlines start from the origin and the radius is a tangent to them.
+
+When $n = \frac{1}{2}$, $q < 0$, and so $\lambda < 0$. A numerical analysis of (38.14) shows that $q^2 > 1$ and therefore $|\lambda| > 1$. From (38.18), $y$ increases with $x$. The region near the origin cannot be dealt with in this way, since according to (38.17), when $\lambda < 0$, small values of $\phi - \phi_p$ correspond to large $r$.
+
+Lastly, when $n < 0$, $-1 < \lambda < 0$, and from (38.18) $y \rightarrow 0$ as $x \rightarrow \infty$; the streamlines approach the radii asymptotically.
+
+Figure 31 shows schematically the streamlines for disclinations with $n = \frac{3}{2}, \frac{1}{2}$ and $-\frac{1}{2}$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig31}
+  \caption{}\label{fig:31}
+\end{figure}
+
+\section{Non-singular axially symmetrical solution of the equilibrium equations for a nematic}
+
+The axially symmetrical deformations (38.10), (38.11) (Fig.~29) are disclinations with Frank index $n = 1$ and are exact solutions of the equations of equilibrium for a nematic medium with specified boundary conditions at the walls of the container. They are not, however, the only solutions of such problems. They are unique only as two-dimensional solutions. If we abandon the hypothesis that the vectors $\mathbf{n}$ are everywhere in planes transverse to the axis of the vessel, other solutions are possible which do not have a singularity on the axis. For example, if the boundary conditions are such that $\mathbf{n}$ must be perpendicular to the wall, the director streamlines in such a singularity-free solution are in meridional planes as shown in Fig.~32. At the wall, they leave at right angles, then bend towards the axis $r = 0$, on which $\mathbf{n}$ therefore has a quite definite direction. Moreover, we shall see that the absence of singularities from such a solution makes it thermodynamically more favourable (the total elastic free energy is less) than one with a singularity on the axis (P. E. Cladis and M. Kléman 1972). Let us now proceed to construct this solution.
+
+We shall seek a solution that is axially symmetrical and uniform along the $z$-axis in cylindrical polar coordinates:
+\[n_r = \cos \chi(r), \quad n_\phi = 0, \quad n_z = \sin \chi(r);\tag{39.1}\]
+the angle $\chi$ is as shown in Fig.~32. The boundary condition at the wall is
+\[\chi = 0 \quad \text{for } r = R\tag{39.2}\]
+where $R$ is the radius of the cylindrical vessel, and on the axis we impose the condition
+\[\chi = \frac{1}{2}\pi \quad \text{for } r = 0,\tag{39.3}\]

@@ -1,0 +1,11 @@
+\begin{tikzpicture}[>=Latex,thick,line join=round,line cap=round,font=\small]
+\draw (5,0)--(0,0)--(25:3.5) coordinate (p);
+\draw[angle arc] (1.15,0) arc (0:25:1.15);
+\node[AngleInk] at (12:1.46) {$\phi$};
+\begin{scope}[shift={(p)}]
+  \draw[direction] (0,0)--(55:1.95) node[above left=2pt] {$\vect n$};
+  \draw[construction] (2,0)--(0,0)--(25:2);
+  \draw[angle arc] (.82,0) arc (0:55:.82) (25:1.48) arc (25:55:1.48);
+  \node[AngleInk] at (13:1.13) {$\vartheta$};\node[AngleInk] at (40:1.79) {$\psi$};
+\end{scope}
+\end{tikzpicture}

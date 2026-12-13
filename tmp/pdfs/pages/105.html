@@ -1,0 +1,91 @@
+<div data-bbox="118 65 154 81" data-label="Page-Header">102</div>
+<div data-bbox="435 65 561 81" data-label="Page-Header">Elastic Waves</div>
+<div data-bbox="842 65 880 83" data-label="Page-Header">§25</div>
+<div data-bbox="450 94 549 107" data-label="Section-Header">PROBLEMS</div>
+<div data-bbox="118 112 881 139" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the characteristic frequencies of longitudinal vibrations of a rod with length <math>l</math>, with one end fixed and the other free.</p>
+</div>
+<div data-bbox="118 144 881 172" data-label="Text">
+<p><b>SOLUTION.</b> At the fixed end (<math>z = 0</math>) we must have <math>u_x = 0</math>, and at the free end (<math>z = l</math>) <math>\sigma_{xx} = Eu_{xx} = 0</math>, i.e. <math>\partial u_x / \partial z = 0</math>. We seek a solution of equation (25.1) in the form</p>
+</div>
+<div data-bbox="402 177 596 191" data-label="Equation-Block">
+<math display="block">u_x = A \cos(\omega t + \alpha) \sin kz,</math>
+</div>
+<div data-bbox="118 194 881 212" data-label="Text">
+<p>where <math>k = \omega \sqrt{(\rho/E)}</math>. From the condition at <math>z = l</math> we have <math>\cos kl = 0</math>, whence the characteristic frequencies are</p>
+</div>
+<div data-bbox="402 214 596 230" data-label="Equation-Block">
+<math display="block">\omega = \sqrt{(E/\rho)(2n+1)\pi/2l},</math>
+</div>
+<div data-bbox="118 234 261 249" data-label="Text">
+<p><math>n</math> being any integer.</p>
+</div>
+<div data-bbox="135 259 744 274" data-label="Text">
+<p><b>PROBLEM 2.</b> The same as Problem 1, but for a rod with both ends free or both fixed.</p>
+</div>
+<div data-bbox="135 277 453 294" data-label="Text">
+<p><b>SOLUTION.</b> In either case <math>\omega = \sqrt{(E/\rho)n\pi/l}</math>.</p>
+</div>
+<div data-bbox="135 304 780 319" data-label="Text">
+<p><b>PROBLEM 3.</b> Determine the characteristic frequencies of vibration of a string with length <math>l</math>.</p>
+</div>
+<div data-bbox="135 323 498 338" data-label="Text">
+<p><b>SOLUTION.</b> The equation of motion of the string is</p>
+</div>
+<div data-bbox="426 342 572 372" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 X}{\partial z^2} - \frac{\rho S}{T} \frac{\partial^2 X}{\partial t^2} = 0;</math>
+</div>
+<div data-bbox="118 379 883 408" data-label="Text">
+<p>of the equilibrium equation (20.17). The boundary conditions are that <math>X = 0</math> for <math>z = 0</math> and <math>l</math>. The characteristic frequencies are <math>\omega = \sqrt{(\rho S/T)n\pi/l}</math>.</p>
+</div>
+<div data-bbox="135 423 883 438" data-label="Text">
+<p><b>PROBLEM 4.</b> Determine the characteristic transverse vibrations of a rod (with length <math>l</math>) with clamped ends.</p>
+</div>
+<div data-bbox="135 448 688 464" data-label="Text">
+<p><b>SOLUTION.</b> Equation (25.10), on substituting <math>X = X_0(z) \cos(\omega t + \alpha)</math>, becomes</p>
+</div>
+<div data-bbox="430 467 570 482" data-label="Equation-Block">
+<math display="block">d^4 X_0 / dz^4 = \kappa^4 X_0,</math>
+</div>
+<div data-bbox="118 486 563 502" data-label="Text">
+<p>where <math>\kappa^4 = \omega^2 \rho S / EI_y</math>. The general integral of this equation is</p>
+</div>
+<div data-bbox="327 506 674 521" data-label="Equation-Block">
+<math display="block">X_0 = A \cos \kappa z + B \sin \kappa z + C \cosh \kappa z + D \sinh \kappa z.</math>
+</div>
+<div data-bbox="118 525 883 552" data-label="Text">
+<p>The constants <math>A</math>, <math>B</math>, <math>C</math> and <math>D</math> are determined from the boundary conditions that <math>X = dX/dz = 0</math> for <math>z = 0</math> and <math>l</math>. The result is</p>
+</div>
+<div data-bbox="338 552 660 585" data-label="Equation-Block">
+<math display="block">\begin{aligned} X_0 &amp;= A \{ (\sin \kappa l - \sinh \kappa l) (\cos \kappa z - \cosh \kappa z) - \\ &amp;\quad - (\cos \kappa l - \cosh \kappa l) (\sin \kappa z - \sinh \kappa z) \}, \end{aligned}</math>
+</div>
+<div data-bbox="118 589 883 617" data-label="Text">
+<p>and the equation <math>\cos \kappa l \cosh \kappa l = 1</math>, the roots of which give the characteristic frequencies. The smallest characteristic frequency is</p>
+</div>
+<div data-bbox="430 620 572 652" data-label="Equation-Block">
+<math display="block">\omega_{\min} = \frac{22.4}{l^2} \sqrt{\frac{EI_y}{\rho S}}.</math>
+</div>
+<div data-bbox="135 668 656 684" data-label="Text">
+<p><b>PROBLEM 5.</b> The same as Problem 4, but for a rod with supported ends.</p>
+</div>
+<div data-bbox="118 687 880 716" data-label="Text">
+<p><b>SOLUTION.</b> In the same way as in Problem 4, we obtain <math>X_0 = A \sin \kappa z</math>, and the frequencies are given by <math>\sin \kappa l = 0</math>, i.e. <math>\kappa = n\pi/l</math> (<math>n = 1, 2, \dots</math>). The smallest frequency is</p>
+</div>
+<div data-bbox="430 719 572 750" data-label="Equation-Block">
+<math display="block">\omega_{\min} = \frac{9.87}{l^2} \sqrt{\frac{EI_y}{\rho S}}.</math>
+</div>
+<div data-bbox="135 767 799 783" data-label="Text">
+<p><b>PROBLEM 6.</b> The same as Problem 4, but for a rod with one end clamped and the other free.</p>
+</div>
+<div data-bbox="135 786 432 801" data-label="Text">
+<p><b>SOLUTION.</b> We have for the displacement</p>
+</div>
+<div data-bbox="345 806 669 840" data-label="Equation-Block">
+<math display="block">\begin{aligned} X_0 &amp;= A \{ (\cos \kappa l + \cosh \kappa l) (\cos \kappa z - \cosh \kappa z) + \\ &amp;\quad + (\sin \kappa l - \sinh \kappa l) (\sin \kappa z - \sinh \kappa z) \} \end{aligned}</math>
+</div>
+<div data-bbox="118 844 883 871" data-label="Text">
+<p>(the clamped end being at <math>z = 0</math> and the free end at <math>z = l</math>), and for the characteristic frequencies the equation <math>\cos \kappa l \cosh \kappa l + 1 = 0</math>. The smallest frequency is</p>
+</div>
+<div data-bbox="430 874 572 905" data-label="Equation-Block">
+<math display="block">\omega_{\min} = \frac{3.52}{l^2} \sqrt{\frac{EI_y}{\rho S}}.</math>
+</div>

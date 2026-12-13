@@ -1,0 +1,65 @@
+<div data-bbox="119 67 155 84" data-label="Page-Header">§43</div>
+<div data-bbox="304 66 699 84" data-label="Page-Header">Propagation of small oscillations in nematics</div>
+<div data-bbox="849 66 889 83" data-label="Page-Header">167</div>
+<div data-bbox="119 93 889 160" data-label="Text">
+<p>In turn, it follows that in such oscillations the fluid may be regarded as incompressible.† The continuity equation then reduces to <math>\text{div } \mathbf{v} = 0</math> or, for a plane wave, <math>\mathbf{k} \cdot \mathbf{v} = 0</math>. The oscillations considered are therefore transverse shear oscillations relative to the velocity oscillations.</p>
+</div>
+<div data-bbox="119 162 890 212" data-label="Text">
+<p>To investigate these various oscillations, we linearize the equations of motion, putting <math>\mathbf{n} = \mathbf{n}_0 + \delta\mathbf{n}</math>, <math>p = p_0 + \delta p</math>. In the first approximation, the molecular field is linear in the derivatives of <math>\mathbf{n}</math>, and therefore linear in <math>\delta\mathbf{n}</math>:</p>
+</div>
+<div data-bbox="137 222 890 240" data-label="Equation-Block">
+<math display="block">\mathbf{H} = K_1 \nabla \text{div } \delta\mathbf{n} - K_2 \text{curl} [\mathbf{n}_0 (\mathbf{n}_0 \cdot \text{curl } \delta\mathbf{n})] + K_3 \text{curl} [\mathbf{n}_0 \times (\mathbf{n}_0 \times \text{curl } \delta\mathbf{n})]. \quad (43.4)</math>
+</div>
+<div data-bbox="119 248 890 316" data-label="Text">
+<p>The first term in the “reactive” part of the stress tensor (41.16) is quadratic in <math>\delta\mathbf{n}</math> and is therefore to be omitted. We have also to omit the quadratic terms which arise in taking the tensor divergence <math>\partial_k \sigma_{ik}^{(r)}</math> in (41.7) and <math>(\mathbf{v} \cdot \nabla) \mathbf{v}</math> on the left-hand side. This equation thus becomes</p>
+</div>
+<div data-bbox="184 313 890 333" data-label="Equation-Block">
+<math display="block">\rho \partial v_i / \partial t = -\partial_i \delta p + \frac{1}{2} (n_{0i} \partial_k h_k - n_{0k} \partial_k h_i) - \frac{1}{2} \lambda (n_{0i} \partial_k h_k + n_{0k} \partial_k h_i) + \partial_k \sigma_{ik}. \quad (43.5)</math>
+</div>
+<div data-bbox="119 341 890 375" data-label="Text">
+<p>In (41.3), it is sufficient to replace <math>\mathbf{n}</math> by <math>\mathbf{n}_0</math> in the first two terms on the right and omit <math>(\mathbf{v} \cdot \nabla) \delta\mathbf{n}</math> on the left:</p>
+</div>
+<div data-bbox="300 375 890 393" data-label="Equation-Block">
+<math display="block">\partial \delta n_i / \partial t = \Omega_{ki} n_{0k} + \lambda (\delta_{ii} - n_{0i} n_{0l}) n_{0k} v_{kl} + h_i / \gamma. \quad (43.6)</math>
+</div>
+<div data-bbox="119 400 890 486" data-label="Text">
+<p>Because <math>\mathbf{n}_0 \cdot \delta\mathbf{n} = 0</math> and <math>\mathbf{v} \cdot \mathbf{k} = 0</math>, the vectors <math>\delta\mathbf{n}</math> and <math>\mathbf{v}</math> have only two independent components each. The equations (43.5) and (43.6) thus form a set of four linear equations. They define four oscillation modes, in each of which the velocity and the director undergo coupled oscillations. Usually, however, the situation is considerably simplified by the fact that the dimensionless ratio</p>
+</div>
+<div data-bbox="451 477 890 495" data-label="Equation-Block">
+<math display="block">\mu = K\rho/\eta^2 \quad (43.7)</math>
+</div>
+<div data-bbox="119 502 890 571" data-label="Text">
+<p>is small, <math>\sim 10^{-2} - 10^{-4}</math>; here <math>K</math> and <math>\eta</math> denote the order of magnitude of the elastic moduli of the nematic and its viscosity coefficients, <math>\eta_1, \bar{\eta}_2, \eta_3, \gamma</math>. It will be shown below that we can then distinguish two substantially different types of oscillation, for each of which (43.5) and (43.6) allow certain simplifications.</p>
+</div>
+<div data-bbox="141 571 675 588" data-label="Text">
+<p>In one type, the frequency is related to the wave number by</p>
+</div>
+<div data-bbox="445 596 890 613" data-label="Equation-Block">
+<math display="block">i\omega \sim \eta k^2 / \rho, \quad (43.8)</math>
+</div>
+<div data-bbox="119 621 890 673" data-label="Text">
+<p>which is similar to (43.2); for a reason to be explained below, these are called <i>fast shear</i> oscillations. In both equations (43.5) and (43.6), we can then neglect all terms containing <math>\mathbf{h}</math>: it is seen from (43.8) that</p>
+</div>
+<div data-bbox="413 666 594 683" data-label="Equation-Block">
+<math display="block">\delta n \sim kv/\omega \sim \rho v / \eta k,</math>
+</div>
+<div data-bbox="119 683 377 699" data-label="Text">
+<p>and so the molecular field is</p>
+</div>
+<div data-bbox="396 693 611 711" data-label="Equation-Block">
+<math display="block">h \sim K k^2 \delta n \sim \rho v k K / \eta.</math>
+</div>
+<div data-bbox="119 719 892 770" data-label="Text">
+<p>Using these estimates, we can readily verify that the terms in <math>\mathbf{h}</math> in the equations are small in comparison with those in <math>v_{ik}</math>, their ratio being <math>\sim \mu</math>. The equations of fast shear oscillations thus reduce to</p>
+</div>
+<div data-bbox="398 762 890 779" data-label="Equation-Block">
+<math display="block">\rho \partial v_i / \partial t = \partial_k \sigma_{ik}' - \partial_i \delta p, \quad (43.9)</math>
+</div>
+<div data-bbox="329 783 890 802" data-label="Equation-Block">
+<math display="block">\partial \delta n_i / \partial t = \Omega_{ki} n_{0k} + \lambda (\delta_{ii} - n_{0i} n_{0l}) n_{0k} v_{kl}. \quad (43.10)</math>
+</div>
+<div data-bbox="119 807 892 858" data-label="Text">
+<p>The first equation does not involve <math>\delta\mathbf{n}</math>, and determines the velocity oscillations and the dispersion relation, after which the second equation immediately gives the accompanying oscillations of the director (see Problem 2).</p>
+</div>
+<div data-bbox="119 871 892 925" data-label="Footnote">
+<p>† It may be recalled (see FM, §10) that a fluid in non-steady motion may be regarded as incompressible if <math>v \ll c</math> and <math>\tau \gg l/c</math>, where <math>\tau</math> and <math>l</math> are the times and distances over which the velocity cha

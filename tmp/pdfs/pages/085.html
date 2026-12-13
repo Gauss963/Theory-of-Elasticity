@@ -1,0 +1,72 @@
+<div data-bbox="120 69 147 85" data-label="Page-Header">82</div>
+<div data-bbox="342 67 659 85" data-label="Page-Header">The Equilibrium of Rods and Plates</div>
+<div data-bbox="848 66 887 83" data-label="Page-Header">§20</div>
+<div data-bbox="120 95 887 123" data-label="Text">
+<p>For small <math>k</math> this gives the result obtained in Problem 2 (b). For large <math>k</math> it becomes <math>\zeta = fz/2T</math>, i.e., in accordance with equations (20.17), a flexible wire under a force <math>f</math> takes the form of two straight pieces intersecting at <math>z = \frac{1}{2}l</math>.</p>
+</div>
+<div data-bbox="120 120 883 149" data-label="Text">
+<p>If the force <math>T</math> is due to the stretching of the rod by the transverse force, it must be determined by formula (20.16). Substituting the above result, we obtain the equation</p>
+</div>
+<div data-bbox="344 151 657 184" data-label="Equation-Block">
+<math display="block">\frac{1}{k^6} \left[ \frac{3}{2} + \frac{1}{2} \tanh^2 \frac{1}{2} kl - \frac{3}{kl} \tanh \frac{1}{2} kl \right] = \frac{8E^2 I^3}{f^2 S},</math>
+</div>
+<div data-bbox="120 188 460 203" data-label="Text">
+<p>which determines <math>T</math> as an implicit function of <math>f</math>.</p>
+</div>
+<div data-bbox="120 214 888 254" data-label="Text">
+<p><b>PROBLEM 7.</b> A circular rod with infinite length lies in an elastic substance, i.e. when it is bent a force <math>K = -\alpha\zeta</math> proportional to the deflection acts on it. Determine the shape of the rod when a concentrated force <math>f</math> acts on it.</p>
+</div>
+<div data-bbox="120 258 889 312" data-label="Text">
+<p><b>SOLUTION.</b> We take the origin at the point where the force <math>f</math> is applied. The equation <math>EI\zeta^{(iv)} = -\alpha\zeta</math> holds everywhere except at <math>z = 0</math>. The solution must satisfy the condition <math>\zeta = 0</math> at <math>z = \pm \infty</math>, and at <math>z = 0</math> <math>\zeta'</math> and <math>\zeta''</math> must be continuous; the difference between the shearing forces <math>F = -EI\zeta''</math> for <math>z \rightarrow 0</math> and <math>z \rightarrow 0</math> must be <math>f</math>. The required solution is</p>
+</div>
+<div data-bbox="310 310 694 341" data-label="Equation-Block">
+<math display="block">\zeta = \frac{f}{8\beta^3 EI} e^{-\beta|z|} [\cos \beta|z| + \sin \beta|z|], \quad \beta = \left( \frac{\alpha}{4EI} \right)^{1/4}.</math>
+</div>
+<div data-bbox="120 352 886 381" data-label="Text">
+<p><b>PROBLEM 8.</b> Derive the equation of equilibrium for a slightly bent thin circular rod which, in its undeformed state, is an arc of a circle and is bent in its plane by radial forces.</p>
+</div>
+<div data-bbox="120 385 889 426" data-label="Text">
+<p><b>SOLUTION.</b> Taking the origin of polar coordinates <math>r, \phi</math> at the centre of the circle, we write the equation of the deformed rod as <math>r = a + \zeta(\phi)</math>, where <math>a</math> is the radius of the arc and <math>\zeta</math> a small radial displacement. Using the expression for the radius of curvature in polar coordinates, we find as far as the first order in <math>\zeta</math></p>
+</div>
+<div data-bbox="387 429 618 460" data-label="Equation-Block">
+<math display="block">\frac{1}{R} = \frac{r^2 - rr'' + 2r'^2}{(r^2 + r'^2)^{3/2}} \cong \frac{1}{a} - \frac{\zeta + \zeta''}{a^2},</math>
+</div>
+<div data-bbox="120 466 889 482" data-label="Text">
+<p>where the prime denotes differentiation with respect to <math>\phi</math>. According to (18.11), the elastic bending energy is</p>
+</div>
+<div data-bbox="321 486 684 536" data-label="Equation-Block">
+<math display="block">F_{\text{rod}} = \frac{1}{2} EI \int_0^{\phi_0} \left( \frac{1}{R} - \frac{1}{a} \right)^2 a d\phi = \frac{EI}{2a^3} \int_0^{\phi_0} (\zeta + \zeta'')^2 d\phi,</math>
+</div>
+<div data-bbox="120 540 890 568" data-label="Text">
+<p><math>\phi_0</math> being the angle subtended by the arc at its centre. The equation of equilibrium is obtained from the variational principle</p>
+</div>
+<div data-bbox="411 566 596 614" data-label="Equation-Block">
+<math display="block">\delta F_{\text{rod}} - \int_0^{\phi_0} \delta\zeta K_r a d\phi = 0,</math>
+</div>
+<div data-bbox="120 619 697 635" data-label="Text">
+<p>where <math>K_r</math> is the external radial force per unit length, with the auxiliary condition</p>
+</div>
+<div data-bbox="461 639 550 688" data-label="Equation-Block">
+<math display="block">\int_0^{\phi_0} \zeta d\phi = 0,</math>
+</div>
+<div data-bbox="120 691 892 720" data-label="Text">
+<p>which is, in this approximation, the statement of the fact that the total length of the rod is unchanged, i.e. it undergoes no general extension. Using Lagrange's method, we put</p>
+</div>
+<div data-bbox="366 724 642 772" data-label="Equation-Block">
+<math display="block">\delta F_{\text{rod}} - \int_0^{\phi_0} a K_r \delta\zeta d\phi + a\alpha \int_0^{\phi_0} \delta\zeta d\phi = 0,</math>
+</div>
+<div data-bbox="120 776 884 793" data-label="Text">
+<p>where <math>\alpha</math> is a constant. Varying the integrand in <math>F_{\text{rod}}</math> and integrating the <math>\delta\zeta''</math> term twice by parts, we obtain</p>
+</div>
+<div data-bbox="225 795 787 826" data-label="Equation-Block">
+<math display="block">\left\{ \frac{EI}{a^3} (\zeta + 2\zeta'' + \zeta^{(iv)}) - a K_r + a\alpha \right\} \delta\zeta d\phi + \frac{EI}{a^3} [(\zeta + \zeta'')\delta\zeta'] - \frac{EI}{a^3} [(\zeta' + \zeta''')\delta\zeta] = 0.</math>
+</div>
+<div data-bbox="120 831 437 847" data-label="Text">
+<p>Hence we find the equation of equilibrium†</p>
+</div>
+<div data-bbox="386 850 892 866" data-label="Equation-Block">
+<math display="block">EI(\zeta^{(iv)} + 2\zeta'' + \zeta)/a^4 - K_r + \alpha = 0, \quad (1)</math>
+</div>
+<div data-bbox="120 883 894 912" data-label="Footnote">
+<p>† In the absence of external forces, <math>K_r = 0</math> and <math>\alpha = 0</math>; the non-zero solutions of the resulting homogeneous equation correspond to a simple rotation or translation of the whole rod.</p>
+</div>

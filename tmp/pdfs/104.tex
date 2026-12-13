@@ -1,0 +1,67 @@
+% Source PDF 104
+Hence we have the following relation between the frequency and the wave number:
+\[\omega = k^2 \sqrt{(D/\rho h)} = k^2 \sqrt{\{Eh^2/12\rho(1-\sigma^2)\}}.\tag{25.8}\]
+Thus the frequency is proportional to the square of the wave number, whereas in waves in an infinite medium it is proportional to the wave number itself.
+
+Knowing the relation between the frequency and the wave number, we can determine the velocity of propagation of the wave from the formula
+\[\mathbf{U} = \partial\omega/\partial\mathbf{k}.\]
+The derivatives of $k^2$ with respect to the components $k_x$, $k_y$ are respectively $2k_x$, $2k_y$. The velocity of propagation of the wave is therefore
+\[\mathbf{U} = \mathbf{k} \sqrt{\{Eh^2/3\rho(1-\sigma^2)\}}.\tag{25.9}\]
+It is proportional to the wave vector, and not a constant as it is for waves in a medium infinite in three dimensions.\fn{The wave number $k = 2\pi/\lambda$, where $\lambda$ is the wavelength. Hence the velocity of propagation should increase without limit as $\lambda$ tends to zero. This physically impossible result is obtained because formula (25.9) is not valid for short waves.}
+
+Similar results are obtained for bending waves in thin rods. The bending deflections of the rod are supposed small. The equations of motion are obtained by replacing $-K_x$ and $-K_y$ in the equations of equilibrium for a slightly bent rod (20.4) by the product of the acceleration $X$ or $Y$ and the mass $\rho S$ per unit length of the rod ($S$ being its cross-sectional area). Thus
+\[\rho S X = EI_y \partial^4 X / \partial z^4, \quad \rho S Y = EI_x \partial^4 Y / \partial z^4.\tag{25.10}\]
+We again seek solutions of these equations in the form
+\[X = \text{constant} \times e^{i(kz - \omega t)}, \quad Y = \text{constant} \times e^{i(kz - \omega t)}.\]
+Substituting in (25.10), we obtain the following relations between the frequency and the wave number:
+\[\omega = k^2 \sqrt{(EI_y/\rho S)}, \quad \omega = k^2 \sqrt{(EI_x/\rho S)},\tag{25.11}\]
+for vibrations in the $x$ and $y$ directions respectively. The corresponding velocities of propagation are
+\[U^{(x)} = 2k \sqrt{(EI_y/\rho S)}, \quad U^{(y)} = 2k \sqrt{(EI_x/\rho S)}.\tag{25.12}\]
+Finally, there is a particular case of vibration of rods called \emph{torsional vibration}. The corresponding equations of motion are derived by equating $C \partial \tau / \partial z$ (see \S{}18) to the time derivative of the angular momentum of the rod per unit length. This angular momentum is $\rho I \partial \phi / \partial t$, where $\partial \phi / \partial t$ is the angular velocity ($\phi$ being the angle of rotation of the cross-section considered) and $I = \int (x^2 + y^2) df$ is the moment of inertia of the cross-section about its centre of mass; for pure torsional vibration each cross-section of the rod performs rotary vibrations about its centre of mass, which remains at rest. Putting $\tau = \partial \phi / \partial z$, we obtain the equation of motion in the form
+\[C \partial^2 \phi / \partial z^2 = \rho I \partial^2 \phi / \partial t^2.\tag{25.13}\]
+Hence we see that the velocity of propagation of torsional oscillations along the rod is
+\[\sqrt{(C/\rho I)}.\tag{25.14}\]
+
+% Source PDF 105
+\problems
+
+\problem Determine the characteristic frequencies of longitudinal vibrations of a rod with length $l$, with one end fixed and the other free.
+
+\solution At the fixed end ($z = 0$) we must have $u_x = 0$, and at the free end ($z = l$) $\sigma_{xx} = Eu_{xx} = 0$, i.e.~$\partial u_x / \partial z = 0$. We seek a solution of equation (25.1) in the form
+\[u_x = A \cos(\omega t + \alpha) \sin kz,\]
+where $k = \omega \sqrt{(\rho/E)}$. From the condition at $z = l$ we have $\cos kl = 0$, whence the characteristic frequencies are
+\[\omega = \sqrt{(E/\rho)(2n+1)\pi/2l},\]
+$n$ being any integer.
+
+\problem The same as Problem 1, but for a rod with both ends free or both fixed.
+
+\solution In either case $\omega = \sqrt{(E/\rho)n\pi/l}$.
+
+\problem Determine the characteristic frequencies of vibration of a string with length $l$.
+
+\solution The equation of motion of the string is
+\[\pdd{X}{z} - \frac{\rho S}{T} \pdd{X}{t} = 0;\]
+of the equilibrium equation (20.17). The boundary conditions are that $X = 0$ for $z = 0$ and $l$. The characteristic frequencies are $\omega = \sqrt{(\rho S/T)n\pi/l}$.
+
+\problem Determine the characteristic transverse vibrations of a rod (with length $l$) with clamped ends.
+
+\solution Equation (25.10), on substituting $X = X_0(z) \cos(\omega t + \alpha)$, becomes
+\[d^4 X_0 / dz^4 = \kappa^4 X_0,\]
+where $\kappa^4 = \omega^2 \rho S / EI_y$. The general integral of this equation is
+\[X_0 = A \cos \kappa z + B \sin \kappa z + C \cosh \kappa z + D \sinh \kappa z.\]
+The constants $A$, $B$, $C$ and $D$ are determined from the boundary conditions that $X = dX/dz = 0$ for $z = 0$ and $l$. The result is
+\[\begin{aligned} X_0 &= A \{ (\sin \kappa l - \sinh \kappa l) (\cos \kappa z - \cosh \kappa z) - \\
+&\quad - (\cos \kappa l - \cosh \kappa l) (\sin \kappa z - \sinh \kappa z) \}, \end{aligned}\]
+and the equation $\cos \kappa l \cosh \kappa l = 1$, the roots of which give the characteristic frequencies. The smallest characteristic frequency is
+\[\omega_{\min} = \frac{22.4}{l^2} \sqrt{\frac{EI_y}{\rho S}}.\]
+\problem The same as Problem 4, but for a rod with supported ends.
+
+\solution In the same way as in Problem 4, we obtain $X_0 = A \sin \kappa z$, and the frequencies are given by $\sin \kappa l = 0$, i.e.~$\kappa = n\pi/l$ ($n = 1, 2, \dots$). The smallest frequency is
+\[\omega_{\min} = \frac{9.87}{l^2} \sqrt{\frac{EI_y}{\rho S}}.\]
+\problem The same as Problem 4, but for a rod with one end clamped and the other free.
+
+\solution We have for the displacement
+\[\begin{aligned} X_0 &= A \{ (\cos \kappa l + \cosh \kappa l) (\cos \kappa z - \cosh \kappa z) + \\
+&\quad + (\sin \kappa l - \sinh \kappa l) (\sin \kappa z - \sinh \kappa z) \} \end{aligned}\]
+(the clamped end being at $z = 0$ and the free end at $z = l$), and for the characteristic frequencies the equation $\cos \kappa l \cosh \kappa l + 1 = 0$. The smallest frequency is
+\[\omega_{\min} = \frac{3.52}{l^2} \sqrt{\frac{EI_y}{\rho S}}.\]
