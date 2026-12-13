@@ -100,6 +100,12 @@
 \newcommand{\ii}{\mathrm{i}}
 \newcommand{\rn}[1]{\textsc{\romannumeral #1}}
 \newcommand{\fn}[1]{\footnote{#1}}
+% Keep editorial notes distinct from the book's numbered footnotes.
+\newcommand{\ednote}[1]{%
+  \begingroup
+  \renewcommand{\thefootnote}{\ensuremath{\ast}}%
+  \footnote[0]{\emph{Transcription note.} #1}%
+  \endgroup}
 % The index retains the folios of the scanned edition.
 \newcommand{\origpage}[1]{\hypertarget{original.#1}{}}
 \DeclareMathOperator{\sgn}{sgn}

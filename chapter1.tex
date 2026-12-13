@@ -173,7 +173,7 @@ where $\phi_{ikl}$ is any tensor antisymmetrical in the first pair of suffixes. 
 
 It is, however, important in principle that the stress tensor can be reduced to a symmetrical form even if these terms are not neglected.\fn{In accordance with the general results of the microscopic theory (\emph{Fields}, \S32).} The reason is that the definition (2.1) of this tensor is not unique. Any transformation is possible that is of the form
 \[\tilde\sigma_{ik}-\sigma_{ik}=\pd{\chi_{ikl}}{x_l},\qquad\chi_{ikl}=-\chi_{ilk},\tag{2.12}\]
-where $\chi_{ikl}$ is any tensor antisymmetrical in the last pair of suffixes. Evidently, the derivatives $\partial\sigma_{ik}/\partial x_k$ and $\partial\tilde\sigma_{ik}/\partial x_k$, which determine the force $F_i$, are identically equal. If the antisymmetrical part of $\sigma_{ik}$ has the form (2.11), then an unsymmetrical $\sigma_{ik}$ can be made symmetrical by a transformation of this type. The symmetrical tensor is
+where $\chi_{ikl}$ is any tensor antisymmetrical in the last pair of suffixes. Evidently, the derivatives $\partial\sigma_{ik}/\partial x_k$ and $\partial\tilde\sigma_{ik}/\partial x_k$, which determine the force $\vect F$, are identically equal. If the antisymmetrical part of $\sigma_{ik}$ has the form (2.11), then an unsymmetrical $\sigma_{ik}$ can be made symmetrical by a transformation of this type. The symmetrical tensor is
 \[\tilde\sigma_{ik}=\tfrac12(\sigma_{ik}+\sigma_{ki})+\pd{(\phi_{ilk}+\phi_{kli})}{x_l},\tag{2.13}\]
 it is easy to see that $\tilde\sigma_{ik}-\sigma_{ik}$ has the form (2.12) with
 
@@ -189,7 +189,7 @@ Let us consider some deformed body, and suppose that the deformation is changed 
 
 % Source PDF 11
 \origpage{8}%
-By considering an infinite medium which is not deformed at infinity, we make the surface of integration in the first integral tend to infinity; then $\sigma_{ik}$ = 0 on the surface, and the integral is zero. The second integral can, by virtue of the symmetry of the tensor $\sigma_{ik}$, be written
+By considering an infinite medium which is not deformed at infinity, we make the surface of integration in the first integral tend to infinity; then $\sigma_{ik}=0$ on the surface, and the integral is zero. The second integral can, by virtue of the symmetry of the tensor $\sigma_{ik}$, be written
 
 \[\begin{aligned} \int \delta R \,\dd V &= -\frac{1}{2} \int \sigma_{ik} \left( \frac{\partial \delta u_i}{\partial x_k} + \frac{\partial \delta u_k}{\partial x_i} \right) \,\dd V \\ &= -\frac{1}{2} \int \sigma_{ik} \delta \left( \frac{\partial u_i}{\partial x_k} + \frac{\partial u_k}{\partial x_i} \right) \,\dd V \\ &= - \int \sigma_{ik} \delta u_{ik} \,\dd V. \end{aligned}\]
 
@@ -383,7 +383,7 @@ u_{zz}=\frac1E[\sigma_{zz}-\sigma(\sigma_{xx}+\sigma_{yy})],\\[3pt]
 u_{xy}=\frac{1+\sigma}E\sigma_{xy},\quad u_{xz}=\frac{1+\sigma}E\sigma_{xz},\quad u_{yz}=\frac{1+\sigma}E\sigma_{yz}.
 \end{gathered}\right\}\tag{5.14}\]
 
-Let us now consider the compression of a rod whose sides are fixed in such a way that they cannot move. The external forces which cause the compression of the rod are applied to its ends and act along its length, which we again take to be along the $z$-axis. Such a deformation is called a \emph{unilateral compression}. Since the rod is deformed only in the $z$-direction, only the component $u_{zz}$ of $u_{ik}$ is not zero. Then we have from (5.11)
+Let us now consider the compression of a rod whose sides are fixed in such a way that they cannot move. The external forces which cause the compression of the rod are applied to its ends and act along its length, which we again take to be along the $z$-axis. Such a deformation is called a \emph{unilateral compression}. Since the rod is deformed only in the $z$-direction, only the component $u_{zz}$ of $u_{ik}$ is not zero. Then we have from (5.11)\ednote{The original has $E$ in the numerator for $\sigma_{xx}=\sigma_{yy}$. Equation (5.11) gives $E\sigma$ when only $u_{zz}$ is non-zero.}
 \[
 \sigma_{xx}=\sigma_{yy}=\frac{E\sigma}{(1+\sigma)(1-2\sigma)}u_{zz},
 \qquad \sigma_{zz}=\frac{E(1-\sigma)}{(1+\sigma)(1-2\sigma)}u_{zz}.
@@ -472,7 +472,7 @@ we obtain the equations of equilibrium in the form
 \[\frac{E}{2(1+\sigma)}\pdd{u_i}{x_k}+
 \frac{E}{2(1+\sigma)(1-2\sigma)}\pdm{u_l}{x_i}{x_l}+\rho g_i=0.\tag{7.1}\]
 
-These equations can be conveniently rewritten in vector notation. The quantities $\partial^2 u_i/\partial x_k^2$ are components of the vector $\nabla^2\vect u$, and $\partial u_l/\partial x_l=\nabla\cdot\vect u$. Thus the equations of equilibrium become
+These equations can be conveniently rewritten in vector notation. The quantities $\partial^2 u_i/\partial x_k^2$ are components of the vector $\nabla^2\vect u$, and $\partial u_l/\partial x_l\equiv\nabla\cdot\vect u$. Thus the equations of equilibrium become
 \[\nabla^2\vect u+\frac{1}{1-2\sigma}\nabla(\nabla\cdot \vect u)=-\rho\vect g\,\frac{2(1+\sigma)}E.\tag{7.2}\]
 It is sometimes useful to transform this equation by using the vector identity $\nabla(\nabla\cdot \vect u)=\nabla^2\vect u+\nabla\times (\nabla\times \vect u)$. Then (7.2) becomes
 \[\nabla(\nabla\cdot \vect u)-\frac{1-2\sigma}{2(1-\sigma)}\nabla\times (\nabla\times \vect u)
@@ -769,7 +769,7 @@ where $\psi$ is again a harmonic function:
 \[\nabla^2\psi=0.\tag{8.8}\]
 Thus the problem of determining the displacement $\vect u$ reduces to that of finding the functions $g_x$, $g_y$, $f_z$, $\psi$, all of which satisfy Laplace's equation.
 
-We shall now write out the boundary conditions which must be satisfied at the free surface of the medium (the plane $z=0$). Since the unit outward normal vector $\vect n$ is in the negative $z$-direction, it follows from the general formula (2.9) that $\sigma_{iz}=-P_i$. Using for $\sigma_{ik}$ the general expression (5.11) and expressing the components of the vector $\vect u$ in terms of the auxiliary quantities $g_x$, $g_y$, $f_z$ and $\psi$, we obtain after a simple calculation the boundary conditions
+We shall now write out the boundary conditions which must be satisfied at the free surface of the medium (the plane $z=0$). Since the unit outward normal vector $\vect n$ is in the negative $z$-direction, it follows from the general formula (2.9) that $\sigma_{iz}=-P_i$. Using for $\sigma_{ik}$ the general expression (5.11) and expressing the components of the vector $\vect u$ in terms of the auxiliary quantities $g_x$, $g_y$, $f_z$ and $\psi$, we obtain after a simple calculation the boundary conditions\ednote{In the second condition of (8.9) the original prints $\partial/\partial v$. The $y$-component requires $\partial/\partial y$.}
 \[
 \left.\begin{gathered}
 \left[\pdd{g_x}z\right]_{z=0}+
@@ -852,7 +852,7 @@ Determine the deformation of an infinite elastic medium when a force $\vect F$ i
 
 % Source PDF 29
 \origpage{26}%
-\solution If we consider the deformation at distances $r$ which are large compared with the dimension of the region where the force is applied, we can suppose that the force is applied at a point. The equation of equilibrium is (cf.~(7.2))
+\solution If we consider the deformation at distances $r$ which are large compared with the dimension of the region where the force is applied, we can suppose that the force is applied at a point. The equation of equilibrium is (cf.~(7.2))\ednote{The original denominator in (1) reads $1-2\alpha$. We use $1-2\sigma$ as in (7.2).}
 \[\nabla^2\vect u+\frac1{1-2\sigma}\nabla(\nabla\cdot \vect u)=-\frac{2(1+\sigma)}E\vect F\delta(\vect r),\tag{1}\]
 where $\delta(\vect r)\equiv\delta(x)\delta(y)\delta(z)$, the origin being at the point where the force is applied. We seek the solution in the form $\vect u=\vect u_0+\vect u_1$, where $\vect u_0$ satisfies the Poisson-type equation
 \[\nabla^2\vect u_0=-\frac{2(1+\sigma)}E\vect F\delta(\vect r).\tag{2}\]
@@ -1122,7 +1122,7 @@ The remaining transformations in the class $C_{4v}$ do not give any further cond
 
 \[\begin{aligned}
 F={}&\tfrac12\lambda_{xxxx}(u_{xx}^2+u_{yy}^2)+\tfrac12\lambda_{zzzz}u_{zz}^2
-+\lambda_{xxzz}(u_{xx}+u_{yy})u_{zz}\\
++\lambda_{xxzz}(u_{xx}u_{zz}+u_{yy}u_{zz})\\
 &+\lambda_{xxyy}u_{xx}u_{yy}+2\lambda_{xyxy}u_{xy}^2
 +2\lambda_{xzxz}(u_{xz}^2+u_{yz}^2).
 \end{aligned}\tag{10.6}\]
@@ -1171,7 +1171,7 @@ $\lambda_{xxxx}$, $\lambda_{zzzz}$, $\lambda_{xxzz}$, $\lambda_{xxyy}$, $\lambda
 Rotations through $\tfrac12\pi$ about the $x$ and $y$ axes give respectively the transformations $x\to x$, $y\to-z$, $z\to y$, and $x\to z$, $y\to y$, $z\to-x$. The components listed are therefore equal in successive pairs. Thus there remain only three different moduli of elasticity. The free energy of crystals of the cubic system is
 \[\begin{aligned}
 F={}&\tfrac12\lambda_{xxxx}(u_{xx}^2+u_{yy}^2+u_{zz}^2)+\lambda_{xxyy}(u_{xx}u_{yy}+u_{xx}u_{zz}+u_{yy}u_{zz})\\
-&+2\lambda_{xyxy}(u_{xy}^2+u_{yz}^2+u_{zx}^2).
+&+2\lambda_{xyxy}(u_{xy}^2+u_{xz}^2+u_{yz}^2).
 \end{aligned}\tag{10.9}\]
 
 \noindent\begin{minipage}{\linewidth}
@@ -1216,7 +1216,7 @@ Crystals of the first three systems are said to be \emph{biaxial,} and those of 
 \origpage{37}%
 \problems
 
-\problem Express the elastic energy of a hexagonal crystal in terms of the elastic moduli $\lambda_{iklm}$ in the coordinates $x,y,z$ (the $z$-axis being the sixth-order axis).
+\problem Express the elastic energy of a hexagonal crystal in terms of the elastic moduli $\lambda_{iklm}$ in the coordinates $x,y,z$ (the $z$-axis being the sixth-order axis).\ednote{The original question specifies the $x$-axis. The transformation in the solution leaves $z$ fixed.}
 
 \solution For a general (not orthogonal) transformation of the coordinates, we have to distinguish the contravariant and covariant components of vectors and tensors, which are respectively transformed as the coordinates $x^i$ themselves (and denoted by superscripts) and as the differentiation operators $\partial/\partial x^i$ (and denoted by subscripts). The scalar (10.1) is then to be written as
 

@@ -512,10 +512,10 @@ where the suffixes, $\alpha, \beta, \gamma$ take the values $x$ and $y$. Since w
 A nematic medium thus has a total of nine kinetic coefficients: five viscosity coefficients, two thermal conductivities, the coefficient $\gamma$ (which also has the dimensions of viscosity), and the non-dissipative dimensionless coefficient $\lambda$.
 
 The number of viscosity coefficients which appear in the equations of motion is smaller in the important case where the fluid in motion may be regarded as incompressible; for this, its velocity must be much less than that of sound. The equation of continuity for an incompressible fluid is just $\nabla\cdot \mathbf{v} \equiv v_{ll} = 0$. The second term in the stress tensor (42.4) disappears, and the third becomes constant $\times \delta_{ik}(n_l n_m v_{lm})$. The latter term makes no contribution to the dissipative function, since it gives zero in the product $\sigma_{ik}' v_{ik}$ because of the resulting factor $v_{ik} \delta_{ik} = v_{kk} = 0$; it has the same tensor structure as $-p \delta_{ik}$ in the complete stress tensor $\sigma_{ik}$. On the other hand, in incompressible fluid dynamics the pressure appears (like the velocity) as just one of the unknown functions of coordinates and time, determined by solving the equations of motion; it is here not a thermodynamic quantity related to other similar ones by the equation of state. The terms $-p \delta_{ik}$ and constant $\times \delta_{ik}(n_l n_m v_{lm})$ in the stress tensor can therefore be combined; this simply amounts to redefining the pressure. The viscous stress tensor for an incompressible nematic fluid therefore reduces to
-\[\sigma_{ik}' = 2\eta_1 v_{ik} + (\eta_3 - 2\eta_1)(n_i n_l v_{kl} + n_k n_l v_{il}) + (\tilde{\eta}_2 + \eta_1 - 2\eta_3) n_i n_k n_l n_m v_{lm},\tag{42.7}\]
-where $\tilde{\eta}_2 = \eta_2 + \eta_5 - 2\eta_4$; it contains only three independent viscosity coefficients. The corresponding dissipative function is (with the $z$-axis along $\mathbf{n}$)
-\[\begin{aligned}2R &= 2\eta_1 (v_{\alpha\beta} - \frac{1}{2} \delta_{\alpha\beta} v_{\gamma\gamma})^2 + \tilde{\eta}_2 v_{zz}^2 + 2\eta_3 v_{\alpha z}^2 \\ &\quad+ \frac{1}{T} \{ \kappa_{\parallel} (\partial_z T)^2 + \kappa_{\perp} (\partial_\alpha T)^2 \} + h^2 / \gamma,\end{aligned}\tag{42.8}\]
-since $v_{\alpha\alpha} + v_{zz} = 0$; the inequality (42.6) makes the coefficient $\tilde{\eta}_2$ positive.
+\[\sigma_{ik}' = 2\eta_1 v_{ik} + (\eta_3 - 2\eta_1)(n_i n_l v_{kl} + n_k n_l v_{il}) + (\bar{\eta}_2 + \eta_1 - 2\eta_3) n_i n_k n_l n_m v_{lm},\tag{42.7}\]
+where $\bar{\eta}_2 = \eta_2 + \eta_5 - 2\eta_4$; it contains only three independent viscosity coefficients. The corresponding dissipative function is (with the $z$-axis along $\mathbf{n}$)
+\[\begin{aligned}2R &= 2\eta_1 (v_{\alpha\beta} - \frac{1}{2} \delta_{\alpha\beta} v_{\gamma\gamma})^2 + \bar{\eta}_2 v_{zz}^2 + 2\eta_3 v_{\alpha z}^2 \\ &\quad+ \frac{1}{T} \{ \kappa_{\parallel} (\partial_z T)^2 + \kappa_{\perp} (\partial_\alpha T)^2 \} + h^2 / \gamma,\end{aligned}\tag{42.8}\]
+since $v_{\alpha\alpha} + v_{zz} = 0$; the inequality (42.6) makes the coefficient $\bar{\eta}_2$ positive.
 
 \par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
 
@@ -526,8 +526,8 @@ Determine the force on a straight disclination (with Frank index $n = 1$) moving
 where the polar angle $\phi = \tan^{-1} (y/x)$. In equation (41.3), we have $\partial \mathbf{n} / \partial t = 0$ and $v_{ik} = 0$ (the flow being uniform), leaving
 \[v \partial \mathbf{n} / \partial x = \mathbf{h} / \gamma.\]
 This gives for the weak molecular field resulting from the motion
-\[\mathbf{h} = \gamma v \mathbf{v} \times \mathbf{n} \partial \phi / \partial x,\]
-where $\mathbf{v}$ is a unit vector in the $z$-direction; in the absence of motion, $\mathbf{h} = 0$, since a disclination at rest is an equilibrium state of the medium. The dissipative function is
+\[\mathbf{h} = \gamma v \bm\nu \times \mathbf{n} \partial \phi / \partial x,\]
+where $\bm\nu$ is a unit vector in the $z$-direction; in the absence of motion, $\mathbf{h} = 0$, since a disclination at rest is an equilibrium state of the medium. The dissipative function is
 \[2R = h^2 / \gamma = \gamma v^2 (\partial \phi / \partial x)^2 = \gamma v^2 y^2 / (x^2 + y^2)^2.\]
 The energy dissipated per unit time and per unit length of the disclination is represented by the integral
 \[\int 2R\,\dd x\,\dd y=\pi\gamma v^2 L,\qquad L=\log(R/a),\]
@@ -576,7 +576,7 @@ In (41.3), it is sufficient to replace $\mathbf{n}$ by $\mathbf{n}_0$ in the fir
 \[\partial \delta n_i / \partial t = \Omega_{ki} n_{0k} + \lambda (\delta_{il} - n_{0i} n_{0l}) n_{0k} v_{kl} + h_i / \gamma.\tag{43.6}\]
 Because $\mathbf{n}_0 \cdot \delta\mathbf{n} = 0$ and $\mathbf{v} \cdot \mathbf{k} = 0$, the vectors $\delta\mathbf{n}$ and $\mathbf{v}$ have only two independent components each. The equations (43.5) and (43.6) thus form a set of four linear equations. They define four oscillation modes, in each of which the velocity and the director undergo coupled oscillations. Usually, however, the situation is considerably simplified by the fact that the dimensionless ratio
 \[\mu = K\rho/\eta^2\tag{43.7}\]
-is small, $\sim 10^{-2} - 10^{-4}$; here $K$ and $\eta$ denote the order of magnitude of the elastic moduli of the nematic and its viscosity coefficients, $\eta_1, \tilde{\eta}_2, \eta_3, \gamma$. It will be shown below that we can then distinguish two substantially different types of oscillation, for each of which (43.5) and (43.6) allow certain simplifications.
+is small, $\sim 10^{-2} - 10^{-4}$; here $K$ and $\eta$ denote the order of magnitude of the elastic moduli of the nematic and its viscosity coefficients, $\eta_1, \bar{\eta}_2, \eta_3, \gamma$. It will be shown below that we can then distinguish two substantially different types of oscillation, for each of which (43.5) and (43.6) allow certain simplifications.
 
 In one type, the frequency is related to the wave number by
 \[\ii\omega \sim \eta k^2 / \rho,\tag{43.8}\]
@@ -621,7 +621,7 @@ For an incompressible nematic, the viscous stress tensor is given by (42.7), and
 \[\ii\rho\omega \mathbf{v} = \ii\mathbf{k}\delta p + a_1 k^2 \mathbf{v} + a_2 k^2 \mathbf{n}(\mathbf{n} \cdot \mathbf{v}) + a_3 k\mathbf{k}(\mathbf{n} \cdot \mathbf{v}),\tag{1}\]
 where
 \[\begin{aligned} a_1 &= \eta_1 + \frac{1}{2} (\eta_3 - 2\eta_1) \cos^2 \theta, \\
-a_2 &= \frac{1}{2} (\eta_3 - 2\eta_1) + (\tilde\eta_2 + \eta_1 - 2\eta_3) \cos^2 \theta, \\
+a_2 &= \frac{1}{2} (\eta_3 - 2\eta_1) + (\bar{\eta}_2 + \eta_1 - 2\eta_3) \cos^2 \theta, \\
 a_3 &= \frac{1}{2} (\eta_3 - 2\eta_1) \cos \theta, \end{aligned}\]
 % Source PDF 172
 \origpage{169}%
@@ -632,8 +632,8 @@ The required dispersion relation is given by the transverse components of (1). M
 &= k^2 (\eta_1 \sin^2 \theta + \frac{1}{2} \eta_3 \cos^2 \theta) / \rho, \end{aligned}\]
 corresponding to oscillations of $\mathbf{v}$ at right angles to the plane through $\mathbf{k}$ and $\mathbf{n}$. The dispersion relation for oscillations polarized in this plane is found by multiplying (1) by $\mathbf{n}$ and eliminating $\delta p$ by means of (2):
 \[\begin{aligned} \ii\omega_{\parallel} &= k^2 \{ a_1 (\theta) + \sin^2 \theta a_2 (\theta) \} / \rho \\
-&= k^2 \{ \frac{1}{4} (\eta_1 + \tilde\eta_2) \sin^2 2\theta + \frac{1}{2} \eta_3 \cos^2 2\theta \} / \rho, \end{aligned}\]
-where $\tilde{\eta}_2$ is as in (42.7).
+&= k^2 \{ \frac{1}{4} (\eta_1 + \bar{\eta}_2) \sin^2 2\theta + \frac{1}{2} \eta_3 \cos^2 2\theta \} / \rho, \end{aligned}\]
+where $\bar{\eta}_2$ is as in (42.7).
 
 Both dispersion relations agree, of course, with the qualitative estimate (43.8).
 
